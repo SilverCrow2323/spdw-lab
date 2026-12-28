@@ -7,7 +7,7 @@ Places: GitHub's search, the catalogue of PSVitaAlive, the pages of Brewology (V
 The first time a place is read everything in it counts as already seen (seen.json): only what comes later is new.
 A thing can be put in from the page only when it is one plugin, not of the kernel, with its lines written in the README
 of its author, and it comes from a catalogue that people look after. The others wait (~) for us to agree how they go in."""
-import datetime, html, json, os, re, sys, urllib.parse, urllib.request, zipfile, zlib, io
+import datetime, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request, zipfile, zlib, io
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -25,8 +25,17 @@ def get(url):
     ask = urllib.request.Request(url, headers={"User-Agent": "spdw-lab"})
     if url.startswith("https://api.github.com/") and os.environ.get("GITHUB_TOKEN"):
         ask.add_header("Authorization", "Bearer " + os.environ["GITHUB_TOKEN"])
-    with urllib.request.urlopen(ask, timeout=60) as answer:
-        return answer.read(60 * 1024 * 1024)
+    for wait in (5, 20, 60, 0):  # a busy server answers a little later
+        try:
+            with urllib.request.urlopen(ask, timeout=60) as answer:
+                return answer.read(60 * 1024 * 1024)
+        except urllib.error.HTTPError as e:
+            if e.code < 500 and e.code != 429 or not wait:
+                raise
+        except (urllib.error.URLError, TimeoutError):
+            if not wait:
+                raise
+        time.sleep(wait)
 
 
 def repos_in(text):
