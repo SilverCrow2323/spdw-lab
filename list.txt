@@ -15,6 +15,37 @@
 +settings-deploy/vd.suprx|4396|D45AC973|ur0:data/settingsdeploy/
 #NPXS10015|ur0:tai/settingsdeploy.suprx
 #NPXS10016|ur0:tai/settingsdeploy.suprx
+?Its place: right below HENkaku's settings, with the name in your language
+?The two lines about SKGleba can be read whole
+?Rows are grey until the switch is on, then they light up
+?Tools > Test: start our engine. A dark screen with some lines, Circle closes it
+?it Il posto: subito sotto le impostazioni di HENkaku, con il nome nella tua lingua
+?it Le due righe su SKGleba si leggono intere
+?it Le voci sono grigie finché non metti la spunta, poi si accendono
+?it Strumenti > Prova: avvia il nostro motore. Uno schermo scuro con alcune righe, Cerchio chiude
+%settings-deploy/card.md
+%it settings-deploy/card.it.md
+@rtlivearea|1|2.3 test 1|2026-12-28|rtlivearea/preview.png|INSTALLP_DESC_RTLIVEAREA|RtLiveArea
+=Its options are now in the menus of the Settings they belong to, no longer all on one page.
+=it Le sue opzioni ora stanno nei menu delle Impostazioni a cui appartengono, non più tutte in una pagina.
++rtlivearea/rtlivearea.suprx|172200|B91C4B00|ur0:tai/
+#main|ur0:tai/rtlivearea.suprx
+#NPXS10015|ur0:tai/rtlivearea.suprx
+#NPXS10016|ur0:tai/rtlivearea.suprx
+?Quick Panel is in Sound & Display
+?Vita Discover is in Notifications
+?System Applications are in System
+?Theme & Background > Home Screen has layout, widgets and preferences, and says where the rest is
+?Icons on the home screen: no white squares
+?Widgets and Quick Panel do not stop the console
+?it Quick Panel è nelle impostazioni di audio e schermo
+?it Vita Discover è nelle Notifiche
+?it App di sistema è in Sistema
+?it Tema e sfondo > Schermata principale ha layout, widget e preferenze, e dice dov'è il resto
+?it Icone nella schermata principale: niente quadrati bianchi
+?it Widget e Quick Panel non bloccano la console
+%rtlivearea/card.md
+%it rtlivearea/card.it.md
 @codi-on-vita|17|build 17|2026-12-28|codi-on-vita/preview.png||Codi on Vita
 =Media center based on Kodi, with skins and Python add-ons. Unofficial port. Never tried on a real Vita since build 11.
 =It installs over Kodi on Vita and keeps its data. It needs libshacccg.suprx in ur0:data/
@@ -30,3 +61,11 @@
 =it Poi manda ux0:data/kodi-spdw/report.txt (SELECT > Help > Save a problem report)
 +codi-on-vita/Codi_on_Vita.vpk|36516040|048FFF6E|ux0:data/codi-on-vita/
 !SPDWKODI1|Codi_on_Vita.vpk
+?It installs over the old one and keeps its data
+?A video: SELECT > Video and speed. Video chip says "in use"
+?The skins and the menu on SELECT
+?it Si installa sopra la vecchia e tiene i dati
+?it Un video: SELECT > Video and speed. Video chip dice "in use"
+?it Le skin e il menu con SELECT
+%codi-on-vita/README.md
+%it codi-on-vita/card.it.md

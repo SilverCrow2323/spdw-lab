@@ -1,0 +1,29 @@
+# Prepara la console (Settings Deploy)
+
+Un menu dentro le Impostazioni della Vita per preparare la console: firmware, strumenti e riavvio in un posto solo, senza altre app.
+
+## Dove si trova
+
+Impostazioni, subito sotto quelle di HENkaku.
+
+## Come si usa
+
+- Accendi "So cosa sto facendo". Prima, tutti gli strumenti sono grigi
+- Leggi "? Leggi prima": cosa può andare storto e chi ne risponde
+- Strumenti: SD2Vita su grw0, formattazione, controllore della batteria, limite del volume, modalità demo
+
+## Cosa manca ancora
+
+- Le pagine dei firmware si aprono, ma il tasto Procedi non fa nulla
+- Scaricare app, copia di ur0:tai
+- I testi sono in italiano e inglese, solo il nome è in tutte le lingue
+
+## Attenzione
+
+Formattazione e controllore della batteria funzionano davvero. Non provarli su una memoria che ti serve.
+
+## Cosa mandare
+
+log.txt ed engine.txt da ur0:data/settingsdeploy/
+
+Basato su VitaDeploy di SKGleba. Plugin di SPDW Factory.
