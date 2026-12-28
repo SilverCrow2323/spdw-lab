@@ -12,5 +12,6 @@
 +settings-deploy/engine.self|6940|93B1C07F|ur0:data/settingsdeploy/
 +settings-deploy/cfgk_v05.skprx|5828|61B9A678|ur0:data/settingsdeploy/
 +settings-deploy/naavls.skprx|3814|F9223B53|ur0:data/settingsdeploy/
++settings-deploy/vd.suprx|4396|D45AC973|ur0:data/settingsdeploy/
 #NPXS10015|ur0:tai/settingsdeploy.suprx
 #NPXS10016|ur0:tai/settingsdeploy.suprx
