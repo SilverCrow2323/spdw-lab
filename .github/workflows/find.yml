@@ -1,0 +1,32 @@
+name: Look around
+
+on:
+  schedule:
+    - cron: '23 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  find:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          python3 -m unittest tools/test_find.py
+          python3 tools/find.py "$RUNNER_TEMP/report.md"
+          cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
+          git add found.txt seen.json
+          if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          { echo "Daily look"; echo; cat "$RUNNER_TEMP/report.md"; } > "$RUNNER_TEMP/m.txt"
+          git commit -q -F "$RUNNER_TEMP/m.txt"
+          git pull --rebase -q
+          git push -q
