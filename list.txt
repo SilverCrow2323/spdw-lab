@@ -15,3 +15,18 @@
 +settings-deploy/vd.suprx|4396|D45AC973|ur0:data/settingsdeploy/
 #NPXS10015|ur0:tai/settingsdeploy.suprx
 #NPXS10016|ur0:tai/settingsdeploy.suprx
+@codi-on-vita|17|build 17|2026-12-28|codi-on-vita/preview.png||Codi on Vita
+=Media center based on Kodi, with skins and Python add-ons. Unofficial port. Never tried on a real Vita since build 11.
+=It installs over Kodi on Vita and keeps its data. It needs libshacccg.suprx in ur0:data/
+=If AutoPlugin only downloads it, install it with VitaShell: ux0:data/codi-on-vita/Codi_on_Vita.vpk
+=Try: a video, then SELECT > Video and speed. Does Video chip say "in use"?
+=Does not start? Hold L while it opens.
+=Then send ux0:data/kodi-spdw/report.txt (SELECT > Help > Save a problem report)
+=it Media center basato su Kodi, con skin e addon Python. Port non ufficiale. Dalla build 11 mai provato su una Vita vera.
+=it Si installa sopra Kodi on Vita e tiene i dati. Serve libshacccg.suprx in ur0:data/
+=it Se AutoPlugin lo scarica soltanto, installalo con VitaShell: ux0:data/codi-on-vita/Codi_on_Vita.vpk
+=it Prova: un video, poi SELECT > Video and speed. Video chip dice "in use"?
+=it Non parte? Tieni premuto L mentre si apre.
+=it Poi manda ux0:data/kodi-spdw/report.txt (SELECT > Help > Save a problem report)
++codi-on-vita/Codi_on_Vita.vpk|36516040|048FFF6E|ux0:data/codi-on-vita/
+!SPDWKODI1|Codi_on_Vita.vpk
