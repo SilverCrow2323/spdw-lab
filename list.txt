@@ -1,0 +1,16 @@
+@settings-deploy|2|2.0 test 2|2026-12-28|settings-deploy/preview.png|INSTALLP_DESC_SETTINGSDEPLOY|Settings Deploy
+=The new menu: all grey until the switch is on. It does not install firmware yet.
+=Look: can the two lines about SKGleba be read whole?
+=Try: Tools > Test: start our engine. Circle closes it.
+=Then send log.txt and engine.txt from ur0:data/settingsdeploy/
+=it Il menu nuovo: tutto grigio finché non metti la spunta. Non installa ancora firmware.
+=it Guarda se le due righe su SKGleba si leggono intere.
+=it Prova: Strumenti > Prova: avvia il nostro motore. Cerchio chiude.
+=it Poi manda log.txt ed engine.txt da ur0:data/settingsdeploy/
++settings-deploy/settingsdeploy.suprx|15080|4EE7837F|ur0:tai/
++settings-deploy/engine.skprx|5176|CD3CAE33|ur0:data/settingsdeploy/
++settings-deploy/engine.self|6940|439FE2E3|ur0:data/settingsdeploy/
++settings-deploy/cfgk_v05.skprx|5828|61B9A678|ur0:data/settingsdeploy/
++settings-deploy/naavls.skprx|3814|F9223B53|ur0:data/settingsdeploy/
+#NPXS10015|ur0:tai/settingsdeploy.suprx
+#NPXS10016|ur0:tai/settingsdeploy.suprx
