@@ -10,12 +10,15 @@ Settings, right below HENkaku's settings. In Italian it is called "Prepara la co
 
 - Turn on "I know what I'm doing". Until then every tool is grey
 - Read "? Read this first": what can go wrong, and who answers for it
+- Applications: VitaShell, NeoVitaDB Downloader, Adrenaline 8, iTLS-Enso, ShaRKBR33D
+- Recommended Plugins: 0syscall6, Kubridge, FdFix, Download Enabler, PSVshell
+- Both open AutoPlugin 3.2.0, which downloads, checks for conflicts and installs
 - Tools: SD2Vita on grw0, formatting, battery controller, volume limit, demo mode
 
 ## What is not there yet
 
 - Firmware pages can be opened, but the Install button does nothing
-- Downloading apps, backup of ur0:tai
+- Backup of ur0:tai
 - Words are in English and Italian, only the name is in every language
 
 ## Take care

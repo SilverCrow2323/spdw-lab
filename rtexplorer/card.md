@@ -1,32 +1,20 @@
-# Esplora Risorse (File Explorer) 1.0 beta
+# Esplora Risorse (File Explorer) 1.1 test 1
 
-A file manager inside the Vita's Settings, with pages in Sony's style.
+The last entry of Settings. It opens File Manager by WolffsRoom, an app with Sony's look, or VitaShell.
 
-## Where it is
+## What changed
 
-Settings, last entry. Its name is in the language of the console.
+1.0 drew its own pages inside Settings, and every entry stopped them. Now it opens an app: more memory, and pictures, music, video, archives, VPK and FTP as well.
 
 ## How to use it
 
-- X opens, O goes back
-- Square selects, more than one file too
-- Triangle opens the menu: copy, cut, paste, delete, rename, details, new folder, sort
-- L and R go to the first and the last
+- Open File Manager. If it is not installed, AutoPlugin 3.2.0 opens and asks to download it
+- Open VitaShell
 
-## What to try first
+File Manager is a test version of its author: keep a copy of what matters.
 
-- Make a test folder in ux0:data and work only in there
-- Copy a small file, then a large one, then move them to another memory
-- Delete only what is in the test folder
+## If something is wrong
 
-## Mind
+A photo of Report, in this page.
 
-It has never been tried on a console. There is no bin. Sony's partitions can only be read, and nothing is written over. Keep a copy of what matters first.
-
-If Settings does not open, take the plugin away from AutoPlugin. If the console does not start, turn it on holding L.
-
-## What to send
-
-log.txt from ur0:data/rtexplorer/
-
-Its look comes from File Manager by WolffsRoom. A plugin of SPDW Factory.
+Plugin by SPDW Factory.

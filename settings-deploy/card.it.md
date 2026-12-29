@@ -10,12 +10,15 @@ Impostazioni, subito sotto quelle di HENkaku.
 
 - Accendi "So cosa sto facendo". Prima, tutti gli strumenti sono grigi
 - Leggi "? Leggi prima": cosa può andare storto e chi ne risponde
+- Applicazioni: VitaShell, NeoVitaDB Downloader, Adrenaline 8, iTLS-Enso, ShaRKBR33D
+- Plugin consigliati: 0syscall6, Kubridge, FdFix, Download Enabler, PSVshell
+- Tutti e due aprono AutoPlugin 3.2.0, che scarica, controlla i conflitti e installa
 - Strumenti: SD2Vita su grw0, formattazione, controllore della batteria, limite del volume, modalità demo
 
 ## Cosa manca ancora
 
 - Le pagine dei firmware si aprono, ma il tasto Procedi non fa nulla
-- Scaricare app, copia di ur0:tai
+- Copia di ur0:tai
 - I testi sono in italiano e inglese, solo il nome è in tutte le lingue
 
 ## Attenzione

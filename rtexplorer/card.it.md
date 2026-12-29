@@ -1,32 +1,20 @@
-# Esplora Risorse 1.0 beta
+# Esplora Risorse 1.1 test 1
 
-Un gestore di file dentro le Impostazioni della Vita, con pagine nello stile di Sony.
+L'ultima voce delle Impostazioni. Apre File Manager di WolffsRoom, un'app con l'aspetto di Sony, oppure VitaShell.
 
-## Dove si trova
+## Cosa è cambiato
 
-Impostazioni, ultima voce: Esplora Risorse.
+La 1.0 disegnava le sue pagine dentro le Impostazioni, e ogni voce le bloccava. Ora apre un'app: più memoria, e anche immagini, musica, video, archivi, VPK e FTP.
 
 ## Come si usa
 
-- X apre, O torna indietro
-- Quadrato seleziona, anche più file
-- Triangolo apre il menu: copia, taglia, incolla, elimina, rinomina, dettagli, nuova cartella, ordina
-- L e R vanno al primo e all'ultimo
+- Apri File Manager. Se non è installato si apre AutoPlugin 3.2.0, che chiede di scaricarlo
+- Apri VitaShell
 
-## Cosa provare per primo
+File Manager è una versione di prova del suo autore: tieni una copia di quello che conta.
 
-- Crea una cartella di prova in ux0:data e lavora solo lì dentro
-- Copia un file piccolo, poi uno grande, poi spostali su un'altra memoria
-- Elimina solo cose della cartella di prova
+## Se qualcosa non va
 
-## Attenzione
+Una foto di Resoconto, in questa pagina.
 
-Non è mai stato provato su una console. Non c'è un cestino. Le partizioni di Sony si possono solo leggere, e niente viene sovrascritto. Fai prima una copia di quello che conta.
-
-Se le Impostazioni non si aprono, togli il plugin da AutoPlugin. Se la console non si avvia, accendila tenendo premuto L.
-
-## Cosa mandare
-
-log.txt da ur0:data/rtexplorer/
-
-L'aspetto viene da File Manager di WolffsRoom. Plugin di SPDW Factory.
+Plugin di SPDW Factory.

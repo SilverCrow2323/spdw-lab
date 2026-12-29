@@ -1,30 +1,36 @@
-# RtLiveArea
+# RtLiveArea 2.3 test 2
 
-Un'altra schermata principale per PS Vita. In questa prova le opzioni non sono più tutte in una pagina: ognuna sta nel menu delle Impostazioni a cui appartiene.
+Un'altra schermata principale per PS Vita.
 
 ## Dove sono le opzioni
 
-| Cosa | Dove, nelle Impostazioni |
-| --- | --- |
-| Layout, widget, preferenze | Tema e sfondo, Schermata principale |
-| Quick Panel | Audio e schermo |
-| Vita Discover e i suoi scaricamenti | Notifiche |
-| App di sistema | Sistema |
+Tutte in Impostazioni, Tema e sfondo, Schermata principale:
 
-Se una pagina di Sony non viene riconosciuta, le sue opzioni restano in Schermata principale: non si perde nulla. Una pagina non riconosciuta subito viene imparata la prima volta che la apri.
+1. Stile LiveArea, animazione e suono d'avvio
+2. Opzioni degli stili, una pagina per ciascuno, e le descrizioni dei giochi
+3. Widget LiveArea
+4. App di sistema
+5. Quick Panel
+6. Vita Discover: fonti e scaricamento delle notizie
+7. Preferenze: accendi e spegni le parti
+
+## Cosa è cambiato
+
+- Le icone sono quelle di Sony: il file con le nostre è sparito dalle Impostazioni
+- Le immagini della schermata principale sono scritte in un altro modo
+- Se il plugin si era spento da solo, questa versione lo riaccende
 
 ## Come si usa
 
-- Tema e sfondo, Schermata principale, Cambio layout: scegli lo stile
 - SELECT + sinistra o destra nella schermata principale cambia stile
 - SELECT + giù apre il Quick Panel, SELECT + su le notizie
 
 ## Se la Vita non parte
 
-Tieni premuto L mentre la accendi: non viene caricato nessun plugin. Dopo due avvii non finiti si spegne da solo.
+Tieni premuto L mentre la accendi: non viene caricato nessun plugin.
 
 ## Cosa mandare
 
-log.txt da ur0:data/rtlivearea/ dopo aver aperto quelle quattro pagine delle Impostazioni.
+Una foto di Resoconto, in questa pagina.
 
 Solo per firmware 3.65. Plugin di SPDW Factory.

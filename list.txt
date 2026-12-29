@@ -1,37 +1,24 @@
-@rtexplorer|1|1.0 beta|2026-12-29|rtexplorer/preview.png|INSTALLP_DESC_RTEXPLORER|Esplora Risorse
-=A file manager as the last entry of the Vita's Settings, in Sony's style. First time on a console: work in a test folder.
-=Then send ur0:data/rtexplorer/log.txt
-=it Un gestore di file come ultima voce delle Impostazioni, nello stile di Sony. Prima volta su una console: lavora in una cartella di prova.
-=it Poi manda ur0:data/rtexplorer/log.txt
-+rtexplorer/rtexplorer.suprx|15644|A6EBF392|ur0:tai/
-+rtexplorer/rtexplorer_k.skprx|6468|36B24E81|ur0:data/rtexplorer/
-+rtexplorer/rtexplorer_ui.suprx|31588|0724B792|ur0:data/rtexplorer/
-+rtexplorer/rtexplorer.rco|36842|34742B5D|ur0:data/rtexplorer/
+@rtexplorer|2|1.1 test 1|2026-12-29|rtexplorer/preview.png|INSTALLP_DESC_RTEXPLORER|Esplora Risorse
+=The entry in Settings now opens a real app: File Manager by WolffsRoom, or VitaShell. No more pages of its own inside Settings, which stopped it.
+=If File Manager is not there, AutoPlugin 3.2.0 downloads it.
+=it La voce nelle Impostazioni ora apre un'app vera: File Manager di WolffsRoom, o VitaShell. Niente più pagine sue dentro le Impostazioni, che le bloccavano.
+=it Se File Manager non c'è, lo scarica AutoPlugin 3.2.0.
++rtexplorer/rtexplorer.suprx|8680|2A66D1EA|ur0:tai/
 #NPXS10015|ur0:tai/rtexplorer.suprx
-?The entry is the last of Settings, with its name in your language
-?All memories: the bars and the free space are right
-?Circle goes back to Settings, and its buttons still work
-?In a test folder: new folder, rename, copy, move, delete
-?A large file, and one moved to another memory
-?A text opens; the entries of Settings Deploy still work
-?it La voce è l'ultima delle Impostazioni, con il nome nella tua lingua
-?it Tutte le memorie: barre e spazio libero sono giusti
-?it Cerchio torna alle Impostazioni, e i loro pulsanti funzionano ancora
-?it In una cartella di prova: nuova cartella, rinomina, copia, sposta, elimina
-?it Un file grande, e uno spostato su un'altra memoria
-?it Un testo si apre; le voci di Settings Deploy funzionano ancora
+?Open File Manager: the app starts
+?Without File Manager: AutoPlugin opens and asks to download it
+?Open VitaShell starts VitaShell
+?Settings do not stop any more
+?it Apri File Manager: l'app parte
+?it Senza File Manager: si apre AutoPlugin e chiede di scaricarlo
+?it Apri VitaShell avvia VitaShell
+?it Le Impostazioni non si bloccano più
 %rtexplorer/card.md
 %it rtexplorer/card.it.md
-@settings-deploy|3|2.0 test 3|2026-12-28|settings-deploy/preview.png|INSTALLP_DESC_SETTINGSDEPLOY|Settings Deploy
-=In Settings, right below HENkaku's. The new menu: all grey until the switch is on. It does not install firmware yet.
-=Look: can the two lines about SKGleba be read whole?
-=Try: Tools > Test: start our engine. Circle closes it.
-=Then send log.txt and engine.txt from ur0:data/settingsdeploy/
-=it Nelle Impostazioni, sotto quelle di HENkaku: "Prepara la console". Il menu nuovo: tutto grigio finché non metti la spunta. Non installa ancora firmware.
-=it Guarda se le due righe su SKGleba si leggono intere.
-=it Prova: Strumenti > Prova: avvia il nostro motore. Cerchio chiude.
-=it Poi manda log.txt ed engine.txt da ur0:data/settingsdeploy/
-+settings-deploy/settingsdeploy.suprx|15552|0C1D1D8D|ur0:tai/
+@settings-deploy|4|2.0 test 4|2026-12-29|settings-deploy/preview.png|INSTALLP_DESC_SETTINGSDEPLOY|Settings Deploy
+=New: Applications (the five that are needed) and Recommended Plugins (five). Tick them, AutoPlugin 3.2.0 downloads and installs them. It does not install firmware yet.
+=it Novità: Applicazioni (le cinque che servono) e Plugin consigliati (cinque). Spuntali: li scarica e li installa AutoPlugin 3.2.0. Non installa ancora firmware.
++settings-deploy/settingsdeploy.suprx|17488|9FE441C1|ur0:tai/
 +settings-deploy/engine.skprx|5176|CD3CAE33|ur0:data/settingsdeploy/
 +settings-deploy/engine.self|6940|93B1C07F|ur0:data/settingsdeploy/
 +settings-deploy/cfgk_v05.skprx|5828|61B9A678|ur0:data/settingsdeploy/
@@ -39,35 +26,41 @@
 +settings-deploy/vd.suprx|4396|D45AC973|ur0:data/settingsdeploy/
 #NPXS10015|ur0:tai/settingsdeploy.suprx
 #NPXS10016|ur0:tai/settingsdeploy.suprx
+?Applications: all already chosen, Install the Chosen Ones opens AutoPlugin, which asks and installs
+?Recommended Plugins: the same, then config.txt has them
+?With nothing chosen it says so
 ?Its place: right below HENkaku's settings, with the name in your language
 ?The two lines about SKGleba can be read whole
 ?Rows are grey until the switch is on, then they light up
 ?Tools > Test: start our engine. A dark screen with some lines, Circle closes it
+?it Applicazioni: tutte già scelte, Installa quelle scelte apre AutoPlugin, che chiede e installa
+?it Plugin consigliati: lo stesso, poi sono in config.txt
+?it Senza niente di scelto lo dice
 ?it Il posto: subito sotto le impostazioni di HENkaku, con il nome nella tua lingua
 ?it Le due righe su SKGleba si leggono intere
 ?it Le voci sono grigie finché non metti la spunta, poi si accendono
 ?it Strumenti > Prova: avvia il nostro motore. Uno schermo scuro con alcune righe, Cerchio chiude
 %settings-deploy/card.md
 %it settings-deploy/card.it.md
-@rtlivearea|1|2.3 test 1|2026-12-28|rtlivearea/preview.png|INSTALLP_DESC_RTLIVEAREA|RtLiveArea
-=Its options are now in the menus of the Settings they belong to, no longer all on one page.
-=it Le sue opzioni ora stanno nei menu delle Impostazioni a cui appartengono, non più tutte in una pagina.
-+rtlivearea/rtlivearea.suprx|172200|B91C4B00|ur0:tai/
+@rtlivearea|2|2.3 test 2|2026-12-29|rtlivearea/preview.png|INSTALLP_DESC_RTLIVEAREA|RtLiveArea
+=Pictures written the way the console takes them, Settings without our own icons, and all the options back in one place, in order.
+=It had turned itself off after two failed starts and stayed off: a new version now starts clean.
+=it Immagini scritte come le vuole la console, Impostazioni senza icone nostre, e tutte le opzioni di nuovo in un posto solo, in ordine.
+=it Dopo due avvii falliti si spegneva da solo e restava spento: ora una versione nuova riparte da capo.
++rtlivearea/rtlivearea.suprx|165304|94D86FB8|ur0:tai/
 #main|ur0:tai/rtlivearea.suprx
 #NPXS10015|ur0:tai/rtlivearea.suprx
 #NPXS10016|ur0:tai/rtlivearea.suprx
-?Quick Panel is in Sound & Display
-?Vita Discover is in Notifications
-?System Applications are in System
-?Theme & Background > Home Screen has layout, widgets and preferences, and says where the rest is
+?Settings > Theme & Background > Home Screen opens, and so does each entry in it
+?Change the style: the home screen changes
 ?Icons on the home screen: no white squares
-?Widgets and Quick Panel do not stop the console
-?it Quick Panel è nelle impostazioni di audio e schermo
-?it Vita Discover è nelle Notifiche
-?it App di sistema è in Sistema
-?it Tema e sfondo > Schermata principale ha layout, widget e preferenze, e dice dov'è il resto
+?Quick Panel: SELECT + Down
+?Report, in this page: a photo of it
+?it Impostazioni > Tema e sfondo > Schermata principale si apre, e anche ogni sua voce
+?it Cambia lo stile: la schermata principale cambia
 ?it Icone nella schermata principale: niente quadrati bianchi
-?it Widget e Quick Panel non bloccano la console
+?it Quick Panel: SELECT + Giù
+?it Resoconto, in questa pagina: fagli una foto
 %rtlivearea/card.md
 %it rtlivearea/card.it.md
 @codi-on-vita|17|build 17|2026-12-28|codi-on-vita/preview.png||Codi on Vita
