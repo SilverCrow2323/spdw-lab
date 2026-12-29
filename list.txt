@@ -1,3 +1,27 @@
+@rtexplorer|1|1.0 beta|2026-12-29|rtexplorer/preview.png|INSTALLP_DESC_RTEXPLORER|Esplora Risorse
+=A file manager as the last entry of the Vita's Settings, in Sony's style. First time on a console: work in a test folder.
+=Then send ur0:data/rtexplorer/log.txt
+=it Un gestore di file come ultima voce delle Impostazioni, nello stile di Sony. Prima volta su una console: lavora in una cartella di prova.
+=it Poi manda ur0:data/rtexplorer/log.txt
++rtexplorer/rtexplorer.suprx|15644|A6EBF392|ur0:tai/
++rtexplorer/rtexplorer_k.skprx|6468|36B24E81|ur0:data/rtexplorer/
++rtexplorer/rtexplorer_ui.suprx|31588|0724B792|ur0:data/rtexplorer/
++rtexplorer/rtexplorer.rco|36842|34742B5D|ur0:data/rtexplorer/
+#NPXS10015|ur0:tai/rtexplorer.suprx
+?The entry is the last of Settings, with its name in your language
+?All memories: the bars and the free space are right
+?Circle goes back to Settings, and its buttons still work
+?In a test folder: new folder, rename, copy, move, delete
+?A large file, and one moved to another memory
+?A text opens; the entries of Settings Deploy still work
+?it La voce è l'ultima delle Impostazioni, con il nome nella tua lingua
+?it Tutte le memorie: barre e spazio libero sono giusti
+?it Cerchio torna alle Impostazioni, e i loro pulsanti funzionano ancora
+?it In una cartella di prova: nuova cartella, rinomina, copia, sposta, elimina
+?it Un file grande, e uno spostato su un'altra memoria
+?it Un testo si apre; le voci di Settings Deploy funzionano ancora
+%rtexplorer/card.md
+%it rtexplorer/card.it.md
 @settings-deploy|3|2.0 test 3|2026-12-28|settings-deploy/preview.png|INSTALLP_DESC_SETTINGSDEPLOY|Settings Deploy
 =In Settings, right below HENkaku's. The new menu: all grey until the switch is on. It does not install firmware yet.
 =Look: can the two lines about SKGleba be read whole?
