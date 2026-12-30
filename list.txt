@@ -1,19 +1,19 @@
-@uma-diver|5|0.3.1 beta|2026-12-30|uma-diver/preview.png||UMAO!
-=Known: a Vita game gets its files from uma0 but can still stop or close (C1-2758-2). This version is made to find out why.
+@uma-diver|6|0.3.2 beta|2026-12-30|uma-diver/preview.png||UMAO!
+=New: Vita games closed as soon as their program was checked. The Vita asks where a program comes from, and uma0 is not a place for games: the plugin now answers for the bubble on ux0. To be tried.
 =New: START, Diagnosis. It says what the plugin did with the last game, on one page to photograph.
 =New: after a game the app asks whether it really started, and only then lets you install the plugin for good.
-=it Si sa: un gioco Vita riceve i suoi file da uma0 ma può ancora fermarsi o chiudersi (C1-2758-2). Questa versione serve a capire perché.
+=it Nuovo: i giochi Vita si chiudevano appena veniva controllato il loro programma. La Vita guarda da dove arriva, e uma0 non è un posto da giochi: ora il plugin risponde per la bolla su ux0. Da provare.
 =it Nuovo: START, Diagnosi. Dice cosa ha fatto il plugin con l'ultimo gioco, in una pagina da fotografare.
 =it Nuovo: dopo un gioco l'app chiede se è partito davvero, e solo allora lascia installare il plugin in modo permanente.
 =Bubbles that are there already are good: they do not have to be made again.
-=If the plugin of 0.2 is still on, the app says so: restart the Vita first. If it was installed for good, the app replaces it.
+=If an older plugin is still on, the app says so: restart the Vita first. If it was installed for good, the app replaces it.
 =The plugin is new and works inside the kernel: at worst the Vita restarts. Start with a small game that you have a copy of.
 =Do not delete its bubbles from the LiveArea: that also deletes the saves on ux0:.
 =it Le bolle che ci sono già vanno bene: non serve rifarle.
-=it Se è ancora acceso il plugin della 0.2 l'app lo dice: prima riavvia la Vita. Se era installato in modo permanente, lo sostituisce lei.
+=it Se è ancora acceso un plugin precedente l'app lo dice: prima riavvia la Vita. Se era installato in modo permanente, lo sostituisce lei.
 =it Il plugin è nuovo e lavora nel kernel: al peggio la Vita si riavvia. Comincia da un gioco piccolo di cui hai una copia.
 =it Non eliminare le sue bolle dalla LiveArea: cancella anche i salvataggi su ux0:.
-+uma-diver/UMAO.vpk|244619|26FD6D2D|ux0:data/uma-diver/
++uma-diver/UMAO.vpk|245337|5CD19655|ux0:data/uma-diver/
 !SPDWUMA01|UMAO.vpk
 ?Before you start: restart the Vita, and copy ur0:tai/config.txt to a PC
 ?START, Turn the plugin on until restart: the top of the screen says that it is on

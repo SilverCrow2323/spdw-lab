@@ -1,10 +1,10 @@
-# UMAO! 0.3.1 beta
+# UMAO! 0.3.2 beta
 
 Prima si chiamava UMA Diver: si installa sopra.
 
 Mostra i giochi e le app che sono in uma0: (Vita, homebrew, PSP e PS1), li avvia e crea le loro bolle nella LiveArea. ux0: resta montato dov'è.
 
-Un gioco Vita riceve i suoi file da uma0, il log lo conferma, ma può ancora fermarsi alla prima immagine o chiudersi con C1-2758-2. La 0.3.1 registra anche cosa succede dopo, e lo mostra in START, Diagnosi.
+Con la 0.3.1 i giochi Vita ricevevano i file da uma0 ma si fermavano subito dopo. La 0.3.2 risponde alla Vita, quando controlla da dove arriva il programma, con la cartella della bolla su ux0. Da provare.
 
 Se avevi già acceso il plugin della 0.2, riavvia la Vita prima di provare.
 
