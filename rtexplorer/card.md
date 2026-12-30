@@ -1,4 +1,4 @@
-# Esplora Risorse (File Explorer) 1.1 test 1
+# Esplora Risorse (File Explorer) 1.1 test 3
 
 The last entry of Settings. It opens File Manager by WolffsRoom, an app with Sony's look, or VitaShell.
 

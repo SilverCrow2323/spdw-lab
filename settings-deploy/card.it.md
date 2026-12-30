@@ -8,12 +8,21 @@ Impostazioni, subito sotto quelle di HENkaku.
 
 ## Come si usa
 
-- Accendi "So cosa sto facendo". Prima, ciò che modifica la console è grigio. File browser e Riavvia funzionano sempre
+- Accendi "So cosa sto facendo". Prima, ciò che modifica la console è grigio. File browser funziona sempre
 - Leggi "? Leggi prima": cosa può andare storto e chi ne risponde
 - Applicazioni: VitaShell, NeoVitaDB Downloader, Adrenaline 8, iTLS-Enso, ShaRKBR33D
 - Plugin consigliati: 0syscall6, Kubridge, FdFix, Download Enabler, PSVshell
 - Tutti e due aprono AutoPlugin 3.2.0, che scarica, controlla i conflitti e installa
 - Strumenti: SD2Vita su grw0, formattazione, controllore della batteria, limite del volume, modalità demo
+
+## Termina sessione
+
+L'ultima voce delle Impostazioni:
+
+- Standby: la console dorme, ciò che è aperto resta lì
+- Riavvia, e Spegni per davvero
+- Spegni solo lo schermo: musica e download continuano
+- Chiudi le applicazioni aperte: senza chiedere, quindi prima salva
 
 ## Cosa manca ancora
 

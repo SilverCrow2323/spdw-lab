@@ -1,4 +1,4 @@
-# Esplora Risorse 1.1 test 1
+# Esplora Risorse 1.1 test 3
 
 L'ultima voce delle Impostazioni. Apre File Manager di WolffsRoom, un'app con l'aspetto di Sony, oppure VitaShell.
 

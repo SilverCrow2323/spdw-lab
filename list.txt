@@ -1,9 +1,9 @@
-@rtexplorer|3|1.1 test 2|2026-12-30|rtexplorer/preview.png|INSTALLP_DESC_RTEXPLORER|Esplora Risorse
+@rtexplorer|4|1.1 test 3|2026-12-30|rtexplorer/preview.png|INSTALLP_DESC_RTEXPLORER|Esplora Risorse
 =It takes much less memory in Settings, so the pages of the other plugins stay.
 =If File Manager is not there, AutoPlugin 3.2.0 downloads it.
 =it Usa molta meno memoria nelle Impostazioni, così restano anche le pagine degli altri plugin.
 =it Se File Manager non c'è, lo scarica AutoPlugin 3.2.0.
-+rtexplorer/rtexplorer.suprx|8804|454C0490|ur0:tai/
++rtexplorer/rtexplorer.suprx|8824|921790D7|ur0:tai/
 #NPXS10015|ur0:tai/rtexplorer.suprx
 ?Open File Manager: the app starts
 ?Without File Manager: AutoPlugin opens and asks to download it
@@ -15,10 +15,10 @@
 ?it Le Impostazioni non si bloccano più
 %rtexplorer/card.md
 %it rtexplorer/card.it.md
-@settings-deploy|6|2.0 test 6|2026-12-30|settings-deploy/preview.png|INSTALLP_DESC_SETTINGSDEPLOY|Settings Deploy
-=It takes much less memory in Settings: with RtLiveArea on, its page could be missing. File Manager and Restart always work.
-=it Usa molta meno memoria nelle Impostazioni: insieme a RtLiveArea la sua pagina poteva mancare. File browser e Riavvia funzionano sempre.
-+settings-deploy/settingsdeploy.suprx|17636|C86182E8|ur0:tai/
+@settings-deploy|7|2.0 test 7|2026-12-30|settings-deploy/preview.png|INSTALLP_DESC_SETTINGSDEPLOY|Settings Deploy
+=It takes much less memory in Settings: with RtLiveArea on, its page could be missing. New: End Session, the last entry of Settings.
+=it Usa molta meno memoria nelle Impostazioni: insieme a RtLiveArea la sua pagina poteva mancare. Novità: Termina sessione, l'ultima voce delle Impostazioni.
++settings-deploy/settingsdeploy.suprx|19000|9625E0F7|ur0:tai/
 +settings-deploy/engine.skprx|5176|CD3CAE33|ur0:data/settingsdeploy/
 +settings-deploy/engine.self|6940|93B1C07F|ur0:data/settingsdeploy/
 +settings-deploy/cfgk_v05.skprx|5828|61B9A678|ur0:data/settingsdeploy/
@@ -26,7 +26,9 @@
 +settings-deploy/vd.suprx|4396|D45AC973|ur0:data/settingsdeploy/
 #NPXS10015|ur0:tai/settingsdeploy.suprx
 #NPXS10016|ur0:tai/settingsdeploy.suprx
-?With the switch off: File Manager opens VitaShell, Restart the Console restarts
+?With the switch off: File Manager opens VitaShell
+?End Session is the last entry of Settings
+?In it: Standby, Restart, Turn Off, Turn Off the Screen Only, Close the Open Applications. Say which ones work
 ?Applications: all already chosen, Install the Chosen Ones opens AutoPlugin, which asks and installs
 ?Recommended Plugins: the same, then config.txt has them
 ?With nothing chosen it says so
@@ -34,7 +36,9 @@
 ?The two lines about SKGleba can be read whole
 ?The other rows are grey until the switch is on, then they light up
 ?Tools > Test: start our engine. A dark screen with some lines, Circle closes it
-?it Con la spunta spenta: File browser apre VitaShell, Riavvia il dispositivo riavvia
+?it Con la spunta spenta: File browser apre VitaShell
+?it Termina sessione è l'ultima voce delle Impostazioni
+?it Dentro: Standby, Riavvia, Spegni, Spegni solo lo schermo, Chiudi le applicazioni aperte. Dimmi quali vanno
 ?it Applicazioni: tutte già scelte, Installa quelle scelte apre AutoPlugin, che chiede e installa
 ?it Plugin consigliati: lo stesso, poi sono in config.txt
 ?it Senza niente di scelto lo dice
@@ -44,14 +48,17 @@
 ?it Strumenti > Prova: avvia il nostro motore. Uno schermo scuro con alcune righe, Cerchio chiude
 %settings-deploy/card.md
 %it settings-deploy/card.it.md
-@rtlivearea|4|Shin 3.0 test 2|2026-12-30|rtlivearea/preview.png||RtLiveArea Shin
-=It takes much less memory in Settings: with Settings Deploy on, one of the two pages could be missing. Each app has a picture of its own kind.
+@rtlivearea|6|Shin 3.0 test 4|2026-12-30|rtlivearea/preview.png||RtLiveArea Shin
+=Apply and Restart did nothing on the console: Sony's database module did not start. The plugin now has its own, and does the work in the home screen's part, which has more memory.
+=It takes much less memory in Settings: with Settings Deploy on, one of the two pages could be missing. Each app has a picture of its own kind, and its page no longer repeats the name.
 =It takes the place of the old RtLiveArea. The choices are used after Apply and Restart.
 =Before you take it off: turn it off and press Apply and Restart, or the hidden apps stay hidden.
-=it Usa molta meno memoria nelle Impostazioni: insieme a Settings Deploy una delle due pagine poteva mancare. Ogni app ha un simbolo adatto.
+=it Applica e riavvia sulla console non faceva nulla: il modulo database di Sony non partiva. Ora il plugin ha il suo, e il lavoro lo fa la parte nella schermata principale, che ha più memoria.
+=it Usa molta meno memoria nelle Impostazioni: insieme a Settings Deploy una delle due pagine poteva mancare. Ogni app ha un simbolo adatto, e la sua pagina non ripete più il nome.
 =it Prende il posto del vecchio RtLiveArea. Le scelte valgono dopo Applica e riavvia.
 =it Prima di toglierlo: spegnilo e premi Applica e riavvia, o le app nascoste restano nascoste.
-+rtlivearea/rtlivearea.suprx|24536|8EF92424|ur0:tai/
++rtlivearea/rtlivearea.suprx|19316|8FDF7696|ur0:tai/
++rtlivearea/order.suprx|324248|802BBDD6|ur0:data/rtlivearea/
 #main|ur0:tai/rtlivearea.suprx
 #NPXS10015|ur0:tai/rtlivearea.suprx
 #NPXS10016|ur0:tai/rtlivearea.suprx
