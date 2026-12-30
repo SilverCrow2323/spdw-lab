@@ -1,4 +1,6 @@
-# UMA Diver 0.2 beta
+# UMAO! 0.2.1 beta
+
+It was called UMA Diver: it installs over it.
 
 Shows the games and apps that are on uma0: (Vita, homebrew, PSP and PS1), starts them and makes their bubbles in the LiveArea. ux0: stays mounted where it is.
 

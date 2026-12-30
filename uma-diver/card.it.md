@@ -1,4 +1,6 @@
-# UMA Diver 0.2 beta
+# UMAO! 0.2.1 beta
+
+Prima si chiamava UMA Diver: si installa sopra.
 
 Mostra i giochi e le app che sono in uma0: (Vita, homebrew, PSP e PS1), li avvia e crea le loro bolle nella LiveArea. ux0: resta montato dov'è.
 
