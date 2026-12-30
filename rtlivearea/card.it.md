@@ -1,4 +1,4 @@
-# RtLiveArea Shin 3.0 test 4
+# RtLiveArea Shin 3.0 test 5
 
 Nasconde dalla LiveArea le app di sistema che non usi, senza lasciare buchi. È un programma nuovo: prende il posto del vecchio RtLiveArea, se c'è.
 

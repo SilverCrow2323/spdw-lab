@@ -1,4 +1,4 @@
-# RtLiveArea Shin 3.0 test 4
+# RtLiveArea Shin 3.0 test 5
 
 Hides the system apps you do not use from the LiveArea, without leaving gaps. It is a new program: it takes the place of the old RtLiveArea, if it is there.
 

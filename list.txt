@@ -48,17 +48,19 @@
 ?it Strumenti > Prova: avvia il nostro motore. Uno schermo scuro con alcune righe, Cerchio chiude
 %settings-deploy/card.md
 %it settings-deploy/card.it.md
-@rtlivearea|6|Shin 3.0 test 4|2026-12-30|rtlivearea/preview.png||RtLiveArea Shin
-=Apply and Restart did nothing on the console: Sony's database module did not start. The plugin now has its own, and does the work in the home screen's part, which has more memory.
+@rtlivearea|7|Shin 3.0 test 5|2026-12-30|rtlivearea/preview.png||RtLiveArea Shin
+=The page now says how the last time went, below Apply and Restart: how many apps are hidden, or where it stopped. Send that line if the apps are still there.
+=More ways to put the new order in: when the home screen keeps its file open, and when it leaves an old journal beside it.
+=it La pagina ora dice com'è andata l'ultima volta, sotto Applica e riavvia: quante app sono nascoste, o dove si è fermato. Se le app ci sono ancora, manda quella riga.
+=it Più modi per mettere il nuovo ordine: quando la schermata principale tiene aperto il suo file, e quando accanto resta un vecchio journal.
 =It takes much less memory in Settings: with Settings Deploy on, one of the two pages could be missing. Each app has a picture of its own kind, and its page no longer repeats the name.
 =It takes the place of the old RtLiveArea. The choices are used after Apply and Restart.
 =Before you take it off: turn it off and press Apply and Restart, or the hidden apps stay hidden.
-=it Applica e riavvia sulla console non faceva nulla: il modulo database di Sony non partiva. Ora il plugin ha il suo, e il lavoro lo fa la parte nella schermata principale, che ha più memoria.
 =it Usa molta meno memoria nelle Impostazioni: insieme a Settings Deploy una delle due pagine poteva mancare. Ogni app ha un simbolo adatto, e la sua pagina non ripete più il nome.
 =it Prende il posto del vecchio RtLiveArea. Le scelte valgono dopo Applica e riavvia.
 =it Prima di toglierlo: spegnilo e premi Applica e riavvia, o le app nascoste restano nascoste.
-+rtlivearea/rtlivearea.suprx|19316|8FDF7696|ur0:tai/
-+rtlivearea/order.suprx|324248|802BBDD6|ur0:data/rtlivearea/
++rtlivearea/rtlivearea.suprx|20536|D3223477|ur0:tai/
++rtlivearea/order.suprx|324236|EB030792|ur0:data/rtlivearea/
 #main|ur0:tai/rtlivearea.suprx
 #NPXS10015|ur0:tai/rtlivearea.suprx
 #NPXS10016|ur0:tai/rtlivearea.suprx
