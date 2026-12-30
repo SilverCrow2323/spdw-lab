@@ -1,8 +1,8 @@
-# UMA Diver 0.1 beta
+# UMA Diver 0.2 beta
 
 Mostra i giochi e le app che sono in uma0: (Vita, homebrew, PSP e PS1), li avvia e crea le loro bolle nella LiveArea. ux0: resta montato dov'è.
 
-Mai provata su una console vera.
+Sulla Vita vera l'app parte. Le bolle della 0.1 venivano rifiutate con 80AF5500: questa versione le prepara in ux0:temp, come fa VitaShell. Da provare.
 
 ## Come si usa
 

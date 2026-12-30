@@ -1,8 +1,8 @@
-# UMA Diver 0.1 beta
+# UMA Diver 0.2 beta
 
 Shows the games and apps that are on uma0: (Vita, homebrew, PSP and PS1), starts them and makes their bubbles in the LiveArea. ux0: stays mounted where it is.
 
-Never tried on a real console.
+The app starts on a real console. The bubbles of 0.1 were refused with 80AF5500: this version prepares them in ux0:temp, as VitaShell does. Still to be tried.
 
 ## How to use it
 

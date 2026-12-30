@@ -1,14 +1,17 @@
-@uma-diver|1|0.1 beta|2026-12-30|uma-diver/preview.png||UMA Diver
+@uma-diver|2|0.2 beta|2026-12-30|uma-diver/preview.png||UMA Diver
+=New: the bubbles are made in the only folder from which the Vita accepts them. 0.1 got 80AF5500.
 =Shows what is on uma0: with its icons (Vita games, homebrew, PSP and PS1), starts it and makes its bubbles. ux0: stays where it is.
 =The plugin is inside the app: turn it on from the app's menu until the restart, and install it for good only when a game has started. Here only the app is installed.
 =It deletes no files. Never tried on a Vita: start with a small game that you have a copy of.
 =Do not delete its bubbles from the LiveArea: that also deletes the saves on ux0:.
+=it Nuovo: le bolle nascono nella sola cartella da cui la Vita le accetta. Con la 0.1 usciva 80AF5500.
 =it Mostra cosa c'è in uma0: con le icone (giochi Vita, homebrew, PSP e PS1), lo avvia e ne crea le bolle. ux0: resta dov'è.
 =it Il plugin è dentro l'app: lo accendi dal suo menu fino al riavvio, e lo installi in modo permanente solo dopo che un gioco è partito. Da qui si installa solo l'app.
 =it Non elimina nessun file. Mai provata su una Vita: comincia da un gioco piccolo di cui hai una copia.
 =it Non eliminare le sue bolle dalla LiveArea: cancella anche i salvataggi su ux0:.
-+uma-diver/UMADiver.vpk|234981|AD0DFAF7|ux0:data/uma-diver/
++uma-diver/UMADiver.vpk|235395|8FFCCED8|ux0:data/uma-diver/
 !SPDWUMA01|UMADiver.vpk
+?The bubble of a Vita game: no more 80AF5500. If there is another code, send it
 ?Before you start: copy ur0:tai/config.txt to a PC
 ?It opens, and the list has everything that is on uma0:, with icons and names
 ?A PSP or PS1 game starts (it needs Adrenaline, AdrBubbleBooter and the bubble of RetroFlow or Vita Launcher)
@@ -18,6 +21,7 @@
 ?Restart the Vita: without the plugin that bubble must not start, nothing else changes
 ?Only if all of this works: START, Install the plugin for good, then restart
 ?If something goes wrong send ur0:data/umadiver/log.txt
+?it La bolla di un gioco Vita: niente più 80AF5500. Se esce un altro codice, mandalo
 ?it Prima di iniziare: copia ur0:tai/config.txt sul PC
 ?it Si apre, e l'elenco ha tutto quello che c'è in uma0:, con icone e nomi
 ?it Un gioco PSP o PS1 parte (servono Adrenaline, AdrBubbleBooter e la bolla di RetroFlow o Vita Launcher)
