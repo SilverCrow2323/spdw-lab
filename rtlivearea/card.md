@@ -1,10 +1,10 @@
-# RtLiveArea Shin 3.0 test 1
+# RtLiveArea Shin 3.0 test 2
 
 Hides the system apps you do not use from the LiveArea, without leaving gaps. It is a new program: it takes the place of the old RtLiveArea, if it is there.
 
 ## Where it is
 
-Settings, first page: System Applications.
+Settings, first page: System Applications, right below Settings Deploy.
 
 ## How to use it
 
@@ -17,13 +17,13 @@ Settings, first page: System Applications.
 - Group and Hide: the other icons close the gaps, and pages left empty go away
 - Hide in Place: the gap stays where the icon was
 
-## Rt:LiveArea active
+## Hide the Selected Applications
 
 Off, every app comes back. Your choices are kept for the next time.
 
 ## Before you take the plugin off
 
-Turn "Rt:LiveArea active" off and press "Apply and Restart". If you take it off first, the hidden apps stay hidden.
+Turn "Hide the Selected Applications" off and press "Apply and Restart". If you take it off first, the hidden apps stay hidden.
 
 ## If something goes wrong
 

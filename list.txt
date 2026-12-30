@@ -1,9 +1,9 @@
-@rtexplorer|2|1.1 test 1|2026-12-29|rtexplorer/preview.png|INSTALLP_DESC_RTEXPLORER|Esplora Risorse
-=The entry in Settings now opens a real app: File Manager by WolffsRoom, or VitaShell. No more pages of its own inside Settings, which stopped it.
+@rtexplorer|3|1.1 test 2|2026-12-30|rtexplorer/preview.png|INSTALLP_DESC_RTEXPLORER|Esplora Risorse
+=It takes much less memory in Settings, so the pages of the other plugins stay.
 =If File Manager is not there, AutoPlugin 3.2.0 downloads it.
-=it La voce nelle Impostazioni ora apre un'app vera: File Manager di WolffsRoom, o VitaShell. Niente più pagine sue dentro le Impostazioni, che le bloccavano.
+=it Usa molta meno memoria nelle Impostazioni, così restano anche le pagine degli altri plugin.
 =it Se File Manager non c'è, lo scarica AutoPlugin 3.2.0.
-+rtexplorer/rtexplorer.suprx|8680|2A66D1EA|ur0:tai/
++rtexplorer/rtexplorer.suprx|8804|454C0490|ur0:tai/
 #NPXS10015|ur0:tai/rtexplorer.suprx
 ?Open File Manager: the app starts
 ?Without File Manager: AutoPlugin opens and asks to download it
@@ -15,10 +15,10 @@
 ?it Le Impostazioni non si bloccano più
 %rtexplorer/card.md
 %it rtexplorer/card.it.md
-@settings-deploy|5|2.0 test 5|2026-12-30|settings-deploy/preview.png|INSTALLP_DESC_SETTINGSDEPLOY|Settings Deploy
-=File Manager and Restart always work, also with the switch off. It does not install firmware yet.
-=it File browser e Riavvia funzionano sempre, anche con la spunta spenta. Non installa ancora firmware.
-+settings-deploy/settingsdeploy.suprx|17524|FB3D62D7|ur0:tai/
+@settings-deploy|6|2.0 test 6|2026-12-30|settings-deploy/preview.png|INSTALLP_DESC_SETTINGSDEPLOY|Settings Deploy
+=It takes much less memory in Settings: with RtLiveArea on, its page could be missing. File Manager and Restart always work.
+=it Usa molta meno memoria nelle Impostazioni: insieme a RtLiveArea la sua pagina poteva mancare. File browser e Riavvia funzionano sempre.
++settings-deploy/settingsdeploy.suprx|17636|C86182E8|ur0:tai/
 +settings-deploy/engine.skprx|5176|CD3CAE33|ur0:data/settingsdeploy/
 +settings-deploy/engine.self|6940|93B1C07F|ur0:data/settingsdeploy/
 +settings-deploy/cfgk_v05.skprx|5828|61B9A678|ur0:data/settingsdeploy/
@@ -44,32 +44,34 @@
 ?it Strumenti > Prova: avvia il nostro motore. Uno schermo scuro con alcune righe, Cerchio chiude
 %settings-deploy/card.md
 %it settings-deploy/card.it.md
-@rtlivearea|3|Shin 3.0 test 1|2026-12-30|rtlivearea/preview.png||RtLiveArea Shin
-=All new: it only hides the system apps you do not use, from a new entry in Settings: System Applications.
+@rtlivearea|4|Shin 3.0 test 2|2026-12-30|rtlivearea/preview.png||RtLiveArea Shin
+=It takes much less memory in Settings: with Settings Deploy on, one of the two pages could be missing. Each app has a picture of its own kind.
 =It takes the place of the old RtLiveArea. The choices are used after Apply and Restart.
 =Before you take it off: turn it off and press Apply and Restart, or the hidden apps stay hidden.
-=it Tutto nuovo: nasconde solo le app di sistema che non usi, da una nuova voce nelle Impostazioni: Applicazioni di Sistema.
+=it Usa molta meno memoria nelle Impostazioni: insieme a Settings Deploy una delle due pagine poteva mancare. Ogni app ha un simbolo adatto.
 =it Prende il posto del vecchio RtLiveArea. Le scelte valgono dopo Applica e riavvia.
 =it Prima di toglierlo: spegnilo e premi Applica e riavvia, o le app nascoste restano nascoste.
-+rtlivearea/rtlivearea.suprx|23832|C2A6FA72|ur0:tai/
++rtlivearea/rtlivearea.suprx|24536|8EF92424|ur0:tai/
 #main|ur0:tai/rtlivearea.suprx
 #NPXS10015|ur0:tai/rtlivearea.suprx
 #NPXS10016|ur0:tai/rtlivearea.suprx
 ?First, copy ur0:shell/db/app.db to a PC
+?Order in Settings: HENkaku, Settings Deploy, System Applications
 ?System Applications is in the first page of Settings, and lists the apps
 ?An app: its description, and Open the Application starts it
 ?Hide one app, Apply and Restart: it is gone and there is no gap
 ?The same with Hide in Place: the gap stays
 ?The hidden app still opens from Settings
-?Rt:LiveArea active off, Apply and Restart: everything is back where it was
+?Hide the Selected Applications off, Apply and Restart: everything is back where it was
 ?The old styles and quick panel are gone
 ?it Per prima cosa copia ur0:shell/db/app.db sul PC
+?it Ordine nelle Impostazioni: HENkaku, Prepara la console, Applicazioni di Sistema
 ?it Applicazioni di Sistema è nella prima pagina delle Impostazioni, con l'elenco delle app
 ?it Un'app: la sua descrizione, e Avvia l'applicazione la apre
 ?it Nascondi un'app, Applica e riavvia: non c'è più e non c'è il buco
 ?it Lo stesso con Nascondi sul posto: resta il buco
 ?it L'app nascosta si apre ancora dalle Impostazioni
-?it Rt:LiveArea attivo spento, Applica e riavvia: torna tutto com'era
+?it Nascondi applicazioni selezionate spento, Applica e riavvia: torna tutto com'era
 ?it I vecchi stili e il pannello rapido non ci sono più
 %rtlivearea/card.md
 %it rtlivearea/card.it.md

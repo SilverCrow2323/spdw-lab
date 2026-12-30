@@ -1,10 +1,10 @@
-# RtLiveArea Shin 3.0 test 1
+# RtLiveArea Shin 3.0 test 2
 
 Nasconde dalla LiveArea le app di sistema che non usi, senza lasciare buchi. È un programma nuovo: prende il posto del vecchio RtLiveArea, se c'è.
 
 ## Dove si trova
 
-Impostazioni, prima pagina: Applicazioni di Sistema.
+Impostazioni, prima pagina: Applicazioni di Sistema, subito sotto Settings Deploy.
 
 ## Come si usa
 
@@ -17,13 +17,13 @@ Impostazioni, prima pagina: Applicazioni di Sistema.
 - Raggruppa e nascondi: le altre icone chiudono i buchi e le pagine rimaste vuote spariscono
 - Nascondi sul posto: resta il buco dove c'era l'icona
 
-## Rt:LiveArea attivo
+## Nascondi applicazioni selezionate
 
 Spento, tornano tutte le app. Le tue scelte restano per la prossima volta.
 
 ## Prima di togliere il plugin
 
-Spegni "Rt:LiveArea attivo" e premi "Applica e riavvia". Se lo togli prima, le app nascoste restano nascoste.
+Spegni "Nascondi applicazioni selezionate" e premi "Applica e riavvia". Se lo togli prima, le app nascoste restano nascoste.
 
 ## Se qualcosa va storto
 
