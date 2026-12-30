@@ -1,3 +1,34 @@
+@uma-diver|1|0.1 beta|2026-12-30|uma-diver/preview.png||UMA Diver
+=Shows what is on uma0: with its icons (Vita games, homebrew, PSP and PS1), starts it and makes its bubbles. ux0: stays where it is.
+=The plugin is inside the app: turn it on from the app's menu until the restart, and install it for good only when a game has started. Here only the app is installed.
+=It deletes no files. Never tried on a Vita: start with a small game that you have a copy of.
+=Do not delete its bubbles from the LiveArea: that also deletes the saves on ux0:.
+=it Mostra cosa c'è in uma0: con le icone (giochi Vita, homebrew, PSP e PS1), lo avvia e ne crea le bolle. ux0: resta dov'è.
+=it Il plugin è dentro l'app: lo accendi dal suo menu fino al riavvio, e lo installi in modo permanente solo dopo che un gioco è partito. Da qui si installa solo l'app.
+=it Non elimina nessun file. Mai provata su una Vita: comincia da un gioco piccolo di cui hai una copia.
+=it Non eliminare le sue bolle dalla LiveArea: cancella anche i salvataggi su ux0:.
++uma-diver/UMADiver.vpk|234981|AD0DFAF7|ux0:data/uma-diver/
+!SPDWUMA01|UMADiver.vpk
+?Before you start: copy ur0:tai/config.txt to a PC
+?It opens, and the list has everything that is on uma0:, with icons and names
+?A PSP or PS1 game starts (it needs Adrenaline, AdrBubbleBooter and the bubble of RetroFlow or Vita Launcher)
+?START, Turn the plugin on until restart: the top of the screen says that it is on
+?A small Vita game: Triangle, make its bubble, then X. Does it start?
+?Its saves are there after you close it and open it again
+?Restart the Vita: without the plugin that bubble must not start, nothing else changes
+?Only if all of this works: START, Install the plugin for good, then restart
+?If something goes wrong send ur0:data/umadiver/log.txt
+?it Prima di iniziare: copia ur0:tai/config.txt sul PC
+?it Si apre, e l'elenco ha tutto quello che c'è in uma0:, con icone e nomi
+?it Un gioco PSP o PS1 parte (servono Adrenaline, AdrBubbleBooter e la bolla di RetroFlow o Vita Launcher)
+?it START, Accendi il plugin fino al riavvio: in alto dice che è acceso
+?it Un gioco Vita piccolo: Triangolo, crea la bolla, poi X. Parte?
+?it I salvataggi ci sono ancora dopo averlo chiuso e riaperto
+?it Riavvia la Vita: senza plugin quella bolla non deve partire, il resto non cambia
+?it Solo se tutto questo va: START, Installa il plugin in modo permanente, poi riavvia
+?it Se qualcosa va storto manda ur0:data/umadiver/log.txt
+%uma-diver/card.md
+%it uma-diver/card.it.md
 @rtexplorer|4|1.1 test 3|2026-12-30|rtexplorer/preview.png|INSTALLP_DESC_RTEXPLORER|Esplora Risorse
 =It takes much less memory in Settings, so the pages of the other plugins stay.
 =If File Manager is not there, AutoPlugin 3.2.0 downloads it.
