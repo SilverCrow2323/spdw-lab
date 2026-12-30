@@ -1,0 +1,647 @@
+KNOW 1 it
+P	quickmenureborn.suprx	QuickMenuReborn		0		main	Library for developers to easily add their own widgets, to the vita's Quick Menu.
+P	0syscall6.skprx	0syscall6		0		KERNEL	Un plugin che patcha il lv0 della Playstation Vita nel secure_kernel syscall 6 (Controlla SELF/RVK)
+P	8bitvita.skprx	8BitVita		0		KERNEL	Basically just X1Vita but with 8bitdo vid, pid, & mappings. (Compatible 8bitdo controllers: Lite, Pro, Pro+, Pro 2, & Zero 2)
+P	adrenaline_kernel.skprx	Adrenaline		0		KERNEL	Ti permette di eseguire Adrenaline con un solo tocco. Note: Adrenaline´s latest version must be installed
+P	adrenaline-native-res.suprx	Adrenaline Native Res		0		PSPEMUCFW	Giochi PSP disegnati a 960x544, come lo schermo della Vita. Serve Adrenaline 8
+P	adrenaline_usb_enabler.suprx	Adrenaline usb enabler		0		ALL	PSVita plugin to enable usb pairing between adrenaline and ps2/ps3
+P	alienhook.suprx	Alien Shooter DLC unlocker		0		?	Alien Shooter DLC unlocker. You need to run the game atleast once with plugin for DLCs to unlock.
+P	allefresher_vita.suprx	Allefresher plugin	3.60 3.65	0		?	A set of CFW plugins for patching LittleBigPlanet games to allow connecting to custom servers.
+P	analogsenhancer.skprx	AnalogsEnhancer		0		KERNEL	Questo piccolo plugin del kernel consente agli utenti di migliorare la propria esperienza con gli analogici PSVITA
+P	analogsenhancer_mod.skprx	AnalogsEnhancer MOD		0		KERNEL	Fork di AnalogsEnhancer che aggiunge deadzone esterna e scaling a entrambe le levette analogiche. Sostituisce il binario AnalogsEnhancer originale.
+P	analogstickdisable.skprx	AnalogStickDisable		0		KERNEL	Plugin per disattivare completamente la levetta analogica della PSVita
+P	analogstickdisable_leftonly.skprx	AnalogStickDisable Left Only		0		KERNEL	Disabilita la levetta analogica sinistra PSVITA
+P	analogstickdisable_lefttoright.skprx	AnalogStickDisable Left To Right		0		KERNEL	Assegna la levetta sinistra della PSVita come levetta destra
+P	analogstickdisable_rightonly.skprx	AnalogStickDisable Right Only		0		KERNEL	Disabilita la levetta analogica destra PSVITA
+P	analogstickdisable_righttoleft.skprx	AnalogStickDisable Right To Left		0		KERNEL	Assegna la levetta destra della PSVita come levetta sinistra
+P	analogstickdisable_swapleftandright.skprx	AnalogStickDisable Swap Left To Right		0		KERNEL	Scambia il funzionamento della grafica analogica sinistra e destra della PSVita
+P	animbubble.suprx	AnimBubble	3.60	0		main	Bolle animate per le app che portano un icon0.gif. Solo 3.60
+P	ef2uma.suprx	ARK-4's ef2uma plugin		0		NPUZ01234	ARK-4: mostra uma0:pspemu/ come memoria interna di PSP Go (ef0), così usi le due memorie insieme
+P	ef2xmc.suprx	ARK-4's ef2xmc plugin		0		NPUZ01234	Enabling PSP Go's ef0 (Internal Memory) and redirecting it to PS Vita's xmc0:pspemu/, while leaving the original mapping of ms0 to ux0:pspemu/ intact, allowing both devices to be accessed at the same time.
+P	autoboot.suprx	Autoboot		0		main	Questo plugin avvia automaticamente un'applicazione subito dopo che si avvia Enso come AutoStart usava fare su PSP
+P	bettertrackplug.skprx	BetterTrackPlug		0		KERNEL	Semplice plugin che ti consente di tenere traccia del tempo che passi nei tuoi giochi.
+P	bl2perf.suprx	bl2perf		0		?	Borderlands 2 più fluido: nelle prove del suo autore da 20 a oltre 33 FPS di media, insieme a VitaGrafix a 720x408 e overclock.
+P	bluetoothturbo_aac.skprx	Bluetooth Turbo AAC codec		0		KERNEL	Modulo AAC opzionale per Bluetooth Turbo. Installa prima il pacchetto base. L'encoder è un port non ufficiale e non è garantito dal titolare del codec.
+P	bluetoothturbo_aptx.skprx	Bluetooth Turbo aptX codec		0		KERNEL	Modulo aptX opzionale per Bluetooth Turbo. aptX HD è sperimentale. Installa prima il pacchetto base e verifica che le cuffie supportino il codec.
+P	bluetoothturbo_kernel.skprx	Bluetooth Turbo		0		KERNEL	Migliora compatibilità e latenza dell'audio Bluetooth e mostra la batteria delle cuffie. Firmware 3.60–3.74; i moduli codec AAC, aptX e LDAC opzionali non vengono installati.
+P	bluetoothturbo_ldac.skprx	Bluetooth Turbo LDAC codec		0		KERNEL	Modulo LDAC opzionale per Bluetooth Turbo. La modalità Adaptive è sperimentale. Installa prima il pacchetto base e verifica che le cuffie supportino LDAC.
+P	bootmenu.skprx	BootMenu		0		KERNEL	Menu di avvio in stile GRUB per lanciare VitaLinux Baremetal Loader. Pensato per Enso; con SD2Vita deve essere caricato dopo il plugin di archiviazione oppure il payload va messo sulla memory card Sony. Tieni Triangolo/POWER dopo il logo PS per saltarlo.
+P	bootsound.suprx	BootSound		0		main	This plugin can play a WAV file as a custom boot jingle on PS Vita/PS TV at boot.
+P	capunlocker.skprx	CapUnlocker		0		KERNEL	Unlocks some non-game capabilities for PS Vita homebrew apps. Currently available: Allow mounting some virtual drives like cache0: and Allow using 4th core for game applications.
+P	catherinefbhd.suprx	Catherine Full Body HD 1280x720		0		?	This patch changes the 3D render and framebuffer resolutions of Persona 4 Golden on the Vita and PSTV to 1920x1080 or 1280x720. (Require Sharpscale plugin)
+P	cidspoof.skprx	cidSpoofer		0		KERNEL	Permette lo Spoof del CID (ConsoleID) su PSVITA(Potrebbe essere utilizzato per sbannare la console dal PSN)
+P	coldboot_reset.skprx	coldboot		0		KERNEL	Esegue un solo riavvio automatico dopo un'accensione completa per aggirare instabilità all'avvio a freddo. Tenere premuto Select o R all'accensione per saltarlo una volta.
+P	colorfuldebug.suprx	ColorfulDebug		0		?	Apre il menu di debug rimasto dentro IA/VT Colorful.
+P	combo_peel.skprx	ComboPeel		0		KERNEL	Sblocca la schermata di blocco con levetta sinistra verso il basso + Croce, riproducendo l'animazione di apertura. Include anche una VPK companion opzionale.
+P	input_receiver.skprx	Console Dock Input Receiver		0		KERNEL	Per PS4 modificata con VITA4 o PS5 con VITA5: il controller della console gioca sulla Vita attraverso il cavo USB. Serve l'app VitaUSBStream; il resto va sulla console.
+P	coreunlocker80000h.skprx	CoreUnlocker80000H		0		KERNEL	Plugin for PS Vita that allows game mode applications to use system-reserved CPU core (CPU3)
+P	cpuaffinitychanger.skprx	Cpu Affinity Changer		0		KERNEL	Questo plugin modifica la maschera di affinità della CPU delle applicazioni di sistema di PS Vita in tutto il core dell'utente, aumentandone le prestazioni.
+P	cpu_tweaks.skprx	CPU Tweaks		0		KERNEL	Attiva i prefetcher hardware Cortex-A9/PL310 della Vita. Include cpu_tweaks.ini in profilo prudente enable=once: verificare la stabilità prima di passare a enable=on. Richiede firmware 3.60–3.74.
+P	custom_boot_splash.skprx	Custom Boot Splash		0		KERNEL	Questo plugin può visualizzare/personalizzare il Boot Splash su PS Vita/PSTV all'avvio. Richiede ENSO
+P	custom_warning.suprx	Custom Warning	3.60 3.65	0		main	Consente di impostare un messaggio di avviso personalizzato anziché l'avviso di epilessia all'avvio con ENSO
+P	deplayenabler.suprx	DePlayEnabler		0		NPXS10010	Enable video debug play mode with the ability to change sd0 and ux0 folder path from configuration file.
+P	derinclocks.skprx	DerInClocKS		0		KERNEL	Plugin che permette di visualizzare i valori di clocks OSD.
+P	divasplit.suprx	divasplit		0		?	60 fps più stabili in Project DIVA X, f e f 2nd, da usare con le loro patch VitaGrafix. EU e US 1.00. Gli interruttori sono nel Quick Menu se hai QuickMenuReborn.
+P	dmr.skprx	DMR		0		KERNEL	Plugin kernel che consente ai giochi homebrew compatibili di richiedere più memoria principale, fino a 381 MiB.
+P	dolcepolce.suprx	DolcePolce		0		main	Rimuove i controlli della Blacklist su PSTV (VITA/PSP/PS1/PSM)
+P	download_enabler.suprx	Download Enabler		0		main	Permette di scaricare i file dal tuo browser
+P	ds34vita.skprx	ds34vita		0		KERNEL	Combines functionality of xerpi's ds4vita and ds3vita. Alows to use up to two controllers at the same time.
+P	ds3ext.skprx	ds3ext		0	ds3.skprx	KERNEL	Helper kernel per usare il modulo ufficiale di connessione DualShock 3 sui modelli non PS TV. Richiede che ds3.skprx venga caricato prima.
+P	ds3vita.skprx	ds3vita		0		KERNEL	Controlla la tua PSVita utilizzando un DualShock 3
+P	ds4ambi.skprx	DS4Ambi		0		KERNEL	Cambia il colore della lightbar del DualShock 4 in base al colore dominante sullo schermo. Richiede un controller DS4 connesso.
+P	ds4touch.skprx	ds4touch		0		KERNEL	Adds ds4 touchpad support (ds4vita way) to PS TV and Vita with MiniVitaTV.
+P	ds4vita.skprx	ds4vita		0		KERNEL	Controlla la tua PSVita utilizzando un DualShock 4
+P	ds4vita_jp.skprx	ds4vita Japanese Layout		0		KERNEL	Variante di ds4vita che scambia Croce e Cerchio per il layout giapponese. Sostituisce il binario ds4vita standard.
+P	dsmotion.skprx	DSMotion		0		KERNEL	Supporto DualShock motion control per PlayStation TV
+P	dt2s.suprx	dt2s-vita (whole screen)		0		ALL	This version works if you tap anywhere on the screen twice. The only reason this version is not recommended because ocassionally you may tap the touch screen twice when you didn't want to.
+P	dt2s_statusbar.suprx	dt2s-vita		0		main	(Recommended) This version only works if you touch the very top part of your touchscreen. In SceShell (homescreen) this would be the status bar. This works more similarly to Android's double tap to sleep feature which is used on the status bar.
+P	aciddumper.skprx	Dumping addcont IDs		0		KERNEL	Applicazione che può essere utile per individuare DLC falsi
+P	dynclockvita.suprx	DynClockVita		0		?	Controllo dinamico automatico di overclock/underclock. Si apre con SELECT + SU e si chiude con SELECT + GIÙ. Non combinarlo con altri plugin di gestione clock.
+P	dejavu.skprx	déjàvu: Vita SaveState Plugin		0		KERNEL	Consente di creare un'istantanea della RAM in qualsiasi momento e ripristinarla in seguito. Ti consente di salvare nei giochi in cui non è ufficialmente possibile. Un potenziale caso d'uso per gli sviluppatori è il downgrade/aggiornamento temporaneo del firmware (nella RAM) per testare le cose (questo non è stato ancora testato)
+P	emergencymount.skprx	EmergencyMount		0		KERNEL	This plugin provides a brick protection for Vita. Simply hold triangle on boot and you will be presented with a menu to mount partitions (the same ones as Vitashell plus ur0) over USB. You can then use your computer to resolve the issue.
+P	engram.suprx	Engram		0		main	Font, temi ed effetti per la LiveArea, da Impostazioni > Sistema. L'app abbinata scarica i font.
+P	rtexplorer.suprx	Esplora Risorse (File Explorer)	3.60 3.65	0		NPXS10015	Una voce nelle Impostazioni della Vita che apre l'app File Manager di WolffsRoom, o VitaShell. Se File Manager non c'è, lo scarica questa app. Beta.
+P	fakecamera.suprx	FakeCamera (PSTV)		1	kuio.skprx	?	Plugin di compatibilità per PlayStation TV che simula le risposte delle API camera per i giochi che si bloccano su PSTV. I moduli opzionali per usare immagini BMP non sono inclusi.
+P	fd_fix.skprx	FdFix		0		KERNEL	This plugin fixes an issue in PS Vita homebrews where file descriptors are invalidated after suspend and resume.
+P	fontredirect.suprx	fontRedirect		0		main	Sostituisce il font di sistema con ux0:data/font/font.otf. Metti lì il font prima di riavviare.
+P	forcelang.suprx	forcelang		0		ALL	Un plugin utile per taiHEN per l'override della lingua di un'applicazione
+P	fpsvita-kernel.skprx	fpsvita		0	ioplus.skprx	KERNEL	Meno ritardo dei comandi, fps a schermo e limiti di fotogrammi, dal Quick Menu
+P	framecapper20.suprx	Framecapper 20 FPS		0		?*	Limita un gioco a 20 FPS, per giochi che usano già il V-Sync.
+P	framecapper30.suprx	Framecapper 30 FPS		0		?*	Limita un gioco a 30 FPS, per giochi che usano già il V-Sync.
+P	framecounter.suprx	Framecounter		0		ALL	Si tratta di un piccolo plugin che funziona come un contatore FPS. Sul lato superiore sinistro della schermata mostrerà un contatore FPS.
+P	freepsm.suprx	FreePSM		0		ALL	Abilita debug PSM InAppPurchases in PSM Runtime su console retail
+P	fruitpeel.suprx	Fruitpeel		0		main	Change lockscreen background wallpaper (PNG with 8 bit palette non-interlaced. Up to a maximum size of 896x448. The file size up to a maximum of 512 KiB)
+P	ftpeverywhere.suprx	ftpeverywhere		0		main	Questo plugin abilita perennemente il FTP in background.Utilizzarlo con shellsecbat MOD.
+P	fuckpsse.suprx	FuckPSSE		0		ALL	Un plugin to Dump & Decrypt PSSE-Protected Games.
+P	gow_psdv2.suprx	God of War 1 and 2 544p		0		?	God of War 1 e 2 a 544p, versioni europea e USA: l'1 a FPS liberi, il 2 a 30. Spegni VitaGrafix per questo gioco
+P	gr544p.suprx	Gravity Rush 544p		0		?	Patch di risoluzione a 544p e ottimizzazioni grafiche esclusivamente per Gravity Rush. Non abilitarla globalmente.
+P	hbredirect.suprx	hbRedirect		0	ioplus.skprx	ALL	Reindirizza l'accesso ux0 delle applicazioni homebrew verso altre partizioni montate, come uma0 o imc0, per spostare i dati su memoria secondaria.
+P	hd1_tpv.suprx	HELLDIVERS Third Person		0		?	HELLDIVERS in terza persona, con la telecamera dietro la spalla come nel secondo. Versione US con l'ultimo aggiornamento. Beta: provato da soli, poco in coop.
+P	honripper.suprx	HonRipper		0		?	HonRipper è il plugin per l'applicazione PS Vita Sony Reader (PCSC80012) progettato per estrarre i contenuti del formato libro .MNH (Marlin-Hon) di Sony.
+P	infinitenet.suprx	InfiniteNet		0		ALL	Questo plugin impedisce ai giochi di disabilitare le funzionalità di rete
+P	iostaging.skprx	IOStaging Vita		0		KERNEL	Plugin to improve PS Vita sequential I/O speeds
+P	jamaisvu.skprx	JamaisVu	3.60 3.65	0		KERNEL	Salva tutta la console in ogni momento e la riporta lì: Start + Su
+P	kubridge.skprx	Kubridge		0		KERNEL	Kernel-user bridge module for PS Vita (Needed for ported MaxPayne game)
+P	lastseconds.suprx	LastSeconds Fork		0		main	Aggiunge i secondi all'orologio della barra di stato della LiveArea.
+P	pspemu-colour-crunch.skprx	LCD Colour Space Changer		0		KERNEL	Change the LCD colour space with one click and force colour space settings in PSPEmu applications(only for PSVITA 2000).
+P	livearea_no_confirmation.suprx	LiveArea No Confirmation		0		main	Salta la richiesta di chiudere l'app in esecuzione quando ne avvii un'altra dalla LiveArea. L'app precedente viene comunque chiusa normalmente. Firmware 3.60–3.74.
+P	livearea_nolimits.suprx	LiveArea NoLimits		0		main	Aumenta i limiti LiveArea (50 pagine, 500 icone, 4000 app)
+P	livearea_search.suprx	LiveArea Search		0		main	Cerca giochi e app direttamente dalla LiveArea.
+P	livesky.suprx	LiveSky		0		?	Reindirizza le richieste api.twitter.com di LiveTweet a un ponte BlueSky (testato con LiveTweet USA PCSA00045). Nota: usa HTTP in chiaro.
+P	lolicon.skprx	LOLIcon		0		KERNEL	Plugin che consente l'overclocking della PSVITA a 500 MHz (Prestare molta attenzione) (SELECT + TASTO SU abilita menu. SELECT + TASTO GIU chiude il menu)
+P	lolita444.skprx	lolita444		0		KERNEL	Imposta il clock PSVita su 444 mhz per tutto il tempo e disabilita le limitazioni come bassa luminosità e nessuna connessione Wi-Fi su giochi intensivi.
+P	lolita500.skprx	lolita500		0		KERNEL	Imposta il clock PSVita al massimo per tutto il tempo e disabilita le limitazioni come bassa luminosità e nessuna connessione Wi-Fi nei giochi intensivi
+P	lowmemmode.suprx	LowMemMode		0		main	Avvia le applicazioni di sistema con un gioco di memoria ampliato in background
+P	mac_address_spoofer.skprx	Mac address spoofer		0		KERNEL	Plugin kernel per falsificare l'indirizzo MAC della Vita. Non combinarlo con randomize-mac e considera le conseguenze su rete e router.
+P	mac-address-hidden.suprx	Mac-Address-Hidden		0		NPXS10015	Nasconde l'indirizzo MAC della Vita nell'interfaccia di sistema. Non randomizza né modifica il vero indirizzo di rete.
+P	mafuinput.skprx	Magic Automatic Fake User Input		0		KERNEL	MAFU-I is a plugin that lets you record the input you provide to your PSVita and play it back whenever you need to. The capture will be saved in ur0:/data/MAFU-I/capture.dat
+P	makepsmgreatagain.suprx	MakePsmGreatAgain		0		PCSI00007	Modifica le applicazioni PlayStation Mobile Developer: ripristina il comportamento delle licenze di pubblicazione e l'accesso USB seriale. Solo per setup di sviluppo PSM.
+P	mikuar.suprx	Mikuar (Miku AR Stage)		0		?	Avvia Miku AR Stage in qualsiasi data
+P	minivitatv.skprx	MiniVitaTV		0		KERNEL	Ti permette di giocare partite multiplayer locali sulla tua PS Vita con un massimo di 4 amici
+P	mk9hook_vita.suprx	MK9HookVita		0		?	Plugin hook per l'edizione europea di Mortal Kombat su PS Vita, esclusivamente title ID PCSB00106.
+P	monaural.skprx	Monaural		0		KERNEL	Audio mono e bilanciamento dei canali per Playstation Vita(richiede MonauralConfig.vpk)
+P	music_premium.skprx	Music Premium		0		KERNEL	Abilita la riproduzione di musica in sottofondo per qualsiasi gioco o applicazione.
+P	noavls.skprx	NoAVLS		0		KERNEL	Plugin che disabiliterà permanentemente AVLS su PSVITA
+P	noled.skprx	noled		0		KERNEL	noled è un semplice plugin per disattivare il LED del tasto home della PS Vita.
+P	nolockscreen.suprx	NoLockScreen		0		main	Disattiva la schermata di blocco su PSVita
+P	nonpdrm.skprx	NoNpDrm		0		KERNEL	Permette di bypassare la protezione DRM su qualsiasi contenuto PS Vita
+P	nonpdrm_un.skprx	NoNpDrm Unofficial		0		KERNEL	Ti permette di bypassare la protezione DRM su qualsiasi contenuto PS Vita (MOD non ufficiale)
+P	nopowerlimits.skprx	NoPowerLimits		0		KERNEL	Un plugin che rimuove alcune restrizioni poste da ScePower.
+P	nopslock.suprx	noPsLock		0		?	Impedisce ad app ufficiali e homebrew di bloccare il tasto PS. Si attiva gioco per gioco: per tutti insieme bloccherebbe la shell.
+P	nopsmdrm.skprx	NoPsmDrm		0		KERNEL	Permette di bypassare la protezione DRM sui contenuti di gioco PSM
+P	nopsmwhitelist.skprx	NoPsmWhitelist		1		KERNEL	Disabilita la whitelist di PlayStation TV per i giochi PlayStation Mobile. Solo hardware PlayStation TV.
+P	nopspemudrm_kern.skprx	NoPspEmuDrm		0		KERNEL	A plugin to bypass all PSPEmu DRM Checks, so you can play digital PSP or PS1 game backups; or of course- games you legitimately own but on another PSN Account
+P	nopspemudrm_kern_mod.skprx	NoPspEmuDrm Mod ARK-V		0		KERNEL	(Special for ARK) A plugin to bypass all PSPEmu DRM Checks, so you can play digital PSP or PS1 game backups; or of course- games you legitimately own but on another PSN Account
+P	nosharedfb.suprx	NoSharedFb		0		main	Consente di aggirare i problemi di framebuffer condivisi dopo il ciclo di sospensione/ripresa per le applicazioni homebrew eseguite in modalità di sistema. ma usa l'implementazione standard di framebuffer.
+P	nosleep.skprx	nosleep		0		KERNEL	Questo è solo un semplice plugin per taihen/enso Vita che disabilita il timer dello stand-by.
+P	notrophymsg.suprx	NoTrophyMsg		0		main	Disabilita il messaggio dei suggerimenti dei trofei quando lanci un'applicazione collegato a un altro account. Utile se cambi continuamente account
+P	notrpdrm.suprx	NoTrpDrm		0		main	NoTrpDrm is a plugin that enables official trophies pack usage with sceNpTrophy for homebrews on a PlayStation Vita system.
+P	novsync.suprx	novsync		0		?	Disabilita il vertical sync per singolo gioco. Usalo solo con giochi compatibili: può causare tearing.
+P	oclockvita.suprx	Oclock Vita		0		ALL	Plugin per Overclock CPU/GPU per Taihen (SELECT + UP enable menu. SELECT + DOWN close menu)
+P	padunlock.skprx	PadUnlock		0		KERNEL	Sblocca la schermata di blocco della PS Vita senza toccare il display.
+P	pasteunlock.suprx	PasteUnlock		0		main	Plugin for PS Vita that unlocks hidden copy/paste feature in system software. To activate copypaste popup press and hold your finger on the text until it zooms in. After that release your finger from the screen and copypaste popup will open.
+P	pasteunlockfix.suprx	PasteUnlockFix		0		main	Versione di PasteUnlock per h-encore: ripristina il popup nascosto di copia/incolla quando HENkaku viene caricato dopo l'avvio.
+P	p4goldenhd_1280x720.suprx	Persona 4 Golden HD 1280x720		0		?	1280x720 can be output to HDMI or USB (udcd Xerpi) or Vita users can enjoy a supersampled image directly on the screen. (Overclocking is required for good performance) framerate is 30 FPS
+P	p4goldenhd_1920x1080.suprx	Persona 4 Golden HD 1920x1080		0		?	1920x1080 can be output to HDMI or Vita users can enjoy a supersampled image directly on the screen. (Overclocking is required for good performance) framerate ranges between 20-30 FPS, with 25-30 FPS in all but the most graphically intensive areas
+P	pluginrpc.suprx	PluginRPC		0		ALL	Mostra su Discord a cosa stai giocando. Metti la tua chiave in ux0:data/pluginrpc/key.txt
+P	pngshot.suprx	pngshot		0		main	pngshot è un plugin per effettuare fantastici screenshot senza filigrana (.PNG)
+P	pngshot-ssu.suprx	pngshot-ssu		0		main	Plugin screenshot PNG con caricamento opzionale su Telegram o Discord tramite un servizio HTTP esterno. Configura solo un endpoint fidato: i caricamenti non sono cifrati.
+P	pocketstationunlocker.skprx	PocketStationUnlocker		0		KERNEL	Forces pocketstation support on all PS1 Classics
+P	f2nd60fps.suprx	Project Diva F 2nd 60FPS		0		?	Patch a 60 FPS per Hatsune Miku: Project DIVA F 2nd. Pensata esclusivamente per quel gioco.
+P	divaf-touch-emu.suprx	Project DIVA f touch emulation		0		?	Project DIVA f: gli scratch del touch posteriore con le levette. Nel gioco scegli il touch posteriore come Scratch Target.
+P	ps-vita-mqtt.suprx	ps-vita-mqtt		0		main	Invia batteria, Wi-Fi e informazioni di sistema a un broker MQTT configurato dall'utente per Home Assistant. Richiede un file di configurazione manuale; traffico HTTP senza TLS.
+P	psmpatch.suprx	PSMPatch		0		ALL	Consente di modificare i giochi del PSM e può essere utilizzato anche per caricare Homebrew PSM.
+P	pso2_psn_bypass.suprx	PSO2 PSN Bypass		0		?	Phantasy Star Online 2 arriva alla lista dei server senza accedere al PSN. Per i server privati.
+P	psonescrot.skprx	PSOneScrot		0		KERNEL	Cattura schermate PNG appropriate per i giochi PS1 (Apri le impostazioni nel menu rapido, Apri le impostazioni ufficiali se usi adrenaline, Seleziona screenshot).
+P	psp2wpp.suprx	psp2wpp		0		main	A PS Vita home background wave add plugin.
+P	psp2xmb.suprx	PSP2XMB		0		main	Sostituisce la LiveArea con un'interfaccia XMB in stile PS3. Installa il plugin e il relativo archivio dati.
+P	pspemu_inet_multithread.suprx	pspemu inet multithread	3.60 3.65	0		ALL	Metà di pspemu inet multithread. Installalo dai plugin PSP, che mette entrambe le parti
+P	vsh.suprx	PSV-VSH MENU		0		ALL	Un plugin per taiHEN con VSH menu per i giochi PSVITA e gli homebrew (L+R+START or L+R+SELECT Apre il VSH menu)
+P	psvita_usb_audio_midi.skprx	psvita-usb-audio-midi		0		KERNEL	Trasforma la Vita in un dispositivo USB MIDI e audio per computer, pensato per il groovebox DS-8 Drumstream.
+P	psvshell.skprx	PSVshell		0		KERNEL	Un altro plugin per overcloccare la PSVITA(SELECT + TASTO SU o SELECT + TASTO GIU per alternare tra 3 modalità GUI)
+P	psvshell_mod.skprx	PSVshell		0		KERNEL	(RaanGi) Yet another overclocking plugin (SELECT + UP or SELECT + DOWN to toggle between 3 GUI modes)
+P	psvshellplus_kernel.skprx	PSVshellPlus	3.60 3.65	0		KERNEL	Advanced Overclock&Info plugin for PS Vita. Provides fully GPU accelerated HUD, accurate memory and FPS tracking with full Quick Menu integration.
+P	qascreenshot.suprx	QAscreenshot		0		main	Plugin che permette di effettuare screenshot di alta qualità su PSVita. Sblocca l'implementazione SceShell dello screenshot del QA nativo
+P	quickmenuminus.suprx	Quick Menu Minus		0		main	Fork di Quick Menu Plus senza marchi PlayStation Plus. Modifica durata della pressione PS, standby/riavvio e sfondi. Non caricarlo insieme a Quick Menu Plus o QuickMenuReborn.
+P	quickmenuplus.suprx	Quick Menu Plus		0		main	Quick Menu Plus merges Quick Power, Quick Volume, and Rapidmenu, as well as adding new features. Power off, restart, and standby buttons, Configurable power buttons, Volume slidebar, Faster Quick Menu open time, Custom background styles.
+P	quick_power.suprx	Quick Power		0		main	Abilita i tasti Spegni, riavvia e sospendi nel menu rapido. Tenere premuto il pulsante di spegnimento per riavviare.
+P	quick_volume.suprx	Quick Volume		0		main	Cambia il volume dal menu rapido della Playstation Vita, proprio come succede su Playstation TV.
+P	quietshot.suprx	Quietshot		0		main	Silenzia il suono di default quando si scatta uno screenshot, una foto, un video o una foto panoramica. Funziona sia su Playstation Vita che su PlayStation TV.
+P	randomize_mac.skprx	randomize-mac		0		KERNEL	Assegna un nuovo indirizzo MAC casuale a ogni avvio. Può interferire con autenticazione Wi-Fi, prenotazioni del router e servizi di rete.
+P	rapidmenu.skprx	RapidMenu		0		KERNEL	Riduce il tempo di apertura del menu rapido da 2 secondi a 200 millisecondi.
+P	rc_collection_fixes.suprx	Ratchet & Clank Collection Patches		0	ioplus.skprx	?	Correzioni e 60 FPS per Ratchet & Clank Collection e per i tre giochi europei. Si attiva solo in quei giochi.
+P	reauth.skprx	reAuth - Use PlayStation Store and sign-in		0		KERNEL	reAuth allows you to use the PlayStation Store and sign in to the PlayStation Network on 3.60-3.65 (Enso is required-PSN spoofing turned on in Henkaku settings, and version spoof set to 3.73)
+P	reboot_menu.suprx	Reboot Menu	3.65	0		main	Aggiunge Riavvia al menu di spegnimento. Solo 3.65
+P	ref00d.skprx	reF00D		0		KERNEL	Un plugin per eseguire programmi che non vengono decrittografati correttamente(bypassa il requisito minimo del firmware).
+P	rehomearcade.suprx	ReHomeArcade		0		?	A plugin for the psv to get all games in ps home arcade for free. European version only.
+P	remapsv2.suprx	remaPSV		0		ALL	remaPSV è un plugin di rimappatura che ti consente di rimappare ogni singolo pulsante della PSVita e di mappare le zone touch e reartouch come pulsanti extra. (START + QUADRATO)
+P	remapsv.suprx	remaPSV		0		ALL	remaPSV è un plugin di rimappatura che ti consente di rimappare ogni singolo pulsante della PSVita e di mappare le zone touch e reartouch come pulsanti extra. (START + QUADRATO)
+P	repad.skprx	RePad		0		KERNEL	Supporto Bluetooth per DualShock 4, DualSense e Switch Pro, con porte separate per i giocatori.
+P	repatch.skprx	Repatch		0		KERNEL	Consente il modding dei giochi crittografati (simile a ux0:patch) e consente di patchare un gioco per bypassare il requisito minimo del firmware
+P	repatch_4.skprx	Repatch		0		KERNEL	Versione precedente di rePATCH che risolve alcuni problemi con la versione 3.0
+P	repatch_ex.skprx	Repatch reLoaded		0		KERNEL	Modification of rePatch that adds Homebrew app0: and ux0:/data migration to other partitions, allowing you to play games with data on different storage.
+P	rerescaler.suprx	reRescaler		0		ALL	Questo plugin sostituisce l'originale rescaler per PSVITA con uno nuovo, permettendo ai giochi in esecuzione una risoluzione non nativa per ottenere miglioramenti grafici grazie al filtraggio degli shader. (Hold START 2secs Locks/Unlocks mode/bilinear mode changing, Hold L 4secs Changes current rescaling mode, Hold R 4secs Enables/Disables bilinear filtering)
+P	resavedata.skprx	reSavedata		0		KERNEL	Plugin that redirects savedata such as games to ux0:resavedata without pfs encryption. (Redirected only if the directory with the title id exists in ux0:resavedata/ like ux0:resavedata/PCSG00001/)
+P	rescreeny.suprx	reScreeny		0		NPXS10036	Plugin che permette di effettuare gli screenshot su PSVita e salvarli in una cartella che prende il nome dal gioco.
+P	reskype.suprx	reSkype		0		main	Fa avviare l'app ufficiale Skype su 3.65 e successivi. La avvia soltanto: Microsoft ha chiuso Skype a maggio 2025
+P	restorepsmdev.suprx	restorepsmdev		0		PCSI00007	Modifiche alle applicazioni di sviluppo PSM (restorepsmdev by Li)
+P	retail_razorconnect.suprx	Retail RazorConnect	3.65 3.67 3.68 3.69 3.70 3.71 3.72 3.73 3.74	0		main	Per chi sviluppa: output della console e profiling dagli strumenti PC
+P	return-to-launcher.suprx	Return to Launcher		0		main	Riapre il tuo launcher quando chiudi un gioco avviato da lì. Sceglilo in ux0:data/ReturnToLauncher/config.txt.
+P	revita.skprx	reVita	3.60 3.65	0		KERNEL	reVita is a plugin for PS Vita / PS TV, which allows you to remap inputs and trigger different actions. It is a continuation of Rinnegatamante's remaPSV, which was fully rewritten as a kernel plugin. (To bring the config menu, press START + SQUARE, customisable under Settings -> Hotkeys.)
+P	revita_extended.skprx	reVita Extended	3.60 3.65	0	ioplus.skprx	KERNEL	reVita con funzioni in più. Sostituisce reVita.
+P	rtlivearea.suprx	RtLiveArea		0		main	Ritirato: sulla console non funzionava bene.
+P	scorehax.suprx	ScoreHax		0		ALL	Instant pro at any game!
+P	screenshot_noshard.suprx	Screenshot NoShard		0		NPXS10036	Salva gli screenshot direttamente in ux0:picture/SCREENSHOT/ senza sottocartelle casuali e senza registrarli nel database Foto. Usa la sezione NPXS10036.
+P	settingsdeploy.suprx	SettingsDeploy	3.60 3.65	0		NPXS10015	Un menu nelle Impostazioni della Vita per preparare la console: app e plugin consigliati, SD2Vita, batteria, limite volume, formattazione (cancella davvero). Le pagine dei firmware non installano ancora.
+P	sharpscale.skprx	Sharpscale		0		KERNEL	Plugin che permette di utilizzare output HDMI nativo 960x544 per PSTV.
+P	shellbat.suprx	Shellbat		0		main	Abilita la percentuale della batteria nella barra di stato
+P	shellbat_mod.suprx	Shellbat Mod		0		main	Questo plugin permette di inserire la percentuale della batteria e indirizzo IP nella barra di stato
+P	shellsecbat.suprx	Shellsecbat		0		main	Abilita la percentuale della batteria nella barra di stato: fusione ShellBat e LastSeconds (SELECT + L o SELECT + R visualize your drive state)
+P	showinfo.suprx	ShowInfo Full		0		ALL	Un semplice plugin che mostra title_id, stitle e app_ver dell'applicazione in esecuzione(versione completa)
+P	showinfolite.suprx	ShowInfo Lite		0		ALL	Un semplice plugin che mostra title_id, stitle e app_ver dell'applicazione in esecuzione.
+P	sceshuttersoundplaydisable.suprx	SoundPlayDisable		0		NPXS10004	Disabilita automaticamente il suono dell'otturatore della fotocamera quando scatti foto o registri video.
+P	startscreenplus.suprx	Start Screen Plus		0		main	Musica e notifiche nella schermata di blocco, e si apre anche col tasto indietro. Prima era Start Screen Music
+P	staybright.skprx	Staybrightby cuevavirus		0		KERNEL	Disattiva l'oscuramento automatico dello schermo mantenendo la sospensione automatica su Playstation Vita.
+P	storagemgr.skprx	StorageMgr		0		KERNEL	Installa il Plugin per SD2VITA (StorageMgr v3.4 by CelesteBlue & Yoti)
+P	sysident.suprx	Sysident		0		NPXS10015	Playstation Vita plugin to show system information in the settings app.
+P	dualsense-driver.skprx	System-Integrated DualSense Driver for PlayStation TV		0		KERNEL	This plugin allows you to use a DualSense controller in the same way as a Dualshock 4 controller on a PlayStation TV, or on a PlayStation Vita with MiniVitaTV
+P	taizeppelin.skprx	Tai Zeppelin		0		KERNEL	Un menu di recupero all'avvio (tieni Quadrato) e un log di ogni plugin che si carica. Trova quello che blocca la Vita.
+P	ddtouchui.suprx	TouchOnVita		0		?	Comandi touch per Darkest Dungeon. Start + L apre il pannello. Versione US, aggiornamento 1.17.
+P	trackplug.suprx	TrackPlug		0		ALL	Conta le ore di gioco. BetterTrackPlug è la versione più recente.
+P	trimpose.suprx	TransparentImpose		0		main	Plugin per PS Vita che rende trasparente il menu RAPIDO (quello che appare dopo aver premuto a lungo il pulsante PS).
+P	triggerremap.suprx	Trigger Remap		0		?*	Rimappa R2/L2 su posizioni del touchpad posteriore. Richiede un TriggerRemap.txt creato manualmente in ux0:data/ oppure la VPK configuratore opzionale.
+P	trophax2.0.suprx	TropHAX		0		ALL	Sbloccatore universale dei trofei per PSVITA. (Nel gioco START + SELECT abilita plugin, L+R sblocca tutto o L+START sblocca uno specifico trofeo, L+SU o L+GIU to make your selection then L+CERCHIO per sbloccare)
+P	trophyshot.suprx	TrophyShot		0		main	Just like in PS4, it takes a screenshot whenever you unlock a trophy.
+P	storageturbo_kernel.skprx	Turbo Storage		0		KERNEL	Accelera letture e scritture su SD2Vita e memory card Sony. Richiede moduli kernel, Home e Impostazioni; il modulo QuickMenuReborn è opzionale. Esegui prima un backup. Testato su una sola PCH-1000 a 3.60; non combinarlo con vita-memio.
+P	turbopad.suprx	TurboPad Mod		0		ALL	Questo plugin ti permette di abilitare il RapidFire su qualunque pulsante tu desideri (START + TRIANGOLO Apre config menu)
+P	tvikey.skprx	tvikey		0		KERNEL	PSTV kernel driver for mouse/keyboard
+P	tweaks.suprx	Tweaks Reborn		0		NPXS10015	Aggiunge opzioni nascoste ed extra alle Impostazioni, con un interruttore per ogni plugin taiHEN.
+P	uac_pstv.skprx	uac-pstv		1		KERNEL	Uscita audio USB per PS TV: invia l'audio di sistema a scheda audio, DAC o adattatore cuffie USB. Solo PS TV; solo uscita.
+P	uclockvita.suprx	Uclockvita		0		?*	Riduce i clock CPU/GPU/BUS per risparmiare batteria. Non combinarlo con CPU Tweaks, DynClockVita, PSV VSH Menu o i controlli clock di PSVshell.
+P	udcd_uvc.skprx	udcd_uvc		0		KERNEL	Consente di trasmettere in streaming la schermata della tua PSVita sul tuo PC
+P	udcd_uvc_lcd_off.skprx	udcd_uvc LCD		0		KERNEL	(LCD SOLO) Consente di trasmettere in streaming lo schermo Vita sul PC tramite USB a schermo spento, cosa che il plugin ufficiale non è in grado di eseguire
+P	udcd_uvc_oled_off.skprx	udcd_uvc OLED		0		KERNEL	(OLED SOLO) Consente di trasmettere in streaming lo schermo Vita sul PC tramite USB a schermo spento, cosa che il plugin ufficiale non è in grado di eseguire
+P	unitytweaks.suprx	UnityTweaks		0		?	Patch di prestazioni e utilizzo della memoria per il runtime Unity.
+P	usbdisable.suprx	USBDisable		0		main	Disable the annoying 'Connecting' dialog when you connect the vita to a computer. (Q)CMA still work!!
+P	usbmc.skprx	usbmc		0		KERNEL	Trasforma la memoria USB come scheda di memoria PSVita
+P	usbmcm.skprx	usbmc Mod		0		KERNEL	Trasforma la memoria USB come scheda di memoria PSVita, Consigliato per Psvsd v3.1 o successiva.
+P	vbsound.suprx	vbsound (SPDW BootAnim)		0		main	Suono di avvio
+P	vflux.suprx	Vflux		0		main	Plugin per il filtro dello schermo su PS Vita (L + SELECT durante il gioco)
+P	vgi.suprx	VGi		0		ALL	Un semplice plugin per taihen che consente di visualizzare informazioni utili sui giochi PS Vita. (SELECT + L Apre/Chiude VGi menu nel gioco)
+P	vibes.suprx	ViBeS		0	ioplus.skprx	?*	Overlay benchmark per frame rate e frame time, con grafici e valori minimi/massimi. Nei giochi commerciali richiede ioplus o rePatch reLoaded; per homebrew non servono dipendenze.
+P	videodebug.skprx	VideoDebug		0		KERNEL	Inserisce l app video in modalità debug
+P	viimote.skprx	viimote		0		KERNEL	Controlla la tua PSVita utilizzando un WiiMote
+P	vmass.skprx	Virtual mass storage		0		KERNEL	Crea un RAM disk temporaneo da 32 MiB montato come uma0. I dati si perdono al riavvio e il plugin è in conflitto con altri che montano uma0, inclusi i normali setup di archiviazione.
+P	framegen.suprx	Vita Frame Gen		0		ALL	Generazione di fotogrammi per i giochi: ne aggiunge tra quelli reali. Si regola dal Quick Menu, con QuickMenuReborn.
+P	vitajpoverlay_kernel.skprx	Vita JP Overlay		0		KERNEL	Dizionario giapponese sopra i giochi. Richiede Wi-Fi e una chiave API in ux0:data/VitaJPOverlay/config.ini.
+P	vitamp4recorder.suprx	Vita MP4 Recorder		0		?	Registra video MP4 di un gioco a scelta. I video finiscono in ux0:video.
+P	vpnturbo_kernel.skprx	Vita Turbo VPN		0		KERNEL	Una VPN per tutta la Vita, giochi compresi. Interruttore in Impostazioni > Rete e lucchetto nella barra. Serve un profilo .conf. Sperimentale.
+P	vbanim.suprx	vita-bootanim		0		NPXS10015	Animazione di avvio
+P	fps.suprx	Vita-FPS		0		?*	Semplice overlay contatore FPS per giochi e applicazioni.
+P	macspoofer.suprx	vita-macspoofer		0		NPXS10015	Un plugin per falsificare il tuo indirizzo MAC nelle Informazioni di sistema
+P	vitamemio_kernel.skprx	vita-memio		0		KERNEL	Ottimizzazione sperimentale I/O per SD2Vita e memory card Sony. Installare insieme tutti e tre i moduli, fare un backup e non usarlo con Vita Turbo Storage.
+P	vitanearestneighbour.suprx	Vita-Nearest-Neighbour		0		?*	Simple taiHEN plugin for PlayStation Vita that overrides texture sampling. Forces rendering with point filtering method (Nearest-Neighbor interpolation), instead of linear
+P	vita_ns_controller.skprx	vita-ns-controller	3.60	0		KERNEL	Controller Nintendo Switch via Bluetooth. Solo firmware 3.60 e senza altri plugin per controller Bluetooth.
+P	ps4linkcontrols.suprx	vita-ps4linkcontrols		0		NPXS10013	Questo plugin consente di forzare la configurazione preferita del pulsante di Riproduzione remota
+P	sysdualtouch.skprx	Vita-SysDualTouch		0		KERNEL	Permette di navigare nei menu di sistema usando anche il touchpad posteriore oltre al touchscreen frontale. I tocchi posteriori hanno priorità.
+P	wifiturbo_kernel.skprx	vita-turbo-wifi		0		KERNEL	Wi-Fi più veloce e reattivo che si riconnette da solo: 40 MHz, profili di alimentazione, Wi-Fi sempre attivo, roaming mesh e HUD in tempo reale. Impostazioni > Rete > Wi-Fi Turbo.
+P	vita2tv_usb_fix.skprx	Vita2TV USB Fix		0		KERNEL	Patch kernel sperimentale per un blocco che può verificarsi durante lo streaming USB dello schermo della Vita.
+P	vita3g-disable.suprx	Vita3g-disable		0		ALL	Questo è il modo corretto di disabilitare il 3g. Questo ha essenzialmente l'effetto di indurre il sistema a pensare che si tratti di una normale PSVita solo WiFi
+P	vitabatteryplus.suprx	VITABatteryPlus		0		?*	Mostra informazioni batteria: percentuale, temperatura e autonomia stimata. Le scorciatoie usano START insieme a croce direzionale e trigger.
+P	vitabilinear.suprx	VitaBilinear		0		?*	Override del campionamento texture con filtro bilineare. Fork di Vita Nearest Neighbour pensato per correggere texture non filtrate in Chaos Rings e Chaos Rings Omega.
+P	vitabright.skprx	Vitabright		0		KERNEL	Plugin che consente di utilizzare una tabella gamma personalizzata e quindi ridurre la luminosità al di sotto del minimo e aumentarla al di sopra del massimo
+P	vitabtfix.skprx	VitaBtFix		0		KERNEL	Allows newer AirPods (and other modern bluetooth headphones) to play audio on a jailbroken PS Vita.
+P	vitacam.skprx	VitaCam		0		KERNEL	Trasmette lo schermo della Vita al PC come webcam USB o Wi-Fi a 60 FPS, anche con audio. Non caricarlo insieme a VitaStream.
+P	vitacheat360.skprx	Vitacheat		0		KERNEL	Usa i cheat sui giochi PSVita solo per firmware 3.60 (L + TASTO DESTRO)
+P	vitacheat.skprx	Vitacheat		0		KERNEL	Plugin per utilizzare Cheats nei giochi PSVita (L + TASTO DESTRO)
+P	vitacompanion.suprx	Vitacompanion (sleep allowed)		0		main	vitacompanion che lascia andare la Vita in standby: l'originale la tiene sveglia dall'avvio. FTP sulla porta 1337, comandi sulla 1338.
+P	vitacontrol.skprx	VitaControl		0		KERNEL	Use bluetooth controllers on your Vita! (DS3, DS4, Sony DualSense, Sony DualSense Edge, Microsoft Xbox One, Nintendo Switch Pro)
+P	handitems.suprx	Vitacraft HandItems		0		?	Mostra il braccio con qualsiasi oggetto in mano in Minecraft, animazioni comprese. Versione US con l'ultimo aggiornamento; nelle altre resta spento.
+P	displaycalibration-auto.skprx	VitaDisplayCalibration		0		KERNEL	Calibra i colori dello schermo, da Impostazioni e dal Quick Menu. Alpha.
+P	vitadock_psfix.skprx	VitaDock++ PS Fix		0		KERNEL	Spegne lo schermo della Vita quando è collegata al dock USB VitaDock++ basato su Raspberry Pi 5.
+P	vitaflux.skprx	VitaFlux Night Light		0		KERNEL	Filtro caldo per lo schermo, controllabile da QuickMenuReborn e programmabile dalle Impostazioni. Richiede QuickMenuReborn 2.5+ ed è in conflitto con filtri colore come VitaBright.
+P	vitagrafix.suprx	VitaGrafix		0		ALL	Plugin che consente di modificare la risoluzione e il cap FPS dei giochi PS Vita
+P	vita-homebrew-update.suprx	VitaHomebrewUpdate	3.65	0		main	Gli homebrew che lo supportano si aggiornano dalla LiveArea, come i giochi ufficiali. Solo 3.65
+P	hidkeyboard.skprx	VitaKeyboard		0		KERNEL	VitaKeyboard è un plugin e un'applicazione per PS Vita che ti consente di usarlo come una tastiera USB. L'host penserà che la tua psvita sia una vera tastiera
+P	vitapad.skprx	VitaPad		0		KERNEL	Use your PlayStation Vita as USB gamepad with front/rear touchpad controls.
+P	vitapresence.skprx	VitaPresence		0		KERNEL	Change your Discord rich presence to your currently playing PS Vita game!
+P	vitasaver.skprx	VitaSaver		0		KERNEL	Screensaver animato dopo 30 secondi di inattività nella LiveArea. Mentre è visibile, gli input vengono assorbiti fino a quando si tocca lo schermo.
+P	vitascrob.suprx	VitaScrob		0		NPXS10009	Plugin per l'app Musica che registra ogni traccia in ux0:data/Vitascrob/scrobbler.log, da importare poi in QTScrobbler e Last.fm. Si carica sotto il title ID dell'app Musica NPXS10009.
+P	vitastick.skprx	vitastick		0		KERNEL	La PSVita diventa come un controller di gioco USB (RICHIEDE il vpk vitastick.vpk)
+P	vitastream.skprx	VitaStream		0		KERNEL	Streaming USB UVC dalla Vita come webcam o scheda di acquisizione, con audio lossless. Non caricarlo insieme a un altro plugin di streaming video USB come VitaCam.
+P	vitatuner_kernel.skprx	VitaTuner		0		KERNEL	Velocità che segue il gioco, fps e grafici a schermo, profili e prove, dal Quick Menu e da Impostazioni
+P	vitawarm-v1.5.4.skprx	VitaWarm		0		KERNEL	Luce calda per la sera, dal Quick Menu. L'autore l'ha provato solo su Vita 2000, 3.65.
+P	vitazoom.skprx	VitaZoom		0		KERNEL	Zoom sopra qualsiasi gioco, col touch o lo stick destro. Beta.
+P	vitc.skprx	Vitc		0		KERNEL	Streamer Wi-Fi sperimentale a bassa risoluzione (480x272, senza audio) con viewer Python per PC. Usa lo stack video USB/UVC: non caricarlo insieme a VitaStream o VitaCam.
+P	vixen.skprx	ViXEn		0		KERNEL	Vita X-input Enabler. PSVita kernel driver for x-input gamepads (xbox360)
+P	vollightbarctrlwithds4.skprx	VolLightbarCtrlWithDS4		0		KERNEL	PS Vita - Control volume using DS4 controller. DS4 lightbar used as DS4 battery indicator
+P	modalvol.suprx	Volume Control Pack		0		ALL	Questo pacchetto comprende applicazioni per controllare il volume audio del sistema su PSvita in tempo reale senza chiudere i giochi SELECT+TASTO DESTRO (RICHEDE VolumeControl.vpk)
+P	jav.suprx	volume_profile		0		main	Effettua il passaggio automatico tra il volume degli altoparlanti alle cuffie.
+P	vshpatch.skprx	vshPatch		0		KERNEL	Like repatch, but for system applications. this is an emulated VS0, simply put your changes you want to make into ux0:/vshPatch/ and then the changes will be reflected in vs0: partition, via the power of fios2
+P	vtatheme.suprx	vtatheme		0		main	Onde, effetti e video per i temi fatti con VitaTheme Architect. Provato dall'autore su 3.60
+P	vwmkdir.skprx	vwmkdir	3.65	0		KERNEL	Cartelle più veloci su SD2Vita: i VPK si installano prima. Solo 3.65
+P	walk.suprx	Walk		0	ioplus.skprx	?*	Lettore di walkthrough testuali in gioco. Inserisci walk.txt in ux0:data/walks/TITLEID/ e aprilo con SELECT + R. Richiede ioplus.
+P	wdnf.suprx	WDNF		0		ALL	Disabilita il touchscreen frontale della PSVITA.
+P	wdnr.suprx	WDNR		0		ALL	Disabilita il touchpad posteriore della PSVITA.
+P	x1vita.skprx	X1Vita		0		KERNEL	Control your vita with Xbox one controllers! This plugin is not compatible with the other ds vita plugins yet!!!!
+P	ytrevive.suprx	YTRevive		0		?	Riporta in vita l'app ufficiale di YouTube (2.30), che deve essere già installata: ricerca, canali, commenti, accesso, fino a 720p.
+P	vitaqmbluetooth.skprx	(QuickMenuReborn) vitaQmBluetooth		0		main	Riconnette i dispositivi Bluetooth direttamente da QuickMenuReborn, senza aprire Impostazioni. Richiede QuickMenuReborn già installato; installa un modulo kernel e due file aggiuntivi nella cartella QuickMenuReborn.
+P	bluetoothturbo.suprx	Bluetooth Turbo		0		KERNEL	Migliora compatibilità e latenza dell'audio Bluetooth e mostra la batteria delle cuffie. Firmware 3.60–3.74; i moduli codec AAC, aptX e LDAC opzionali non vengono installati.
+P	bluetoothturbo_settings.suprx	Bluetooth Turbo		0		KERNEL	Migliora compatibilità e latenza dell'audio Bluetooth e mostra la batteria delle cuffie. Firmware 3.60–3.74; i moduli codec AAC, aptX e LDAC opzionali non vengono installati.
+P	ds4ambi.suprx	DS4Ambi		0		KERNEL	Cambia il colore della lightbar del DualShock 4 in base al colore dominante sullo schermo. Richiede un controller DS4 connesso.
+P	dsmotion.suprx	DSMotion		0		KERNEL	Supporto DualShock motion control per PlayStation TV
+P	engram_kernel.skprx	Engram		0		main	Font, temi ed effetti per la LiveArea, da Impostazioni > Sistema. L'app abbinata scarica i font.
+P	ioplus.skprx	forcelang		0		ALL	Un plugin utile per taiHEN per l'override della lingua di un'applicazione
+P	fpsvita-ui.suprx	fpsvita		0	ioplus.skprx	KERNEL	Meno ritardo dei comandi, fps a schermo e limiti di fotogrammi, dal Quick Menu
+P	fpsvita-helper.suprx	fpsvita		0	ioplus.skprx	KERNEL	Meno ritardo dei comandi, fps a schermo e limiti di fotogrammi, dal Quick Menu
+P	ds3.skprx	MiniVitaTV		0		KERNEL	Ti permette di giocare partite multiplayer locali sulla tua PS Vita con un massimo di 4 amici
+P	nopspemudrm_user.suprx	NoPspEmuDrm		0		KERNEL	A plugin to bypass all PSPEmu DRM Checks, so you can play digital PSP or PS1 game backups; or of course- games you legitimately own but on another PSN Account
+P	nopspemudrm_user_mod.suprx	NoPspEmuDrm Mod ARK-V		0		KERNEL	(Special for ARK) A plugin to bypass all PSPEmu DRM Checks, so you can play digital PSP or PS1 game backups; or of course- games you legitimately own but on another PSN Account
+P	kuio.skprx	PSV-VSH MENU		0		ALL	Un plugin per taiHEN con VSH menu per i giochi PSVITA e gli homebrew (L+R+START or L+R+SELECT Apre il VSH menu)
+P	psvshellplus_shell.suprx	PSVshellPlus	3.60 3.65	0		KERNEL	Advanced Overclock&Info plugin for PS Vita. Provides fully GPU accelerated HUD, accurate memory and FPS tracking with full Quick Menu integration.
+P	rrc_tty.skprx	Retail RazorConnect	3.65 3.67 3.68 3.69 3.70 3.71 3.72 3.73 3.74	0		main	Per chi sviluppa: output della console e profiling dagli strumenti PC
+P	rrc_pa.skprx	Retail RazorConnect	3.65 3.67 3.68 3.69 3.70 3.71 3.72 3.73 3.74	0		main	Per chi sviluppa: output della console e profiling dagli strumenti PC
+P	return-to-launcher-hide-livearea.skprx	Return to Launcher		0		main	Riapre il tuo launcher quando chiudi un gioco avviato da lì. Sceglilo in ux0:data/ReturnToLauncher/config.txt.
+P	storageturbo.suprx	Turbo Storage		0		KERNEL	Accelera letture e scritture su SD2Vita e memory card Sony. Richiede moduli kernel, Home e Impostazioni; il modulo QuickMenuReborn è opzionale. Esegui prima un backup. Testato su una sola PCH-1000 a 3.60; non combinarlo con vita-memio.
+P	storageturbo_settings.suprx	Turbo Storage		0		KERNEL	Accelera letture e scritture su SD2Vita e memory card Sony. Richiede moduli kernel, Home e Impostazioni; il modulo QuickMenuReborn è opzionale. Esegui prima un backup. Testato su una sola PCH-1000 a 3.60; non combinarlo con vita-memio.
+P	vitajpoverlay_shell.suprx	Vita JP Overlay		0		KERNEL	Dizionario giapponese sopra i giochi. Richiede Wi-Fi e una chiave API in ux0:data/VitaJPOverlay/config.ini.
+P	vpnturbo.suprx	Vita Turbo VPN		0		KERNEL	Una VPN per tutta la Vita, giochi compresi. Interruttore in Impostazioni > Rete e lucchetto nella barra. Serve un profilo .conf. Sperimentale.
+P	vpnturbo_settings.suprx	Vita Turbo VPN		0		KERNEL	Una VPN per tutta la Vita, giochi compresi. Interruttore in Impostazioni > Rete e lucchetto nella barra. Serve un profilo .conf. Sperimentale.
+P	vitamemio_hud.skprx	vita-memio		0		KERNEL	Ottimizzazione sperimentale I/O per SD2Vita e memory card Sony. Installare insieme tutti e tre i moduli, fare un backup e non usarlo con Vita Turbo Storage.
+P	vitamemio.suprx	vita-memio		0		KERNEL	Ottimizzazione sperimentale I/O per SD2Vita e memory card Sony. Installare insieme tutti e tre i moduli, fare un backup e non usarlo con Vita Turbo Storage.
+P	wifiturbo.suprx	vita-turbo-wifi		0		KERNEL	Wi-Fi più veloce e reattivo che si riconnette da solo: 40 MHz, profili di alimentazione, Wi-Fi sempre attivo, roaming mesh e HUD in tempo reale. Impostazioni > Rete > Wi-Fi Turbo.
+P	wifiturbo_settings.suprx	vita-turbo-wifi		0		KERNEL	Wi-Fi più veloce e reattivo che si riconnette da solo: 40 MHz, profili di alimentazione, Wi-Fi sempre attivo, roaming mesh e HUD in tempo reale. Impostazioni > Rete > Wi-Fi Turbo.
+P	vitacam_settings.suprx	VitaCam		0		KERNEL	Trasmette lo schermo della Vita al PC come webcam USB o Wi-Fi a 60 FPS, anche con audio. Non caricarlo insieme a VitaStream.
+P	vitacompanion_kernel.skprx	Vitacompanion (sleep allowed)		0		main	vitacompanion che lascia andare la Vita in standby: l'originale la tiene sveglia dall'avvio. FTP sulla porta 1337, comandi sulla 1338.
+P	displaycalibration-auto.suprx	VitaDisplayCalibration		0		KERNEL	Calibra i colori dello schermo, da Impostazioni e dal Quick Menu. Alpha.
+P	vitaflux_settings.suprx	VitaFlux Night Light		0		KERNEL	Filtro caldo per lo schermo, controllabile da QuickMenuReborn e programmabile dalle Impostazioni. Richiede QuickMenuReborn 2.5+ ed è in conflitto con filtri colore come VitaBright.
+P	vitatuner_shell.suprx	VitaTuner		0		KERNEL	Velocità che segue il gioco, fps e grafici a schermo, profili e prove, dal Quick Menu e da Impostazioni
+P	vitatuner_settings.suprx	VitaTuner		0		KERNEL	Velocità che segue il gioco, fps e grafici a schermo, profili e prove, dal Quick Menu e da Impostazioni
+P	vitawarmmenu-v1.5.4.suprx	VitaWarm		0		KERNEL	Luce calda per la sera, dal Quick Menu. L'autore l'ha provato solo su Vita 2000, 3.65.
+P	areaplay_return.suprx	Area Play		0			Tutti i tuoi giochi in una schermata: Vita, PSP, PS1, console retro, copertine comprese
+P	caffeine.suprx	Caffeine		0			Pulsante del Quick Menu che tiene sveglia la Vita
+P	dwboot.suprx	Dreamware		0			La tua PS5 sulla Vita con Remote Play, in casa e fuori
+P	dwps.skprx	Dreamware		0			La tua PS5 sulla Vita con Remote Play, in casa e fuori
+P	eq_speaker.skprx	EQVita		0			Equalizzatore per tutto il sistema, con plugin e app
+P	ftp_for_vita.suprx	FTP for Vita		0			Pulsante del Quick Menu che avvia il server FTP
+P	henkaku.suprx	henkaku.suprx		0			HENkaku: homebrew non sicuri e le sue impostazioni. Deve restare
+P	homebrewpatch.suprx	homebrewpatch.suprx		0			Tanti ritocchi del sistema in una sola app
+P	homebrewupdate.suprx	homebrewupdate.suprx		0			Tanti ritocchi del sistema in una sola app
+P	itls.skprx	iTLS-Enso		0			Aggiunge TLS 1.2 alle console con Enso
+P	lumivita.skprx	LumiVita UI		0			I LED della Vita con interfaccia touch: effetti, ritmo del suono, temi
+P	nestfolder.suprx	nestfolder		0			Cartelle dentro cartelle nella LiveArea
+P	psvsd_am.skprx	Accessory Mount Plugin		0			Per la scheda PSVSD nella porta accessori della PCH-1000
+P	psvsd_settings.suprx	Accessory Mount Plugin		0			Per la scheda PSVSD nella porta accessori della PCH-1000
+P	taihen.skprx	taihen.skprx		0			taiHEN, quello che carica tutti gli altri plugin. Deve restare
+P	tailnet_capture.skprx	tailnet_capture.skprx		0			Tailvita MCP: la Vita sulla tua rete Tailscale
+P	tailnet_shell.suprx	tailnet_shell.suprx		0			Tailvita MCP: la Vita sulla tua rete Tailscale
+P	tls_fixer.skprx	TLS Fixer		0			TLS 1.2/1.3 per browser e sistema. Sostituisce iTLS e modifica moduli di sistema.
+P	umabridge.skprx	umabridge.skprx		0			UMAO!: avvia da uma0 i giochi che hanno una bolla creata da lui
+P	valcover.skprx	Vita Auto Launcher		0			Avvia un'app a scelta all'accensione e quando chiudi un gioco
+P	vbanim.skprx	vita-bootanim		0			Installer originale dell'animazione di avvio. Puoi usare anche Personalizza.
+P	vitaautolauncher.suprx	Vita Auto Launcher		0			Avvia un'app a scelta all'accensione e quando chiudi un gioco
+P	vitals.skprx	vitals		0			Connessioni sicure moderne (TLS 1.2 e 1.3) per browser, app e giochi
+P	vitassh.suprx	vitassh.suprx		0			ssh-vita: il server SSH e SFTP, per gestire la Vita dal PC
+P	vitassh_boot.suprx	vitassh_boot.suprx		0			ssh-vita: avvia il server SSH a ogni accensione della console
+P	vitassh_ctl.suprx	vitassh_ctl.suprx		0			ssh-vita: accende e spegne il server SSH
+P	vitassh_khelper.skprx	vitassh_khelper.skprx		0			ssh-vita: la parte kernel che aiuta il server SSH
+P	vitausbstream.skprx	vitausbstream.skprx		0			Immagine e audio della Vita via USB, si accende e spegne dall'app
+P	vixen-helper.skprx	vixen-helper.skprx		0			Impostazioni del plugin ViXEn (controller Xbox)
+C	nosleep.skprx	quickmenureborn.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ftpeverywhere.suprx	quickmenureborn.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	quickmenureborn.suprx	vitacompanion.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	quickmenureborn.suprx	usbdisable.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	quickmenureborn.suprx	vmass.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	0syscall6.skprx	ref00d.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	8bitvita.skprx	ds34vita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	8bitvita.skprx	ds4vita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	8bitvita.skprx	ds4vita_jp.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	8bitvita.skprx	ds3vita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	8bitvita.skprx	x1vita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	8bitvita.skprx	vitacontrol.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	8bitvita.skprx	repad.skprx	1	Tutti e due gestiscono i controller Bluetooth o USB
+C	8bitvita.skprx	vixen.skprx	1	Tutti e due gestiscono i controller Bluetooth o USB
+C	8bitvita.skprx	vita_ns_controller.skprx	1	Tutti e due gestiscono i controller Bluetooth o USB
+C	analogsenhancer.skprx	analogsenhancer_mod.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds4vita.skprx	ds4vita_jp.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds34vita.skprx	ds4vita_jp.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds4vita_jp.skprx	repad.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds4vita_jp.skprx	vitacontrol.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	dsmotion.skprx	revita.skprx	1	L'autore di reVita dice che DSMotion non è compatibile
+C	dsmotion.skprx	revita_extended.skprx	1	L'autore di reVita dice che DSMotion non è compatibile
+C	dt2s.suprx	dt2s_statusbar.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	cpu_tweaks.skprx	dynclockvita.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	dynclockvita.suprx	uclockvita.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	dynclockvita.suprx	psvshell.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	dynclockvita.suprx	psvshell_mod.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	dynclockvita.suprx	psvshellplus_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	dynclockvita.suprx	oclockvita.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	engram.suprx	fontredirect.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	fpsvita-kernel.skprx	framecapper30.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	fpsvita-kernel.skprx	framecapper20.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	framecapper20.suprx	novsync.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	framecapper20.suprx	framecapper30.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	framecapper30.suprx	novsync.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ftpeverywhere.suprx	vitacompanion.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	gow_psd09.suprx	gow_psdv2.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	livearea_nolimits.suprx	nestfolder.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	derinclocks.skprx	lolicon.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolicon.skprx	lolita444.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolicon.skprx	lolita500.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolita444.skprx	lolita500.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	mac_address_spoofer.skprx	randomize_mac.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	makepsmgreatagain.suprx	restorepsmdev.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	nonpdrm.skprx	nonpdrm_un.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	nopspemudrm_kern.skprx	nopspemudrm_kern_mod.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	nopspemudrm_kern.skprx	nopspemudrm_user_mod.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	nopspemudrm_kern_mod.skprx	nopspemudrm_user.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	nolockscreen.suprx	padunlock.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	pasteunlock.suprx	pasteunlockfix.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	p4goldenhd_1280x720.suprx	p4goldenhd_1920x1080.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	pngshot-ssu.suprx	pngshot.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	fuckpsse.suprx	psmpatch.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvita_usb_audio_midi.skprx	vitastream.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvita_usb_audio_midi.skprx	vitacam.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvita_usb_audio_midi.skprx	vitc.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvita_usb_audio_midi.skprx	udcd_uvc.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvita_usb_audio_midi.skprx	udcd_uvc_oled_off.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvita_usb_audio_midi.skprx	udcd_uvc_lcd_off.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvita_usb_audio_midi.skprx	vitastick.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvita_usb_audio_midi.skprx	vitapad.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	hidkeyboard.skprx	psvita_usb_audio_midi.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvshell.skprx	psvshell_mod.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	quickmenuminus.suprx	quickmenuplus.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	quickmenuminus.suprx	quickmenureborn.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	quick_power.suprx	quickmenuplus.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	quick_volume.suprx	quickmenuplus.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	quickmenuplus.suprx	rapidmenu.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	repad.skprx	vitacontrol.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds4vita.skprx	repad.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds34vita.skprx	repad.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds3vita.skprx	repad.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	repad.skprx	x1vita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	repad.skprx	vita_ns_controller.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	repad.skprx	vixen.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	dualsense-driver.skprx	repad.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	repad.skprx	viimote.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	repatch.skprx	repatch_ex.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	repatch.skprx	repatch_4.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	repatch_4.skprx	repatch_ex.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	areaplay_return.suprx	return-to-launcher.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	return-to-launcher.suprx	vitaautolauncher.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	revita.skprx	revita_extended.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	shellbat.suprx	shellbat_mod.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	shellbat.suprx	shellsecbat.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	shellbat_mod.suprx	shellsecbat.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lastseconds.suprx	shellsecbat.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	startscreenmusic.suprx	startscreenplus.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	gamesd.skprx	storagemgr.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	storagemgr.skprx	usbmc.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	storagemgr.skprx	usbmcm.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	pitstop.skprx	taizeppelin.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	bettertrackplug.skprx	trackplug.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	storageturbo_kernel.skprx	vitamemio_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	cpu_tweaks.skprx	uclockvita.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvshell.skprx	uclockvita.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvshell_mod.skprx	uclockvita.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvshellplus_kernel.skprx	uclockvita.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	oclockvita.suprx	uclockvita.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc.skprx	udcd_uvc_oled_off.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc.skprx	udcd_uvc_lcd_off.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc_lcd_off.skprx	udcd_uvc_oled_off.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vmass.skprx	yamt_helper.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vmass.skprx	yamt.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vmass.skprx	yamt.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	storagemgr.skprx	vmass.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitamemio_kernel.skprx	vmass.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	storageturbo_kernel.skprx	vmass.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	usbmc.skprx	vmass.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	usbmcm.skprx	vmass.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitabilinear.suprx	vitanearestneighbour.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds3vita.skprx	vita_ns_controller.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds4vita.skprx	vita_ns_controller.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds4vita_jp.skprx	vita_ns_controller.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds34vita.skprx	vita_ns_controller.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vita_ns_controller.skprx	x1vita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vita_ns_controller.skprx	vitacontrol.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	viimote.skprx	vita_ns_controller.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	dualsense-driver.skprx	vita_ns_controller.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vita_ns_controller.skprx	vixen.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	bluetoothturbo_kernel.skprx	vita_ns_controller.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vita_ns_controller.skprx	vitabtfix.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitabright.skprx	vitaflux.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitacam.skprx	vitastream.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitacam.skprx	vitc.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc.skprx	vitacam.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc_oled_off.skprx	vitacam.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc_lcd_off.skprx	vitacam.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitacam.skprx	vitastick.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitacam.skprx	vitapad.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	hidkeyboard.skprx	vitacam.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitacheat.skprx	vitacheat360.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds34vita.skprx	vitacontrol.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds4vita.skprx	vitacontrol.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds3vita.skprx	vitacontrol.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitacontrol.skprx	x1vita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	displaycalibration-auto.skprx	vitabright.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	displaycalibration-auto.skprx	vitaflux.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	displaycalibration-auto.skprx	vitawarm-v1.5.4.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitaflux.skprx	vitawarm-v1.5.4.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vdb_daemon.suprx	vita-homebrew-update.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc.skprx	vitapad.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc_oled_off.skprx	vitapad.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc_lcd_off.skprx	vitapad.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitastream.skprx	vitc.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc.skprx	vitastream.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc_oled_off.skprx	vitastream.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc_lcd_off.skprx	vitastream.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvshell.skprx	vitatuner_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvshell_mod.skprx	vitatuner_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvshellplus_kernel.skprx	vitatuner_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolicon.skprx	vitatuner_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolita500.skprx	vitatuner_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolita444.skprx	vitatuner_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitabright.skprx	vitawarm-v1.5.4.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc.skprx	vitc.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc_oled_off.skprx	vitc.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc_lcd_off.skprx	vitc.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds34vita.skprx	vixen.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds4vita.skprx	vixen.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds4vita_jp.skprx	vixen.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds3vita.skprx	vixen.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitacontrol.skprx	vixen.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vixen.skprx	x1vita.skprx	1	Tutti e due gestiscono i controller Bluetooth o USB
+C	ds34vita.skprx	x1vita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds4vita.skprx	x1vita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds4vita_jp.skprx	x1vita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds3vita.skprx	x1vita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	usbmc.skprx	usbmcm.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	quickmenuminus.suprx	vitatuner_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvshellplus_kernel.skprx	quickmenuminus.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	quickmenuminus.suprx	vitaflux.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	quick_power.suprx	quickmenuminus.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	quick_volume.suprx	quickmenuminus.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	quickmenuminus.suprx	rapidmenu.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	rescreeny.suprx	screenshot_noshard.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	combo_peel.skprx	padunlock.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	combo_peel.skprx	nolockscreen.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	showinfo.suprx	showinfolite.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	dynclockvita.suprx	vitatuner_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	uclockvita.suprx	vitatuner_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	oclockvita.suprx	vitatuner_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvshell_mod.skprx	psvshellplus_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	psvshell.skprx	psvshellplus_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolita444.skprx	psvshellplus_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolita500.skprx	psvshellplus_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolicon.skprx	psvshellplus_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	oclockvita.suprx	psvshellplus_kernel.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolita444.skprx	psvshell_mod.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolita500.skprx	psvshell_mod.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolicon.skprx	psvshell_mod.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	oclockvita.suprx	psvshell_mod.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolita444.skprx	psvshell.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolita500.skprx	psvshell.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolicon.skprx	psvshell.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	oclockvita.suprx	psvshell.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	dynclockvita.suprx	lolita444.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	dynclockvita.suprx	lolita500.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	dynclockvita.suprx	lolicon.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolita444.skprx	uclockvita.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolita500.skprx	uclockvita.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolicon.skprx	uclockvita.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolita444.skprx	oclockvita.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolita500.skprx	oclockvita.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	lolicon.skprx	oclockvita.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds34vita.skprx	ds4vita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds34vita.skprx	ds3vita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds3vita.skprx	ds4vita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ds3vita.skprx	ds4vita_jp.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	viimote.skprx	x1vita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	8bitvita.skprx	viimote.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	analogstickdisable_leftonly.skprx	analogstickdisable_rightonly.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	analogstickdisable.skprx	analogstickdisable_leftonly.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	analogstickdisable_leftonly.skprx	analogstickdisable_lefttoright.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	analogstickdisable_leftonly.skprx	analogstickdisable_righttoleft.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	analogstickdisable_leftonly.skprx	analogstickdisable_swapleftandright.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	analogstickdisable.skprx	analogstickdisable_rightonly.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	analogstickdisable_lefttoright.skprx	analogstickdisable_rightonly.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	analogstickdisable_rightonly.skprx	analogstickdisable_righttoleft.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	analogstickdisable_rightonly.skprx	analogstickdisable_swapleftandright.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	analogstickdisable.skprx	analogstickdisable_lefttoright.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	analogstickdisable.skprx	analogstickdisable_righttoleft.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	analogstickdisable.skprx	analogstickdisable_swapleftandright.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	analogstickdisable_lefttoright.skprx	analogstickdisable_righttoleft.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	analogstickdisable_lefttoright.skprx	analogstickdisable_swapleftandright.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	analogstickdisable_righttoleft.skprx	analogstickdisable_swapleftandright.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	remapsv2.suprx	revita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	remapsv.suprx	revita.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	remapsv2.suprx	revita_extended.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	remapsv.suprx	revita_extended.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	remapsv.suprx	remapsv2.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitapad.skprx	vitastream.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitastick.skprx	vitastream.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	hidkeyboard.skprx	vitastream.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc.skprx	vitastick.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	hidkeyboard.skprx	udcd_uvc.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	udcd_uvc_oled_off.skprx	vitastick.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	hidkeyboard.skprx	udcd_uvc_oled_off.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitapad.skprx	vitc.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitastick.skprx	vitc.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	hidkeyboard.skprx	vitc.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	vitapad.skprx	vitastick.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	hidkeyboard.skprx	vitapad.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	hidkeyboard.skprx	vitastick.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	dejavu.skprx	jamaisvu.skprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	ef2uma.suprx	ef2xmc.suprx	1	Fanno lo stesso lavoro: insieme si ostacolano
+C	minivitatv.skprx	vita_ns_controller.skprx	1	Tutti e due gestiscono i controller Bluetooth o USB
+C	udcd_uvc.skprx	vitausbstream.skprx	1	Tutti e due usano la porta USB come dispositivo, uno alla volta
+C	udcd_uvc_oled_off.skprx	vitausbstream.skprx	1	Tutti e due usano la porta USB come dispositivo, uno alla volta
+C	udcd_uvc_lcd_off.skprx	vitausbstream.skprx	1	Tutti e due usano la porta USB come dispositivo, uno alla volta
+C	vitacam.skprx	vitausbstream.skprx	1	Tutti e due usano la porta USB come dispositivo, uno alla volta
+C	fruitpeel.suprx	startscreenplus.suprx	1	Tutti e due cambiano l'immagine dietro la schermata di blocco quando la sfogli. Start Screen Plus ha già la sua opzione: Peel Background
+C	itls.skprx	tls_fixer.skprx	1	Tutti e due sostituiscono i certificati e il TLS di sistema
+C	tls_fixer.skprx	vitals.skprx	1	Tutti e due sostituiscono i certificati e il TLS di sistema
+C	ds34vita.skprx	minivitatv.skprx	0	Tutti e due gestiscono i controller Bluetooth o USB
+C	ds4vita.skprx	minivitatv.skprx	0	Tutti e due gestiscono i controller Bluetooth o USB
+C	ds4vita_jp.skprx	minivitatv.skprx	0	Tutti e due gestiscono i controller Bluetooth o USB
+C	ds3vita.skprx	minivitatv.skprx	0	Tutti e due gestiscono i controller Bluetooth o USB
+C	minivitatv.skprx	vixen.skprx	0	Tutti e due gestiscono i controller Bluetooth o USB
+C	ds4vita.skprx	revita.skprx	0	Insieme funzionano solo in parte: l'autore di reVita consiglia ds34vita
+C	ds3vita.skprx	revita.skprx	0	Insieme funzionano solo in parte: l'autore di reVita consiglia ds34vita
+C	ds4vita.skprx	revita_extended.skprx	0	Insieme funzionano solo in parte: l'autore di reVita consiglia ds34vita
+C	ds3vita.skprx	revita_extended.skprx	0	Insieme funzionano solo in parte: l'autore di reVita consiglia ds34vita
+C	adrenaline_kernel.skprx	minivitatv.skprx	0	Con MiniVitaTV, premere il touchpad del DualShock 4 fa chiudere Adrenaline
+C	psvshell.skprx	sharpscale.skprx	0	Segnalato: Persona 4 Golden in HD si chiude aprendo il menu di PSVshell
+C	psvshell_mod.skprx	sharpscale.skprx	0	Segnalato: Persona 4 Golden in HD si chiude aprendo il menu di PSVshell
+C	animbubble.suprx	engram.suprx	0	Tutti e due cambiano la schermata home, e nessuno li ha provati insieme
+C	animbubble.suprx	vtatheme.suprx	0	Tutti e due cambiano la schermata home, e nessuno li ha provati insieme
+C	engram.suprx	psp2xmb.suprx	0	PSP2XMB prende il posto delle bolle: gli effetti di Engram su di esse non si vedono
+C	gow_psdv2.suprx	vitagrafix.suprx	0	Spegni VitaGrafix per God of War Collection, altrimenti ne cambiano tutti e due la risoluzione
+C	framecounter.suprx	vitabatteryplus.suprx	0	Segnalato con VITABattery, da cui viene VITABatteryPlus: insieme si bloccano
+C	vitaos_ps.suprx	wifiturbo_kernel.skprx	0	Tutti e due usano la memoria della schermata home: i giochi pesanti possono chiudersi con C2-12828-1
+C	vita2tv_usb_fix.skprx	vitastream.skprx	0	Il suo autore non l'ha provato con altri plugin video USB
+C	vita2tv_usb_fix.skprx	vitacam.skprx	0	Il suo autore non l'ha provato con altri plugin video USB
+C	vita2tv_usb_fix.skprx	vitausbstream.skprx	0	Il suo autore non l'ha provato con altri plugin video USB
+C	udcd_uvc.skprx	vita2tv_usb_fix.skprx	0	Il suo autore non l'ha provato con altri plugin video USB
+C	udcd_uvc_oled_off.skprx	vita2tv_usb_fix.skprx	0	Il suo autore non l'ha provato con altri plugin video USB
+C	udcd_uvc_lcd_off.skprx	vita2tv_usb_fix.skprx	0	Il suo autore non l'ha provato con altri plugin video USB
+C	vitastream.skprx	vitausbstream.skprx	0	Tutti e due usano la porta USB come dispositivo, uno alla volta
+C	vitausbstream.skprx	vitc.skprx	0	Tutti e due usano la porta USB come dispositivo, uno alla volta
+C	vitastick.skprx	vitausbstream.skprx	0	Tutti e due usano la porta USB come dispositivo, uno alla volta
+C	vitapad.skprx	vitausbstream.skprx	0	Tutti e due usano la porta USB come dispositivo, uno alla volta
+C	hidkeyboard.skprx	vitausbstream.skprx	0	Tutti e due usano la porta USB come dispositivo, uno alla volta
+C	lolicon.skprx	vitacheat.skprx	0	Segnalato con vecchie versioni di LOLIcon: la console si blocca durante una ricerca in VitaCheat
+C	lolicon.skprx	vitacheat360.skprx	0	Segnalato con vecchie versioni di LOLIcon: la console si blocca durante una ricerca in VitaCheat
+C	adrenaline_kernel.skprx	rerescaler.suprx	0	Segnalato: chiusure e blocchi in Adrenaline. Escludi PSPEMUCFW da reRescaler
+C	storagemgr.skprx	yamt_helper.skprx	0	Due plugin che montano le memorie: dovrebbe farlo uno solo
+C	storagemgr.skprx	yamt.skprx	0	Due plugin che montano le memorie: dovrebbe farlo uno solo
+C	framecapper30.suprx	framegen.suprx	0	Agiscono tutti sui fotogrammi del gioco. È una nostra ipotesi: nessuno ne ha scritto
+C	framecapper20.suprx	framegen.suprx	0	Agiscono tutti sui fotogrammi del gioco. È una nostra ipotesi: nessuno ne ha scritto
+C	framegen.suprx	novsync.suprx	0	Agiscono tutti sui fotogrammi del gioco. È una nostra ipotesi: nessuno ne ha scritto
+C	fpsvita-kernel.skprx	framegen.suprx	0	Agiscono tutti sui fotogrammi del gioco. È una nostra ipotesi: nessuno ne ha scritto
+O	f	KERNEL	taizeppelin.skprx		
+O	f	KERNEL	randomize_mac.skprx		
+O	f	KERNEL	vixen.skprx	reVita.skprx	reVita_extended.skprx
+O	a	KERNEL	reVita.skprx	ds34vita.skprx	
+O	a	KERNEL	reVita.skprx	ds4touch.skprx	
+O	a	KERNEL	reVita.skprx	vixen.skprx	
+O	a	KERNEL	reVita_extended.skprx	ds34vita.skprx	
+O	a	KERNEL	reVita_extended.skprx	ds4touch.skprx	
+O	a	KERNEL	reVita_extended.skprx	vixen.skprx	
+O	a	KERNEL	uac_pstv.skprx	storagemgr.skprx	
+O	B	KERNEL	storagemgr.skprx	BootMenu.skprx	
+O	B	KERNEL	gamesd.skprx	BootMenu.skprx	
+O	a	KERNEL	ds3.skprx	ds3ext.skprx	
+O	a	KERNEL	vita2tv_usb_fix.skprx	udcd_uvc.skprx	
+O	a	KERNEL	vita2tv_usb_fix.skprx	udcd_uvc_oled_off.skprx	
+O	a	KERNEL	vita2tv_usb_fix.skprx	udcd_uvc_lcd_off.skprx	
+O	a	KERNEL	vita2tv_usb_fix.skprx	vitastream.skprx	
+O	a	KERNEL	vita2tv_usb_fix.skprx	vitacam.skprx	
+O	a	KERNEL	vita2tv_usb_fix.skprx	vitc.skprx	
+O	a	KERNEL	vita2tv_usb_fix.skprx	psvita_usb_audio_midi.skprx	
+O	f	NPXS10015	tweaks.suprx		
+O	B	NPXS10015	henkaku.suprx	engram.suprx	
+O	B	NPXS10016	henkaku.suprx	engram.suprx	
+O	B	NPXS10015	engram.suprx	storageturbo_settings.suprx	
+O	B	NPXS10016	engram.suprx	storageturbo_settings.suprx	
+O	l	NPXS10015	yamt.suprx		

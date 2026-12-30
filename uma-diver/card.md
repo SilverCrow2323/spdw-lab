@@ -37,7 +37,7 @@ SPDW Factory. GPL-3.0
 
 ## Diary
 
-- 0.3.4 beta, 30/12/2026. Check the game: the copy on uma0:, the bubble and the licence. A broken bubble can be written again. The plugin is that of 0.3.3. Result: homebrew starts from uma0:. Encrypted Vita games do not: bubble and licence are right, and the same game starts when its memory is mounted as ux0:
+- 0.3.4 beta, 30/12/2026. Check the game: the copy on uma0:, the bubble and the licence. A broken bubble can be written again. The plugin is that of 0.3.3. Result: homebrew starts from uma0:. Encrypted Vita games do not: bubble and licence are right, and the same game starts when its memory is mounted as ux0:. 31/12: with the plugin off the Vita refuses two different games in the same way (mount 80010016, that is C1-2758-2), so it is neither the copies nor the plugin
 - 0.3.3 beta, 30/12/2026. The hooks on the check of programs are gone. eboot.bin comes from the bubble on ux0:, the files of the game from uma0:. Result: the Vita does not restart any more, but PCSB01075 gives C1-2758-2
 - 0.3.2 beta, 30/12/2026. When the Vita checks where the program of a game comes from, the plugin answers with the bubble on ux0:. The log also has the reading of eboot.bin and the answer of the check. Result: does not work. The Vita restarts when a game is started
 - 0.3.1 beta, 30/12/2026. Diagnosis page, a fuller log, the question whether the game really started. Result: does not work. PCSB01075 does not start: the Vita opens the saves and the game's folder on uma0:, without errors, and closes it in the same second

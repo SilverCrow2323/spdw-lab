@@ -37,7 +37,7 @@ SPDW Factory. GPL-3.0
 
 ## Diario
 
-- 0.3.4 beta, 30/12/2026. Controlla il gioco: la copia su uma0:, la bolla e la licenza. Una bolla rovinata si può riscrivere. Il plugin è quello della 0.3.3. Esito: gli homebrew partono da uma0:. I giochi Vita cifrati no: la bolla e la licenza sono giuste, e lo stesso gioco parte quando la sua memoria è montata come ux0:
+- 0.3.4 beta, 30/12/2026. Controlla il gioco: la copia su uma0:, la bolla e la licenza. Una bolla rovinata si può riscrivere. Il plugin è quello della 0.3.3. Esito: gli homebrew partono da uma0:. I giochi Vita cifrati no: la bolla e la licenza sono giuste, e lo stesso gioco parte quando la sua memoria è montata come ux0:. 31/12: con il plugin spento la Vita rifiuta due giochi diversi allo stesso modo (mount 80010016, cioè C1-2758-2), quindi non dipende dalle copie né dal plugin
 - 0.3.3 beta, 30/12/2026. Tolti gli agganci al controllo dei programmi. eboot.bin arriva dalla bolla su ux0:, i file del gioco da uma0:. Esito: la Vita non si riavvia più, ma PCSB01075 dà C1-2758-2
 - 0.3.2 beta, 30/12/2026. Quando la Vita controlla da dove arriva il programma del gioco, il plugin risponde con la bolla su ux0:. Nel log anche la lettura di eboot.bin e la risposta del controllo. Esito: non va. La Vita si riavvia quando parte un gioco
 - 0.3.1 beta, 30/12/2026. Pagina Diagnosi, log più ricco, domanda se il gioco è partito davvero. Esito: non va. PCSB01075 non parte: la Vita apre i salvataggi e la cartella del gioco su uma0:, senza errori, e la richiude nello stesso secondo

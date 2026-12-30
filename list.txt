@@ -1,3 +1,31 @@
+@tai-zeppelin|1|3.0 test 1|2026-12-31|tai-zeppelin/preview.png|INSTALLP_DESC_ZEPPELIN|Tai Zeppelin
+=It finds what stops the Vita, says why and repairs it. New menu, editor of config.txt and boot_config.txt, order of the plugins.
+=Hold Square while the Vita starts. If it does not start, hold L.
+=it Trova cosa blocca la Vita, dice perché e lo corregge. Menu nuovo, editor di config.txt e boot_config.txt, ordine dei plugin.
+=it Tieni premuto Quadrato mentre la Vita si avvia. Se non parte, tieni premuto L.
++tai-zeppelin/taizeppelin.skprx|116924|3CA59F7B|ur0:tai/
++tai-zeppelin/know.txt|79844|93026376|ur0:tai/zeppelin/
+#KERNEL|ur0:tai/taizeppelin.skprx
+?The Vita starts as before, without holding anything
+?Square at start: the new menu with its sections
+?Diagnosis > Problems: are they true? Is the reason right?
+?Plugins one by one: under the list what each one is for
+?Triangle > Move on a plugin, save, restart: the new order stays
+?Square on the first page opens config.txt: turn a line off and on again
+?Triangle opens boot_config.txt: only look, the lines of the system are orange
+?Undo the last change puts config.txt back
+?R + Square: the text version has the same rows
+?it La Vita si avvia come prima, senza tenere premuto niente
+?it Quadrato all'avvio: il menu nuovo con le sezioni
+?it Diagnosi > Problemi: sono veri? Il perché è giusto?
+?it Plugin uno per uno: sotto l'elenco a cosa serve ognuno
+?it Triangolo > Sposta su un plugin, salva, riavvia: l'ordine nuovo resta
+?it Quadrato dalla prima pagina apre config.txt: spegni e riaccendi una riga
+?it Triangolo apre boot_config.txt: guarda soltanto, le righe di sistema sono arancioni
+?it Annulla l'ultima modifica rimette config.txt
+?it R + Quadrato: la versione testuale ha le stesse voci
+%tai-zeppelin/card.md
+%it tai-zeppelin/card.it.md
 @rtext-scan|1|1.1|2026-12-30|rtext-scan/preview.png||RText Scan
 =Reads printed text with the camera of the Vita, without internet. Save it, copy it or send it to the PC.
 =With its plugin for QuickMenuReborn the clipboard is shared with the PC while you play, and the PC reads your screenshots.
