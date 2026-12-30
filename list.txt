@@ -1,8 +1,8 @@
-@uma-diver|6|0.3.2 beta|2026-12-30|uma-diver/preview.png||UMAO!
-=New: Vita games closed as soon as their program was checked. The Vita asks where a program comes from, and uma0 is not a place for games: the plugin now answers for the bubble on ux0. To be tried.
+@uma-diver|7|0.3.3 beta|2026-12-30|uma-diver/preview.png||UMAO!
+=New: 0.3.2 restarted the console when a Vita game was started. The part that did it is gone: the program of a game is now read from its bubble on ux0, as the Vita always does, and its files from uma0. To be tried.
 =New: START, Diagnosis. It says what the plugin did with the last game, on one page to photograph.
 =New: after a game the app asks whether it really started, and only then lets you install the plugin for good.
-=it Nuovo: i giochi Vita si chiudevano appena veniva controllato il loro programma. La Vita guarda da dove arriva, e uma0 non è un posto da giochi: ora il plugin risponde per la bolla su ux0. Da provare.
+=it Nuovo: la 0.3.2 faceva riavviare la console quando partiva un gioco Vita. La parte che lo causava non c'è più: il programma del gioco si legge dalla sua bolla su ux0, come fa sempre la Vita, e i suoi file da uma0. Da provare.
 =it Nuovo: START, Diagnosi. Dice cosa ha fatto il plugin con l'ultimo gioco, in una pagina da fotografare.
 =it Nuovo: dopo un gioco l'app chiede se è partito davvero, e solo allora lascia installare il plugin in modo permanente.
 =Bubbles that are there already are good: they do not have to be made again.
@@ -13,7 +13,7 @@
 =it Se è ancora acceso un plugin precedente l'app lo dice: prima riavvia la Vita. Se era installato in modo permanente, lo sostituisce lei.
 =it Il plugin è nuovo e lavora nel kernel: al peggio la Vita si riavvia. Comincia da un gioco piccolo di cui hai una copia.
 =it Non eliminare le sue bolle dalla LiveArea: cancella anche i salvataggi su ux0:.
-+uma-diver/UMAO.vpk|245337|5CD19655|ux0:data/uma-diver/
++uma-diver/UMAO.vpk|245146|45D2C43F|ux0:data/uma-diver/
 !SPDWUMA01|UMAO.vpk
 ?Before you start: restart the Vita, and copy ur0:tai/config.txt to a PC
 ?START, Turn the plugin on until restart: the top of the screen says that it is on

@@ -1,10 +1,10 @@
-# UMAO! 0.3.2 beta
+# UMAO! 0.3.3 beta
 
 It was called UMA Diver: it installs over it.
 
 Shows the games and apps that are on uma0: (Vita, homebrew, PSP and PS1), starts them and makes their bubbles in the LiveArea. ux0: stays mounted where it is.
 
-With 0.3.1 Vita games got their files from uma0 but stopped right after. When the Vita checks where the program comes from, 0.3.2 answers with the folder of the bubble on ux0. Still to be tried.
+0.3.2 restarted the Vita when a game was started: do not use it. 0.3.3 reads the program of a game from its bubble on ux0:, as the Vita always does, and its files from uma0:. Still to be tried.
 
 If the plugin of 0.2 was on, restart the Vita before you try.
 
@@ -37,7 +37,8 @@ SPDW Factory. GPL-3.0
 
 ## Diary
 
-- 0.3.2 beta, 30/12/2026. When the Vita checks where the program of a game comes from, the plugin answers with the bubble on ux0:. The log also has the reading of eboot.bin and the answer of the check. Result: to be tried
+- 0.3.3 beta, 30/12/2026. The hooks on the check of programs are gone. eboot.bin comes from the bubble on ux0:, the files of the game from uma0:. Result: to be tried
+- 0.3.2 beta, 30/12/2026. When the Vita checks where the program of a game comes from, the plugin answers with the bubble on ux0:. The log also has the reading of eboot.bin and the answer of the check. Result: does not work. The Vita restarts when a game is started
 - 0.3.1 beta, 30/12/2026. Diagnosis page, a fuller log, the question whether the game really started. Result: does not work. PCSB01075 does not start: the Vita opens the saves and the game's folder on uma0:, without errors, and closes it in the same second
 - 0.3 beta, 30/12/2026. The second time that a game is mounted it gets the drive of the first. Result: does not work. PCSB01075 started three times: twice it stayed at its first picture, then it closed with C1-2758-2. The log says that the folder on uma0: was the right one, so the cause was another
 - 0.2.1 beta, 30/12/2026. A new name, UMAO!, and new pictures. Result: does not work. The bubbles are made, but the games stay at their first picture, without errors
