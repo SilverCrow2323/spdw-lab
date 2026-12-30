@@ -1,18 +1,18 @@
-@found-emheal-vitacompanion-nosleep-off|1|1.13-nosleep-off|2026-12-29|||vitacompanion-nosleep-off
-=Unofficial VitaCompanion 1.13-slim fork with no-sleep disabled by default at boot  By emheal
-=Found in: GitHub. Source: github.com/emheal/vitacompanion-nosleep-off
-~It has more than one part, or a kernel one. Files: vitacompanion.suprx, vitacompanion_kernel.skprx. README: *KERNEL vitacompanion_kernel.skprx; *main vitacompanion.suprx
-~it Ha più componenti, o uno del kernel. File: vitacompanion.suprx, vitacompanion_kernel.skprx. README: *KERNEL vitacompanion_kernel.skprx; *main vitacompanion.suprx
-%https://raw.githubusercontent.com/emheal/vitacompanion-nosleep-off/1.13-nosleep-off/README.md
-@found-nas-t-vitadbg|1|v0.2.0|2026-12-25|||VitaDbg
-=Source-level debugger for PS Vita homebrew with VS Code and GDB  By nas-t
-=Found in: GitHub. Source: github.com/nas-t/VitaDbg
-~It has more than one part, or a kernel one. Files: vitadbg-3.60.skprx, vitadbg-3.65.skprx, vitadbg-agent.vpk: vitadbg.suprx.
-~it Ha più componenti, o uno del kernel. File: vitadbg-3.60.skprx, vitadbg-3.65.skprx, vitadbg-agent.vpk: vitadbg.suprx.
-%https://raw.githubusercontent.com/nas-t/VitaDbg/v0.2.0/README.md
-@found-nexarea-official-areaplay|1|V1.3.1|2026-12-29|||AreaPlay
-=A fast, good-looking game hub for PS Vita: PS Vita, PSP, PS1, retro systems and homebrews in one place, with automatic covers.  By NexArea-Official
-=Found in: GitHub. Source: github.com/NexArea-Official/AreaPlay
-~It has more than one part, or a kernel one. Files: AreaPlay.vpk: plugin/areaplay_return.suprx. README: *main areaplay_return.suprx
-~it Ha più componenti, o uno del kernel. File: AreaPlay.vpk: plugin/areaplay_return.suprx. README: *main areaplay_return.suprx
-%https://raw.githubusercontent.com/NexArea-Official/AreaPlay/V1.3.1/README.md
+@found-dreamware-app-dreamware|1|v1.6|2026-12-16|||dreamware
+=PS5 Remote Play client for PS Vita  By dreamware-app
+=Found in: GitHub. Source: github.com/dreamware-app/dreamware
+~It has more than one part, or a kernel one. Files: dreamware-dwboot.suprx, dreamware-dwps.skprx, dreamware.vpk: dwps.skprx, dreamware.vpk: dwboot.suprx.
+~it Ha più componenti, o uno del kernel. File: dreamware-dwboot.suprx, dreamware-dwps.skprx, dreamware.vpk: dwps.skprx, dreamware.vpk: dwboot.suprx.
+%https://raw.githubusercontent.com/dreamware-app/dreamware/v1.6/README.md
+@found-marksmytime-bl2perf|1|v0.9.0-beta1|2026-12-30|||bl2perf
+=A plugin that makes Borderlands 2 on the PS Vita run faster  By marksmytime
+=Found in: GitHub. Source: github.com/marksmytime/bl2perf
+~It has more than one part, or a kernel one. Files: bl2perf-0.9.0-beta1.zip: bl2perf.suprx.
+~it Ha più componenti, o uno del kernel. File: bl2perf-0.9.0-beta1.zip: bl2perf.suprx.
+%https://raw.githubusercontent.com/marksmytime/bl2perf/v0.9.0-beta1/README.md
+@found-sinitustempo-vitaframegen|1|PSVITAMODS|2026-12-29|||Vitaframegen-
+=Frame Gen for PS VITA  By Sinitustempo
+=Found in: GitHub. Source: github.com/Sinitustempo/Vitaframegen-
+~It has more than one part, or a kernel one. Files: VITA.FRAMEGEN.zip: VITA FRAMEGEN/QuickMenuInstall/tai/QuickMenuReborn.suprx, VITA.FRAMEGEN.zip: VITA FRAMEGEN/QuickMenuInstall/tai/framegen.suprx, VITA.FRAMEGEN.zip: VITA FRAMEGEN/QuickMenuInstall/QuickMenuReborn/FramegenMenu.suprx.
+~it Ha più componenti, o uno del kernel. File: VITA.FRAMEGEN.zip: VITA FRAMEGEN/QuickMenuInstall/tai/QuickMenuReborn.suprx, VITA.FRAMEGEN.zip: VITA FRAMEGEN/QuickMenuInstall/tai/framegen.suprx, VITA.FRAMEGEN.zip: VITA FRAMEGEN/QuickMenuInstall/QuickMenuReborn/FramegenMenu.suprx.
+%https://raw.githubusercontent.com/Sinitustempo/Vitaframegen-/PSVITAMODS/README.md
