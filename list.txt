@@ -25,6 +25,25 @@
 ?it Un'app esclusa: il Quick Menu dice Paused
 %rtext-scan/card.md
 %it rtext-scan/card.it.md
+@rtext-link|1|1.1|2026-12-30|rtext-scan/preview.png||RText Link
+=The plugin of RText Scan, on its own: clipboard and screenshots shared with the PC while you play, from the Quick Menu.
+=Needs QuickMenuReborn, and an AutoPlugin newer than 3.4.6. Before that: open RText Scan, Always on, Install.
+=The program for the PC: github.com/SilverCrow2323/spdw-lab, rtext-scan/pc. Never tried on a real Vita yet.
+=it Il plugin di RText Scan, da solo: appunti e screenshot condivisi col PC mentre giochi, dal Quick Menu.
+=it Serve QuickMenuReborn, e un AutoPlugin più nuovo della 3.4.6. Con le precedenti: apri RText Scan, Sempre attivo, Installa.
+=it Il programma per il PC: github.com/SilverCrow2323/spdw-lab, rtext-scan/pc. Mai provato finora su una Vita vera.
++rtext-link/rtext_link.suprx|14604|AC950E7B|ur0:QuickMenuReborn/
++rtext-link/rtext_link.png|3509|F9D7A919|ur0:QuickMenuReborn/
+?Restart: the Vita starts as before, and RText Link is in the Quick Menu
+?Tick it: a code shows. Written on the PC, it says connected
+?In a game: a text copied on the PC can be pasted
+?Second tick, PS+START in a game: the picture opens on the PC
+?it Riavvia: la Vita parte come prima, e RText Link è nel Quick Menu
+?it Metti la spunta: compare un codice. Scritto sul PC, dice connesso
+?it In un gioco: si incolla un testo copiato sul PC
+?it Seconda spunta, PS+START in un gioco: l'immagine si apre sul PC
+%rtext-link/card.md
+%it rtext-link/card.it.md
 @uma-diver|8|0.3.4 beta|2026-12-30|uma-diver/preview.png||UMAO!
 =New: Triangle, Check the game. It says if the copy on uma0, the bubble or the licence is broken, without starting anything, and can write a broken bubble again. For the error C1-2758-2, that stands for data that are not valid.
 =New: START, Diagnosis. It says what the plugin did with the last game, on one page to photograph.
