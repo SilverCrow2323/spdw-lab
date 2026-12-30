@@ -1,10 +1,10 @@
-# UMAO! 0.3 beta
+# UMAO! 0.3.1 beta
 
 It was called UMA Diver: it installs over it.
 
 Shows the games and apps that are on uma0: (Vita, homebrew, PSP and PS1), starts them and makes their bubbles in the LiveArea. ux0: stays mounted where it is.
 
-With 0.2 the bubbles were made, but the games stopped at their first picture: the Vita mounts a game twice, and the second time it got the empty copy on ux0. The plugin of 0.3 gives it the same drive both times. Still to be tried.
+A Vita game gets its files from uma0, the log confirms it, but it can still stop at its first picture or close with C1-2758-2. Version 0.3.1 also writes down what happens after that, and shows it in START, Diagnosis.
 
 If the plugin of 0.2 was on, restart the Vita before you try.
 
