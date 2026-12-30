@@ -34,3 +34,12 @@ Se avevi già acceso il plugin della 0.2, riavvia la Vita prima di provare.
 ur0:data/umadiver/log-2.txt
 
 SPDW Factory. GPL-3.0
+
+## Diario
+
+- 0.3.2 beta, 30/12/2026. Quando la Vita controlla da dove arriva il programma del gioco, il plugin risponde con la bolla su ux0:. Nel log anche la lettura di eboot.bin e la risposta del controllo. Esito: da provare
+- 0.3.1 beta, 30/12/2026. Pagina Diagnosi, log più ricco, domanda se il gioco è partito davvero. Esito: non va. PCSB01075 non parte: la Vita apre i salvataggi e la cartella del gioco su uma0:, senza errori, e la richiude nello stesso secondo
+- 0.3 beta, 30/12/2026. La seconda volta che il gioco viene montato riceve la stessa unità della prima. Esito: non va. Tre avvii di PCSB01075: i primi due fermi alla prima immagine, il terzo chiuso con C1-2758-2. Il log dice che la cartella di uma0: era quella giusta, quindi la causa era un'altra
+- 0.2.1 beta, 30/12/2026. Nuovo nome, UMAO!, e nuova grafica. Esito: non va. Le bolle si creano, ma i giochi restano alla prima immagine, senza errori
+- 0.2 beta, 30/12/2026. Le bolle si preparano nella sola cartella da cui la Vita le accetta. Esito: la creazione delle bolle va
+- 0.1 beta, 30/12/2026. Prima versione: elenco con icone, avvio, bolle, plugin. Esito: non va. La Vita rifiuta le bolle con 80AF5500

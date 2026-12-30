@@ -9,3 +9,7 @@ Test version, **build 17**. It was only started in an emulator, without graphics
 Source of this build, GPL-2.0-or-later: [kodi-vita, commit 0800302](https://github.com/SilverCrow2323/kodi-vita/tree/08003023e5c351fd16ccdf5fa217d7a028a9ac13).
 
 Codi on Vita is a modified, unofficial port of Kodi. It is not affiliated with or endorsed by Team Kodi or the XBMC Foundation, who own the Kodi trademark.
+
+## Diary
+
+- build 17, 28/12/2026. The first build on this page. Result: only started in an emulator, without graphics. On 29/12 the port worked on a PS Vita but its sound crackled: which build it was is not written down

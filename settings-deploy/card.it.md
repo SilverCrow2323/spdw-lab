@@ -39,3 +39,12 @@ Formattazione e controllore della batteria funzionano davvero. Non provarli su u
 log.txt ed engine.txt da ur0:data/settingsdeploy/
 
 Basato su VitaDeploy di SKGleba. Plugin di SPDW Factory.
+
+## Diario
+
+- 2.0 test 7, 30/12/2026. Termina sessione, l'ultima voce delle Impostazioni. Esito: da provare
+- 2.0 test 6, 30/12/2026. Molta meno memoria nelle Impostazioni: insieme a RtLiveArea la sua pagina poteva mancare. Esito: non annotato
+- 2.0 test 5, 30/12/2026. File browser e Riavvia funzionano anche con la spunta spenta. Esito: non annotato
+- 2.0 test 4, 29/12/2026. Applicazioni e Plugin consigliati, installati da AutoPlugin. Esito: non annotato
+- 2.0 test 3, 28/12/2026. La voce sta sotto quelle di HENkaku, con il suo nome. Esito: non annotato
+- 2.0 test 2, 28/12/2026. Il menu nuovo, tutto grigio finché non metti la spunta, e il nostro motore. Esito: non annotato

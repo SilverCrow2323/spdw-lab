@@ -34,3 +34,12 @@ If the plugin of 0.2 was on, restart the Vita before you try.
 ur0:data/umadiver/log-2.txt
 
 SPDW Factory. GPL-3.0
+
+## Diary
+
+- 0.3.2 beta, 30/12/2026. When the Vita checks where the program of a game comes from, the plugin answers with the bubble on ux0:. The log also has the reading of eboot.bin and the answer of the check. Result: to be tried
+- 0.3.1 beta, 30/12/2026. Diagnosis page, a fuller log, the question whether the game really started. Result: does not work. PCSB01075 does not start: the Vita opens the saves and the game's folder on uma0:, without errors, and closes it in the same second
+- 0.3 beta, 30/12/2026. The second time that a game is mounted it gets the drive of the first. Result: does not work. PCSB01075 started three times: twice it stayed at its first picture, then it closed with C1-2758-2. The log says that the folder on uma0: was the right one, so the cause was another
+- 0.2.1 beta, 30/12/2026. A new name, UMAO!, and new pictures. Result: does not work. The bubbles are made, but the games stay at their first picture, without errors
+- 0.2 beta, 30/12/2026. Bubbles are prepared in the only folder that the Vita takes them from. Result: making the bubbles works
+- 0.1 beta, 30/12/2026. First version: list with icons, start, bubbles, plugin. Result: does not work. The Vita refuses the bubbles with 80AF5500

@@ -18,3 +18,10 @@ File Manager is a test version of its author: keep a copy of what matters.
 A photo of Report, in this page.
 
 Plugin by SPDW Factory.
+
+## Diary
+
+- 1.1 test 3, 30/12/2026. Came out with Settings Deploy 2.0 test 7. Result: to be tried
+- 1.1 test 2, 30/12/2026. Much less memory in Settings, so that the pages of other plugins stay. Result: not written down
+- 1.1 test 1, 29/12/2026. The entry opens a real app, File Manager or VitaShell, instead of its own pages. Result: not written down
+- 1.0 beta, 29/12/2026. First version: a file manager inside Settings. Result: does not work. Every entry stopped Settings

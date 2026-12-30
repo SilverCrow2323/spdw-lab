@@ -15,3 +15,7 @@ Versione di prova, **build 17**. È stata avviata solo in un emulatore, senza gr
 ux0:data/kodi-spdw/report.txt (SELECT, Help, Save a problem report)
 
 Non è affiliato né approvato da Team Kodi o dalla XBMC Foundation, proprietari del marchio Kodi.
+
+## Diario
+
+- build 17, 28/12/2026. La prima build messa in questa pagina. Esito: avviata solo in un emulatore, senza grafica. Il 29/12 su una PS Vita il port funzionava ma l'audio gracchiava: non è annotato con quale build

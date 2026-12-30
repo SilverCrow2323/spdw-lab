@@ -18,3 +18,10 @@ File Manager è una versione di prova del suo autore: tieni una copia di quello 
 Una foto di Resoconto, in questa pagina.
 
 Plugin di SPDW Factory.
+
+## Diario
+
+- 1.1 test 3, 30/12/2026. Uscita insieme a Settings Deploy 2.0 test 7. Esito: da provare
+- 1.1 test 2, 30/12/2026. Molta meno memoria nelle Impostazioni, perché restino anche le pagine degli altri plugin. Esito: non annotato
+- 1.1 test 1, 29/12/2026. La voce apre un'app vera, File Manager o VitaShell, al posto delle pagine sue. Esito: non annotato
+- 1.0 beta, 29/12/2026. Prima versione: un gestore di file dentro le Impostazioni. Esito: non va. Ogni voce bloccava le Impostazioni
