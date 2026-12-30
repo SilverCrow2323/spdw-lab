@@ -1,38 +1,34 @@
-@uma-diver|3|0.2.1 beta|2026-12-30|uma-diver/preview.png||UMAO!
-=It was UMA Diver: it installs over it.
-=New: the bubbles are made in the only folder from which the Vita accepts them. 0.1 got 80AF5500.
-=Shows what is on uma0: with its icons (Vita games, homebrew, PSP and PS1), starts it and makes its bubbles. ux0: stays where it is.
-=The plugin is inside the app: turn it on from the app's menu until the restart, and install it for good only when a game has started. Here only the app is installed.
-=It deletes no files. Never tried on a Vita: start with a small game that you have a copy of.
+@uma-diver|4|0.3 beta|2026-12-30|uma-diver/preview.png||UMAO!
+=New: the games that stopped at their first picture. The Vita mounts a game twice, and the second time it got the empty copy on ux0. The plugin now gives it the same drive both times.
+=Bubbles that are there already are good: they do not have to be made again.
+=If the plugin of 0.2 is still on, the app says so: restart the Vita first. If it was installed for good, the app replaces it.
+=The plugin is new and works inside the kernel: at worst the Vita restarts. Start with a small game that you have a copy of.
 =Do not delete its bubbles from the LiveArea: that also deletes the saves on ux0:.
-=it Prima si chiamava UMA Diver: si installa sopra.
-=it Nuovo: le bolle nascono nella sola cartella da cui la Vita le accetta. Con la 0.1 usciva 80AF5500.
-=it Mostra cosa c'è in uma0: con le icone (giochi Vita, homebrew, PSP e PS1), lo avvia e ne crea le bolle. ux0: resta dov'è.
-=it Il plugin è dentro l'app: lo accendi dal suo menu fino al riavvio, e lo installi in modo permanente solo dopo che un gioco è partito. Da qui si installa solo l'app.
-=it Non elimina nessun file. Mai provata su una Vita: comincia da un gioco piccolo di cui hai una copia.
+=it Nuovo: i giochi che si fermavano alla prima immagine. La Vita monta un gioco due volte, e la seconda riceveva la copia vuota su ux0. Ora il plugin le dà la stessa unità tutte e due le volte.
+=it Le bolle che ci sono già vanno bene: non serve rifarle.
+=it Se è ancora acceso il plugin della 0.2 l'app lo dice: prima riavvia la Vita. Se era installato in modo permanente, lo sostituisce lei.
+=it Il plugin è nuovo e lavora nel kernel: al peggio la Vita si riavvia. Comincia da un gioco piccolo di cui hai una copia.
 =it Non eliminare le sue bolle dalla LiveArea: cancella anche i salvataggi su ux0:.
-+uma-diver/UMAO.vpk|238167|BDF36E76|ux0:data/uma-diver/
++uma-diver/UMAO.vpk|240335|33F53486|ux0:data/uma-diver/
 !SPDWUMA01|UMAO.vpk
-?The bubble of a Vita game: no more 80AF5500. If there is another code, send it
-?Before you start: copy ur0:tai/config.txt to a PC
-?It opens, and the list has everything that is on uma0:, with icons and names
-?A PSP or PS1 game starts (it needs Adrenaline, AdrBubbleBooter and the bubble of RetroFlow or Vita Launcher)
+?Before you start: restart the Vita, and copy ur0:tai/config.txt to a PC
 ?START, Turn the plugin on until restart: the top of the screen says that it is on
-?A small Vita game: Triangle, make its bubble, then X. Does it start?
+?A small Vita game, X from here: does it go past its first picture?
+?Close it, open it again: does it start the second time too?
+?A game with an update, if you have one
 ?Its saves are there after you close it and open it again
-?Restart the Vita: without the plugin that bubble must not start, nothing else changes
+?Another game, one that is on ux0:, still starts
 ?Only if all of this works: START, Install the plugin for good, then restart
-?If something goes wrong send ur0:data/umadiver/log.txt
-?it La bolla di un gioco Vita: niente più 80AF5500. Se esce un altro codice, mandalo
-?it Prima di iniziare: copia ur0:tai/config.txt sul PC
-?it Si apre, e l'elenco ha tutto quello che c'è in uma0:, con icone e nomi
-?it Un gioco PSP o PS1 parte (servono Adrenaline, AdrBubbleBooter e la bolla di RetroFlow o Vita Launcher)
+?Whether it works or not, send ur0:data/umadiver/log-2.txt
+?it Prima di iniziare: riavvia la Vita e copia ur0:tai/config.txt sul PC
 ?it START, Accendi il plugin fino al riavvio: in alto dice che è acceso
-?it Un gioco Vita piccolo: Triangolo, crea la bolla, poi X. Parte?
+?it Un gioco Vita piccolo, X da qui: supera la prima immagine?
+?it Chiudilo e riaprilo: parte anche la seconda volta?
+?it Un gioco con un aggiornamento, se ne hai uno
 ?it I salvataggi ci sono ancora dopo averlo chiuso e riaperto
-?it Riavvia la Vita: senza plugin quella bolla non deve partire, il resto non cambia
+?it Un altro gioco, di quelli su ux0:, parte ancora
 ?it Solo se tutto questo va: START, Installa il plugin in modo permanente, poi riavvia
-?it Se qualcosa va storto manda ur0:data/umadiver/log.txt
+?it Che vada o no, manda ur0:data/umadiver/log-2.txt
 %uma-diver/card.md
 %it uma-diver/card.it.md
 @rtexplorer|4|1.1 test 3|2026-12-30|rtexplorer/preview.png|INSTALLP_DESC_RTEXPLORER|Esplora Risorse

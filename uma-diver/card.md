@@ -1,10 +1,12 @@
-# UMAO! 0.2.1 beta
+# UMAO! 0.3 beta
 
 It was called UMA Diver: it installs over it.
 
 Shows the games and apps that are on uma0: (Vita, homebrew, PSP and PS1), starts them and makes their bubbles in the LiveArea. ux0: stays mounted where it is.
 
-The app starts on a real console. The bubbles of 0.1 were refused with 80AF5500: this version prepares them in ux0:temp, as VitaShell does. Still to be tried.
+With 0.2 the bubbles were made, but the games stopped at their first picture: the Vita mounts a game twice, and the second time it got the empty copy on ux0. The plugin of 0.3 gives it the same drive both times. Still to be tried.
+
+If the plugin of 0.2 was on, restart the Vita before you try.
 
 ## How to use it
 
@@ -29,6 +31,6 @@ The app starts on a real console. The bubbles of 0.1 were refused with 80AF5500:
 
 ## What to send
 
-ur0:data/umadiver/log.txt
+ur0:data/umadiver/log-2.txt
 
 SPDW Factory. GPL-3.0

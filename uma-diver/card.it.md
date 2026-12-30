@@ -1,10 +1,12 @@
-# UMAO! 0.2.1 beta
+# UMAO! 0.3 beta
 
 Prima si chiamava UMA Diver: si installa sopra.
 
 Mostra i giochi e le app che sono in uma0: (Vita, homebrew, PSP e PS1), li avvia e crea le loro bolle nella LiveArea. ux0: resta montato dov'è.
 
-Sulla Vita vera l'app parte. Le bolle della 0.1 venivano rifiutate con 80AF5500: questa versione le prepara in ux0:temp, come fa VitaShell. Da provare.
+Con la 0.2 le bolle si creavano, ma i giochi restavano fermi alla prima immagine: la Vita monta il gioco due volte, e la seconda riceveva la copia vuota su ux0. Il plugin della 0.3 dà la stessa unità tutte e due le volte. Da provare.
+
+Se avevi già acceso il plugin della 0.2, riavvia la Vita prima di provare.
 
 ## Come si usa
 
@@ -29,6 +31,6 @@ Sulla Vita vera l'app parte. Le bolle della 0.1 venivano rifiutate con 80AF5500:
 
 ## Cosa mandare
 
-ur0:data/umadiver/log.txt
+ur0:data/umadiver/log-2.txt
 
 SPDW Factory. GPL-3.0
