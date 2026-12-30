@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""New plugins from the places we look at, written in found.txt.
+"""New plugins from the places we look at, written in candidates.txt.
 
     GITHUB_TOKEN=... python3 tools/find.py report.md
 
@@ -122,7 +122,7 @@ def candidate(repo, trusted, page=None, title=None, get=get):
 
 
 def read(path):
-    """found.txt as {id: (code, rest of the record)}"""
+    """candidates.txt as {id: (code, rest of the record)}"""
     out = {}
     for block in re.split(r"(?m)^@", path.read_text(encoding="utf-8") if path.exists() else "")[1:]:
         m = re.match(r"([\w-]+)\|(\d+)(\|.*)", block.rstrip("\n"), re.S)
@@ -172,7 +172,7 @@ def places(get, today):
 
 def main(report, get=get, today=None, root=ROOT):
     today = today or datetime.date.today()
-    seen_at, found_at = root / "seen.json", root / "found.txt"
+    seen_at, found_at = root / "seen.json", root / "candidates.txt"
     seen = json.loads(seen_at.read_text(encoding="utf-8")) if seen_at.exists() else {}
     ours = "".join(get(APP + p).decode("utf-8", "replace") for p in ("AUTOPLUG2/plugins/plugins.lua", "AUTOPLUG2/plugins/psp.lua", "AUTOPLUG2/plugins/apps.lua"))
     known = repos_in(ours)

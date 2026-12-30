@@ -26,7 +26,7 @@ class Web:
 class T(unittest.TestCase):
     def setUp(s): s.d = Path(tempfile.mkdtemp()); s.w = Web()
     def go(s): return F.main(s.d / "r.md", get=s.w, today=DAY, root=s.d)
-    def found(s): return F.read(s.d / "found.txt")
+    def found(s): return F.read(s.d / "candidates.txt")
     def test_all(s):
         w = s.w; w.alive = [("x", "a/x")]; w.brew = [("b0", "a/b0")]; w.hub = ["a/h0"]; s.go(); s.assertEqual(s.found(), {})
         w.repo("a/zz", {"zz.suprx": b"SCE\0a"}, ONE); w.repo("a/multi", {"m.zip": zipped("m/a.suprx", "m/b.skprx")}, "*KERNEL\nur0:tai/b.skprx\n"); w.repo("a/hub", {"zz.suprx": b"SCE\0a"}, ONE); w.repo("a/game", {"g.vpk": zipped("eboot.bin", "m.suprx")}, "a game")

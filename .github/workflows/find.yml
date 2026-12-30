@@ -22,7 +22,7 @@ jobs:
           python3 -m unittest tools/test_find.py
           python3 tools/find.py "$RUNNER_TEMP/report.md"
           cat "$RUNNER_TEMP/report.md" >> "$GITHUB_STEP_SUMMARY"
-          git add found.txt seen.json
+          git add candidates.txt seen.json
           if git diff --cached --quiet; then echo "Nothing new"; exit 0; fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
