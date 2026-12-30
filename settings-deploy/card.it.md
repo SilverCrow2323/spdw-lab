@@ -8,7 +8,7 @@ Impostazioni, subito sotto quelle di HENkaku.
 
 ## Come si usa
 
-- Accendi "So cosa sto facendo". Prima, tutti gli strumenti sono grigi
+- Accendi "So cosa sto facendo". Prima, ciò che modifica la console è grigio. File browser e Riavvia funzionano sempre
 - Leggi "? Leggi prima": cosa può andare storto e chi ne risponde
 - Applicazioni: VitaShell, NeoVitaDB Downloader, Adrenaline 8, iTLS-Enso, ShaRKBR33D
 - Plugin consigliati: 0syscall6, Kubridge, FdFix, Download Enabler, PSVshell

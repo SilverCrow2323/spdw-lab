@@ -15,10 +15,10 @@
 ?it Le Impostazioni non si bloccano più
 %rtexplorer/card.md
 %it rtexplorer/card.it.md
-@settings-deploy|4|2.0 test 4|2026-12-29|settings-deploy/preview.png|INSTALLP_DESC_SETTINGSDEPLOY|Settings Deploy
-=New: Applications (the five that are needed) and Recommended Plugins (five). Tick them, AutoPlugin 3.2.0 downloads and installs them. It does not install firmware yet.
-=it Novità: Applicazioni (le cinque che servono) e Plugin consigliati (cinque). Spuntali: li scarica e li installa AutoPlugin 3.2.0. Non installa ancora firmware.
-+settings-deploy/settingsdeploy.suprx|17488|9FE441C1|ur0:tai/
+@settings-deploy|5|2.0 test 5|2026-12-30|settings-deploy/preview.png|INSTALLP_DESC_SETTINGSDEPLOY|Settings Deploy
+=File Manager and Restart always work, also with the switch off. It does not install firmware yet.
+=it File browser e Riavvia funzionano sempre, anche con la spunta spenta. Non installa ancora firmware.
++settings-deploy/settingsdeploy.suprx|17524|FB3D62D7|ur0:tai/
 +settings-deploy/engine.skprx|5176|CD3CAE33|ur0:data/settingsdeploy/
 +settings-deploy/engine.self|6940|93B1C07F|ur0:data/settingsdeploy/
 +settings-deploy/cfgk_v05.skprx|5828|61B9A678|ur0:data/settingsdeploy/
@@ -26,41 +26,51 @@
 +settings-deploy/vd.suprx|4396|D45AC973|ur0:data/settingsdeploy/
 #NPXS10015|ur0:tai/settingsdeploy.suprx
 #NPXS10016|ur0:tai/settingsdeploy.suprx
+?With the switch off: File Manager opens VitaShell, Restart the Console restarts
 ?Applications: all already chosen, Install the Chosen Ones opens AutoPlugin, which asks and installs
 ?Recommended Plugins: the same, then config.txt has them
 ?With nothing chosen it says so
 ?Its place: right below HENkaku's settings, with the name in your language
 ?The two lines about SKGleba can be read whole
-?Rows are grey until the switch is on, then they light up
+?The other rows are grey until the switch is on, then they light up
 ?Tools > Test: start our engine. A dark screen with some lines, Circle closes it
+?it Con la spunta spenta: File browser apre VitaShell, Riavvia il dispositivo riavvia
 ?it Applicazioni: tutte già scelte, Installa quelle scelte apre AutoPlugin, che chiede e installa
 ?it Plugin consigliati: lo stesso, poi sono in config.txt
 ?it Senza niente di scelto lo dice
 ?it Il posto: subito sotto le impostazioni di HENkaku, con il nome nella tua lingua
 ?it Le due righe su SKGleba si leggono intere
-?it Le voci sono grigie finché non metti la spunta, poi si accendono
+?it Le altre voci sono grigie finché non metti la spunta, poi si accendono
 ?it Strumenti > Prova: avvia il nostro motore. Uno schermo scuro con alcune righe, Cerchio chiude
 %settings-deploy/card.md
 %it settings-deploy/card.it.md
-@rtlivearea|2|2.3 test 2|2026-12-29|rtlivearea/preview.png|INSTALLP_DESC_RTLIVEAREA|RtLiveArea
-=Pictures written the way the console takes them, Settings without our own icons, and all the options back in one place, in order.
-=It had turned itself off after two failed starts and stayed off: a new version now starts clean.
-=it Immagini scritte come le vuole la console, Impostazioni senza icone nostre, e tutte le opzioni di nuovo in un posto solo, in ordine.
-=it Dopo due avvii falliti si spegneva da solo e restava spento: ora una versione nuova riparte da capo.
-+rtlivearea/rtlivearea.suprx|165304|94D86FB8|ur0:tai/
+@rtlivearea|3|Shin 3.0 test 1|2026-12-30|rtlivearea/preview.png||RtLiveArea Shin
+=All new: it only hides the system apps you do not use, from a new entry in Settings: System Applications.
+=It takes the place of the old RtLiveArea. The choices are used after Apply and Restart.
+=Before you take it off: turn it off and press Apply and Restart, or the hidden apps stay hidden.
+=it Tutto nuovo: nasconde solo le app di sistema che non usi, da una nuova voce nelle Impostazioni: Applicazioni di Sistema.
+=it Prende il posto del vecchio RtLiveArea. Le scelte valgono dopo Applica e riavvia.
+=it Prima di toglierlo: spegnilo e premi Applica e riavvia, o le app nascoste restano nascoste.
++rtlivearea/rtlivearea.suprx|23832|C2A6FA72|ur0:tai/
 #main|ur0:tai/rtlivearea.suprx
 #NPXS10015|ur0:tai/rtlivearea.suprx
 #NPXS10016|ur0:tai/rtlivearea.suprx
-?Settings > Theme & Background > Home Screen opens, and so does each entry in it
-?Change the style: the home screen changes
-?Icons on the home screen: no white squares
-?Quick Panel: SELECT + Down
-?Report, in this page: a photo of it
-?it Impostazioni > Tema e sfondo > Schermata principale si apre, e anche ogni sua voce
-?it Cambia lo stile: la schermata principale cambia
-?it Icone nella schermata principale: niente quadrati bianchi
-?it Quick Panel: SELECT + Giù
-?it Resoconto, in questa pagina: fagli una foto
+?First, copy ur0:shell/db/app.db to a PC
+?System Applications is in the first page of Settings, and lists the apps
+?An app: its description, and Open the Application starts it
+?Hide one app, Apply and Restart: it is gone and there is no gap
+?The same with Hide in Place: the gap stays
+?The hidden app still opens from Settings
+?Rt:LiveArea active off, Apply and Restart: everything is back where it was
+?The old styles and quick panel are gone
+?it Per prima cosa copia ur0:shell/db/app.db sul PC
+?it Applicazioni di Sistema è nella prima pagina delle Impostazioni, con l'elenco delle app
+?it Un'app: la sua descrizione, e Avvia l'applicazione la apre
+?it Nascondi un'app, Applica e riavvia: non c'è più e non c'è il buco
+?it Lo stesso con Nascondi sul posto: resta il buco
+?it L'app nascosta si apre ancora dalle Impostazioni
+?it Rt:LiveArea attivo spento, Applica e riavvia: torna tutto com'era
+?it I vecchi stili e il pannello rapido non ci sono più
 %rtlivearea/card.md
 %it rtlivearea/card.it.md
 @codi-on-vita|17|build 17|2026-12-28|codi-on-vita/preview.png||Codi on Vita

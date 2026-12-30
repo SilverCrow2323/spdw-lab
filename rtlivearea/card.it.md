@@ -1,36 +1,40 @@
-# RtLiveArea 2.3 test 2
+# RtLiveArea Shin 3.0 test 1
 
-Un'altra schermata principale per PS Vita.
+Nasconde dalla LiveArea le app di sistema che non usi, senza lasciare buchi. È un programma nuovo: prende il posto del vecchio RtLiveArea, se c'è.
 
-## Dove sono le opzioni
+## Dove si trova
 
-Tutte in Impostazioni, Tema e sfondo, Schermata principale:
-
-1. Stile LiveArea, animazione e suono d'avvio
-2. Opzioni degli stili, una pagina per ciascuno, e le descrizioni dei giochi
-3. Widget LiveArea
-4. App di sistema
-5. Quick Panel
-6. Vita Discover: fonti e scaricamento delle notizie
-7. Preferenze: accendi e spegni le parti
-
-## Cosa è cambiato
-
-- Le icone sono quelle di Sony: il file con le nostre è sparito dalle Impostazioni
-- Le immagini della schermata principale sono scritte in un altro modo
-- Se il plugin si era spento da solo, questa versione lo riaccende
+Impostazioni, prima pagina: Applicazioni di Sistema.
 
 ## Come si usa
 
-- SELECT + sinistra o destra nella schermata principale cambia stile
-- SELECT + giù apre il Quick Panel, SELECT + su le notizie
+- Apri un'app dell'elenco e accendi "Nascondi dalla LiveArea"
+- Torna indietro e premi "Applica e riavvia": le scelte valgono dal prossimo avvio
+- Un'app nascosta si apre sempre da qui, con "Avvia l'applicazione"
 
-## Se la Vita non parte
+## Modalità
 
-Tieni premuto L mentre la accendi: non viene caricato nessun plugin.
+- Raggruppa e nascondi: le altre icone chiudono i buchi e le pagine rimaste vuote spariscono
+- Nascondi sul posto: resta il buco dove c'era l'icona
+
+## Rt:LiveArea attivo
+
+Spento, tornano tutte le app. Le tue scelte restano per la prossima volta.
+
+## Prima di togliere il plugin
+
+Spegni "Rt:LiveArea attivo" e premi "Applica e riavvia". Se lo togli prima, le app nascoste restano nascoste.
+
+## Se qualcosa va storto
+
+- La prima volta copia ur0:shell/db/app.db sul PC
+- L'ordine di prima è in ur0:data/rtlivearea/before.db
+- Dopo tre avvii falliti rimette da solo l'ordine di prima
+- Tieni premuto L mentre accendi: non viene caricato nessun plugin
+- Ultima possibilità: Recovery Menu, Ricostruisci database. Riporta tutte le icone, ma si perde il loro ordine
 
 ## Cosa mandare
 
-Una foto di Resoconto, in questa pagina.
+ur0:data/rtlivearea/log.txt
 
-Solo per firmware 3.65. Plugin di SPDW Factory.
+Mai provato su una Vita vera. Plugin di SPDW Factory.

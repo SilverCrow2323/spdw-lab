@@ -1,36 +1,40 @@
-# RtLiveArea 2.3 test 2
+# RtLiveArea Shin 3.0 test 1
 
-Another home screen for the PS Vita.
+Hides the system apps you do not use from the LiveArea, without leaving gaps. It is a new program: it takes the place of the old RtLiveArea, if it is there.
 
-## Where the options are
+## Where it is
 
-All in Settings, Theme & Background, Home Screen:
-
-1. LiveArea Style, start animation and sound
-2. Options of the Styles, a page for each, and the descriptions of the games
-3. LiveArea Widgets
-4. System Applications
-5. Quick Panel
-6. Vita Discover: sources and download of the news
-7. Preferences: turn the parts on and off
-
-## What changed
-
-- The icons are Sony's own: the file with ours is gone from Settings
-- The pictures of the home screen are written in another way
-- If the plugin had turned itself off, this version turns it on again
+Settings, first page: System Applications.
 
 ## How to use it
 
-- SELECT + left or right on the home screen changes the style
-- SELECT + down opens the Quick Panel, SELECT + up the news
+- Open an app of the list and turn on "Hide from the LiveArea"
+- Go back and press "Apply and Restart": the choices are used at the next start
+- A hidden app always opens from here, with "Open the Application"
 
-## If the Vita does not start
+## Mode
 
-Hold L while turning it on: no plugin is loaded.
+- Group and Hide: the other icons close the gaps, and pages left empty go away
+- Hide in Place: the gap stays where the icon was
+
+## Rt:LiveArea active
+
+Off, every app comes back. Your choices are kept for the next time.
+
+## Before you take the plugin off
+
+Turn "Rt:LiveArea active" off and press "Apply and Restart". If you take it off first, the hidden apps stay hidden.
+
+## If something goes wrong
+
+- The first time, copy ur0:shell/db/app.db to a PC
+- The order from before is in ur0:data/rtlivearea/before.db
+- After three failed starts it puts the order from before back by itself
+- Hold L while you turn the Vita on: no plugin is loaded
+- Last resort: Recovery Menu, Rebuild database. It brings every icon back, but their order is lost
 
 ## What to send
 
-A photo of Report, in this page.
+ur0:data/rtlivearea/log.txt
 
-Only for firmware 3.65. Plugin by SPDW Factory.
+Never tried on a real Vita. Plugin by SPDW Factory.

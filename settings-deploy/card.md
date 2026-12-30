@@ -8,7 +8,7 @@ Settings, right below HENkaku's settings. In Italian it is called "Prepara la co
 
 ## How to use it
 
-- Turn on "I know what I'm doing". Until then every tool is grey
+- Turn on "I know what I'm doing". Until then what can change the console is grey. File Manager and Restart always work
 - Read "? Read this first": what can go wrong, and who answers for it
 - Applications: VitaShell, NeoVitaDB Downloader, Adrenaline 8, iTLS-Enso, ShaRKBR33D
 - Recommended Plugins: 0syscall6, Kubridge, FdFix, Download Enabler, PSVshell
