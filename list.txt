@@ -75,12 +75,12 @@ $3CE6A0
 ?it Seconda spunta, PS+START in un gioco: l'immagine si apre sul PC
 %rtext-link/card.md
 %it rtext-link/card.it.md
-@uma-diver|12|0.5.1 beta|2026-12-31|uma-diver/preview.png||UMAO!
+@uma-diver|13|1.0|2026-12-31|uma-diver/preview.png||UMAO!
 $FF6A3C
-=Encrypted Vita games from uma0:, a new try. In 0.5 the new drive of the plugin never came on: a check of mine kept it off. Now it does. Tried on a PC, not on a console yet.
-=If a game stops, the app offers a second way to read it: no restart needed.
-=it Giochi Vita cifrati da uma0:, nuovo tentativo. Nella 0.5 la nuova unità del plugin non si accendeva mai: la fermava un mio controllo. Ora si accende. Provato sul PC, non ancora su console.
-=it Se un gioco si ferma, l'app propone un secondo modo di leggerlo: non serve riavviare.
+=Encrypted games start from uma0: too. The plugin is that of 0.5.1.
+=New look, like AutoPlugin. Larger letters: font and size are in the menu, START. An opening with the horse that dances: any button skips it.
+=it Anche i giochi cifrati partono da uma0:. Il plugin è quello della 0.5.1.
+=it Grafica nuova, come AutoPlugin. Testo più grande: carattere e dimensione sono nel menu, START. Un'apertura con il cavallo che balla: si salta con un tasto qualsiasi.
 =Bubbles that are there already are good: they do not have to be made again.
 =If an older plugin is still on, the app says so: restart the Vita first. If it was installed for good, the app replaces it.
 =The plugin is new and works inside the kernel: at worst the Vita freezes or restarts (frozen: hold the power button). Start with a small game that you have a copy of.
@@ -89,20 +89,18 @@ $FF6A3C
 =it Se è ancora acceso un plugin precedente l'app lo dice: prima riavvia la Vita. Se era installato in modo permanente, lo sostituisce lei.
 =it Il plugin è nuovo e lavora nel kernel: al peggio la Vita si blocca o si riavvia (se si blocca, tieni premuto il tasto di accensione). Comincia da un gioco piccolo di cui hai una copia.
 =it Non eliminare le sue bolle dalla LiveArea: cancella anche i salvataggi su ux0:.
-+uma-diver/UMAO.vpk|287751|5E6E3C4C|ux0:data/uma-diver/
++uma-diver/UMAO.vpk|753177|87BB981D|ux0:data/uma-diver/
 !SPDWUMA01|UMAO.vpk
-?Restart the Vita, open UMAO!, turn the plugin on
-?Homebrew still starts from uma0:
-?An encrypted game (PCSB01075) starts, past its first picture
-?If it stops: open UMAO!, "No, it stopped", photo of the Diagnosis page
-?Then "Use the second way", and start the game again
-?If it starts: saves, videos, standby in the middle of the game
-?it Riavvia la Vita, apri UMAO!, accendi il plugin
-?it Gli homebrew partono ancora da uma0:
-?it Un gioco cifrato (PCSB01075) parte, oltre la prima immagine
-?it Se si ferma: apri UMAO!, "No, si è fermato", foto della pagina Diagnosi
-?it Poi "Usa il secondo modo" e riavvia il gioco
-?it Se parte: salvataggi, video, standby a metà partita
+?The opening moves smoothly, and a button skips it
+?START, Look: the four fonts and the four sizes
+?Titles with Japanese letters are readable
+?Encrypted games: start others besides PCSB01075, with Method A
+?Saves, videos, standby in the middle of a game
+?it L'apertura è fluida e si salta con un tasto
+?it START, Aspetto: i quattro caratteri e le quattro dimensioni
+?it I titoli in giapponese si leggono
+?it Giochi cifrati: avviane altri oltre a PCSB01075, con il Metodo A
+?it Salvataggi, video, standby a metà partita
 %uma-diver/card.md
 %it uma-diver/card.it.md
 @rtexplorer|4|1.1 test 3|2026-12-30|rtexplorer/preview.png|INSTALLP_DESC_RTEXPLORER|Esplora Risorse

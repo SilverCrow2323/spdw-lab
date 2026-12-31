@@ -1,15 +1,15 @@
-# UMAO! 0.5.1 beta
+# UMAO! 1.0
 
 Prima si chiamava UMA Diver: si installa sopra.
 
 Mostra i giochi e le app che sono in uma0: (Vita, homebrew, PSP e PS1), li avvia e crea le loro bolle nella LiveArea. ux0: resta montato dov'è.
 
-**Gli homebrew partono da uma0:.** I giochi Vita cifrati sono il lavoro di questa versione, e sono da provare.
+**Gli homebrew partono da uma0:.** Dalla 0.5.1 anche i giochi Vita cifrati.
 
 Da sola la Vita non apre un gioco cifrato che sta su uma0: (80010016, cioè C1-2758-2). Con la 0.3 lo montava senza errori e lo chiudeva subito dopo. Questa volta il gioco non riceve uma0:, ma un'unità del plugin (umo0:) che si può solo leggere e prende ogni file da uma0:. Lo stesso principio fa partire giochi cifrati in app0stream, dove i file arrivano da un PC.
 
-- Primo modo: tutto dall'unità del plugin. È quello di partenza
-- Secondo modo: eboot.bin dalla bolla su ux0:, il resto dall'unità del plugin
+- Metodo A: tutto dall'unità del plugin. È quello di partenza
+- Metodo B: eboot.bin dalla bolla su ux0:, il resto dall'unità del plugin
 - Si cambia da START, "Giochi cifrati". Vale dal prossimo avvio del gioco, senza riavviare
 - Se nessuno dei due va: Triangolo, Copia tutto su ux0
 
@@ -44,7 +44,8 @@ SPDW Factory. GPL-3.0
 
 ## Diario
 
-- 0.5.1 beta, 31/12/2026. L'unità del plugin si accende anche quando ux0: e uma0: sono dello stesso tipo: nomi e dimensioni dei file letti prima, letture fuori dalla coda del sistema. Il secondo modo ora è eboot.bin da ux0:. Esito: da provare
+- 1.0, 31/12/2026. Prima versione pubblica. Grafica come AutoPlugin, menu a pagina intera, quattro caratteri e quattro dimensioni del testo, Metodo A e B per i giochi cifrati, apertura con il cavallo che balla. Il plugin è quello della 0.5.1. Esito: grafica nuova da provare
+- 0.5.1 beta, 31/12/2026. L'unità del plugin si accende anche quando ux0: e uma0: sono dello stesso tipo: nomi e dimensioni dei file letti prima, letture fuori dalla coda del sistema. Il secondo modo ora è eboot.bin da ux0:. Esito: funziona, un gioco cifrato parte da uma0:
 - 0.5 beta, 31/12/2026. Giochi cifrati: il plugin crea un'unità in sola lettura che si presenta come la memory card e legge da uma0:, e c'è un secondo modo di riserva. Nel log quanti file ha letto il gioco e l'ultimo errore. Provata su PC con un finto sistema. Esito: non va, ma l'unità non è mai entrata in gioco. PCSB01075 si chiude nello stesso secondo; il log dice ux0 202, uma0 203: per la Vita sono quasi uguali, quindi l'idea di partenza era sbagliata, e un controllo contro i blocchi scartava l'unità proprio per quella somiglianza
 - 0.4.1 beta, 31/12/2026. L'app è in inglese, la lingua si sceglie dal menu START. Esito: da provare
 - 0.4 beta, 31/12/2026. Grafica SPDW, testo più grande, icona nuova, scheda larga con i dati del controllo già pronti. Il plugin è lo stesso. Esito: da provare
