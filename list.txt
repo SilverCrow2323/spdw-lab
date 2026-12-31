@@ -75,34 +75,34 @@ $3CE6A0
 ?it Seconda spunta, PS+START in un gioco: l'immagine si apre sul PC
 %rtext-link/card.md
 %it rtext-link/card.it.md
-@uma-diver|10|0.4.1 beta|2026-12-31|uma-diver/preview.png||UMAO!
+@uma-diver|11|0.5 beta|2026-12-31|uma-diver/preview.png||UMAO!
 $FF6A3C
-=In English, Italian from START > Language. New look, larger letters, new icon. The card on the right already has what Check the game says: encrypted or not, whether the Vita opens it, licence, bubble, patches.
-=Homebrew starts from uma0:. Encrypted Vita games do not yet: the card says so.
-=it In inglese; per l'italiano START > Language. Grafica nuova, testo più grande, icona nuova. La scheda a destra ha già i dati di Controlla il gioco: cifrato o no, se la Vita lo apre, licenza, bolla, patch.
-=it Gli homebrew partono da uma0:. I giochi Vita cifrati non ancora: la scheda lo dice.
+=Encrypted Vita games from uma0:, a new try. The plugin makes a drive that only reads, says it is a memory card, and takes every file from uma0:. Tried on a PC, not on a console yet.
+=If a game stops, the app offers a second way to read it: no restart needed.
+=it Giochi Vita cifrati da uma0:, nuovo tentativo. Il plugin crea un'unità in sola lettura che si presenta come una memory card e prende ogni file da uma0:. Provato sul PC, non ancora su console.
+=it Se un gioco si ferma, l'app propone un secondo modo di leggerlo: non serve riavviare.
 =Bubbles that are there already are good: they do not have to be made again.
 =If an older plugin is still on, the app says so: restart the Vita first. If it was installed for good, the app replaces it.
-=The plugin is new and works inside the kernel: at worst the Vita restarts. Start with a small game that you have a copy of.
+=The plugin is new and works inside the kernel: at worst the Vita freezes or restarts (frozen: hold the power button). Start with a small game that you have a copy of.
 =Do not delete its bubbles from the LiveArea: that also deletes the saves on ux0:.
 =it Le bolle che ci sono già vanno bene: non serve rifarle.
 =it Se è ancora acceso un plugin precedente l'app lo dice: prima riavvia la Vita. Se era installato in modo permanente, lo sostituisce lei.
-=it Il plugin è nuovo e lavora nel kernel: al peggio la Vita si riavvia. Comincia da un gioco piccolo di cui hai una copia.
+=it Il plugin è nuovo e lavora nel kernel: al peggio la Vita si blocca o si riavvia (se si blocca, tieni premuto il tasto di accensione). Comincia da un gioco piccolo di cui hai una copia.
 =it Non eliminare le sue bolle dalla LiveArea: cancella anche i salvataggi su ux0:.
-+uma-diver/UMAO.vpk|280937|FA99C007|ux0:data/uma-diver/
++uma-diver/UMAO.vpk|285669|7EDC1276|ux0:data/uma-diver/
 !SPDWUMA01|UMAO.vpk
-?The new icon in the LiveArea, and the title at the top
-?Is the text large enough?
-?Stop on a game: after a moment the card on the right fills by itself
-?Move fast along the games: no pauses
-?SELECT: the list, with the same card
+?Restart the Vita, open UMAO!, turn the plugin on
 ?Homebrew still starts from uma0:
-?it L'icona nuova nella LiveArea, e il titolo in alto
-?it Il testo è abbastanza grande?
-?it Fermati su un gioco: dopo un attimo la scheda a destra si riempie da sola
-?it Scorri veloce tra i giochi: niente scatti
-?it SELECT: l'elenco, con la stessa scheda
+?An encrypted game (PCSB01075) starts, past its first picture
+?If it stops: open UMAO!, "No, it stopped", photo of the Diagnosis page
+?Then "Use the second way", and start the game again
+?If it starts: saves, videos, standby in the middle of the game
+?it Riavvia la Vita, apri UMAO!, accendi il plugin
 ?it Gli homebrew partono ancora da uma0:
+?it Un gioco cifrato (PCSB01075) parte, oltre la prima immagine
+?it Se si ferma: apri UMAO!, "No, si è fermato", foto della pagina Diagnosi
+?it Poi "Usa il secondo modo" e riavvia il gioco
+?it Se parte: salvataggi, video, standby a metà partita
 %uma-diver/card.md
 %it uma-diver/card.it.md
 @rtexplorer|4|1.1 test 3|2026-12-30|rtexplorer/preview.png|INSTALLP_DESC_RTEXPLORER|Esplora Risorse

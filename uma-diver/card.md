@@ -1,12 +1,19 @@
-# UMAO! 0.4.1 beta
+# UMAO! 0.5 beta
 
 It was called UMA Diver: it installs over it.
 
 Shows the games and apps that are on uma0: (Vita, homebrew, PSP and PS1), starts them and makes their bubbles in the LiveArea. ux0: stays mounted where it is.
 
-**Homebrew starts from uma0:.** Encrypted Vita games do not yet. The Vita itself refuses to open them there (80010016, that is C1-2758-2), with the plugin off too. The card of each game says so. To play them now: Triangle, Copy it all to ux0.
+**Homebrew starts from uma0:.** Encrypted Vita games are what this version is about, and are to be tried.
 
-If the plugin of 0.2 was on, restart the Vita before you try.
+By itself the Vita does not open an encrypted game that is on uma0: (80010016, that is C1-2758-2). With 0.3 it mounted it without errors and closed it right after. This time the game is not given uma0:, but a drive of the plugin (umo0:) that can only be read, says it is the memory card and takes every file from uma0:. The same principle starts encrypted games in app0stream, where the files come from a PC.
+
+- First way: the drive of the plugin. It is the one at the beginning
+- Second way: uma0: itself, that says it is the memory card only while it is mounted
+- START, "Encrypted games" changes it. It counts from the next time the game starts, without a restart
+- If neither does: Triangle, Copy it all to ux0
+
+If the plugin of an earlier version was on, restart the Vita before you try.
 
 ## How to use it
 
@@ -37,6 +44,7 @@ SPDW Factory. GPL-3.0
 
 ## Diary
 
+- 0.5 beta, 31/12/2026. Encrypted games: the plugin makes a drive that only reads, says it is the memory card and takes the files from uma0:, and there is a second way in reserve. The log says how many files the game has read and the last error. Tried on a PC with a pretend system. Result: to be tried
 - 0.4.1 beta, 31/12/2026. The app is in English, the language is chosen in the START menu. Result: to be tried
 - 0.4 beta, 31/12/2026. The look of SPDW, larger letters, new icon, a wide card with what the check says. The plugin is the same. Result: to be tried
 - 0.3.4 beta, 30/12/2026. Check the game: the copy on uma0:, the bubble and the licence. A broken bubble can be written again. The plugin is that of 0.3.3. Result: homebrew starts from uma0:. Encrypted Vita games do not: bubble and licence are right, and the same game starts when its memory is mounted as ux0:. 31/12: with the plugin off the Vita refuses two different games in the same way (mount 80010016, that is C1-2758-2), so it is neither the copies nor the plugin
