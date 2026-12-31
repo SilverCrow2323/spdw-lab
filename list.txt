@@ -27,6 +27,7 @@
 %tai-zeppelin/card.md
 %it tai-zeppelin/card.it.md
 @rtext-scan|1|1.1|2026-12-30|rtext-scan/preview.png||RText Scan
+$C6F135
 =Reads printed text with the camera of the Vita, without internet. Save it, copy it or send it to the PC.
 =With its plugin for QuickMenuReborn the clipboard is shared with the PC while you play, and the PC reads your screenshots.
 =The program for the PC: github.com/SilverCrow2323/spdw-lab, rtext-scan/pc
@@ -53,7 +54,8 @@
 ?it Un'app esclusa: il Quick Menu dice Paused
 %rtext-scan/card.md
 %it rtext-scan/card.it.md
-@rtext-link|1|1.1|2026-12-30|rtext-scan/preview.png||RText Link
+@rtext-link|1|1.1|2026-12-30|rtext-link/preview.png||RText Link
+$3CE6A0
 =The plugin of RText Scan, on its own: clipboard and screenshots shared with the PC while you play, from the Quick Menu.
 =Needs QuickMenuReborn, and an AutoPlugin newer than 3.4.6. Before that: open RText Scan, Always on, Install.
 =The program for the PC: github.com/SilverCrow2323/spdw-lab, rtext-scan/pc. Never tried on a real Vita yet.
@@ -73,6 +75,7 @@
 %rtext-link/card.md
 %it rtext-link/card.it.md
 @uma-diver|8|0.3.4 beta|2026-12-30|uma-diver/preview.png||UMAO!
+$FF6A3C
 =New: Triangle, Check the game. It says if the copy on uma0, the bubble or the licence is broken, without starting anything, and can write a broken bubble again. For the error C1-2758-2, that stands for data that are not valid.
 =New: START, Diagnosis. It says what the plugin did with the last game, on one page to photograph.
 =New: after a game the app asks whether it really started, and only then lets you install the plugin for good.
@@ -110,6 +113,7 @@
 %uma-diver/card.md
 %it uma-diver/card.it.md
 @rtexplorer|4|1.1 test 3|2026-12-30|rtexplorer/preview.png|INSTALLP_DESC_RTEXPLORER|Esplora Risorse
+$3CC8FF
 =It takes much less memory in Settings, so the pages of the other plugins stay.
 =If File Manager is not there, AutoPlugin 3.2.0 downloads it.
 =it Usa molta meno memoria nelle Impostazioni, così restano anche le pagine degli altri plugin.
@@ -127,6 +131,7 @@
 %rtexplorer/card.md
 %it rtexplorer/card.it.md
 @settings-deploy|7|2.0 test 7|2026-12-30|settings-deploy/preview.png|INSTALLP_DESC_SETTINGSDEPLOY|Settings Deploy
+$FFA528
 =It takes much less memory in Settings: with RtLiveArea on, its page could be missing. New: End Session, the last entry of Settings.
 =it Usa molta meno memoria nelle Impostazioni: insieme a RtLiveArea la sua pagina poteva mancare. Novità: Termina sessione, l'ultima voce delle Impostazioni.
 +settings-deploy/settingsdeploy.suprx|19000|9625E0F7|ur0:tai/
@@ -160,6 +165,7 @@
 %settings-deploy/card.md
 %it settings-deploy/card.it.md
 @codi-on-vita|17|build 17|2026-12-28|codi-on-vita/preview.png||Codi on Vita
+$1EB4BE
 =Media center based on Kodi, with skins and Python add-ons. Unofficial port. Never tried on a real Vita since build 11.
 =It installs over Kodi on Vita and keeps its data. It needs libshacccg.suprx in ur0:data/
 =If AutoPlugin only downloads it, install it with VitaShell: ux0:data/codi-on-vita/Codi_on_Vita.vpk
