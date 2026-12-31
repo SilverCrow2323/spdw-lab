@@ -1,4 +1,4 @@
-# UMAO! 0.4 beta
+# UMAO! 0.4.1 beta
 
 It was called UMA Diver: it installs over it.
 
@@ -37,6 +37,7 @@ SPDW Factory. GPL-3.0
 
 ## Diary
 
+- 0.4.1 beta, 31/12/2026. The app is in English, the language is chosen in the START menu. Result: to be tried
 - 0.4 beta, 31/12/2026. The look of SPDW, larger letters, new icon, a wide card with what the check says. The plugin is the same. Result: to be tried
 - 0.3.4 beta, 30/12/2026. Check the game: the copy on uma0:, the bubble and the licence. A broken bubble can be written again. The plugin is that of 0.3.3. Result: homebrew starts from uma0:. Encrypted Vita games do not: bubble and licence are right, and the same game starts when its memory is mounted as ux0:. 31/12: with the plugin off the Vita refuses two different games in the same way (mount 80010016, that is C1-2758-2), so it is neither the copies nor the plugin
 - 0.3.3 beta, 30/12/2026. The hooks on the check of programs are gone. eboot.bin comes from the bubble on ux0:, the files of the game from uma0:. Result: the Vita does not restart any more, but PCSB01075 gives C1-2758-2

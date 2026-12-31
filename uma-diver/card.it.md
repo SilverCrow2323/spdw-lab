@@ -1,4 +1,4 @@
-# UMAO! 0.4 beta
+# UMAO! 0.4.1 beta
 
 Prima si chiamava UMA Diver: si installa sopra.
 
@@ -37,6 +37,7 @@ SPDW Factory. GPL-3.0
 
 ## Diario
 
+- 0.4.1 beta, 31/12/2026. L'app è in inglese, la lingua si sceglie dal menu START. Esito: da provare
 - 0.4 beta, 31/12/2026. Grafica SPDW, testo più grande, icona nuova, scheda larga con i dati del controllo già pronti. Il plugin è lo stesso. Esito: da provare
 - 0.3.4 beta, 30/12/2026. Controlla il gioco: la copia su uma0:, la bolla e la licenza. Una bolla rovinata si può riscrivere. Il plugin è quello della 0.3.3. Esito: gli homebrew partono da uma0:. I giochi Vita cifrati no: la bolla e la licenza sono giuste, e lo stesso gioco parte quando la sua memoria è montata come ux0:. 31/12: con il plugin spento la Vita rifiuta due giochi diversi allo stesso modo (mount 80010016, cioè C1-2758-2), quindi non dipende dalle copie né dal plugin
 - 0.3.3 beta, 30/12/2026. Tolti gli agganci al controllo dei programmi. eboot.bin arriva dalla bolla su ux0:, i file del gioco da uma0:. Esito: la Vita non si riavvia più, ma PCSB01075 dà C1-2758-2
