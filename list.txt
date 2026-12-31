@@ -75,11 +75,11 @@ $3CE6A0
 ?it Seconda spunta, PS+START in un gioco: l'immagine si apre sul PC
 %rtext-link/card.md
 %it rtext-link/card.it.md
-@uma-diver|11|0.5 beta|2026-12-31|uma-diver/preview.png||UMAO!
+@uma-diver|12|0.5.1 beta|2026-12-31|uma-diver/preview.png||UMAO!
 $FF6A3C
-=Encrypted Vita games from uma0:, a new try. The plugin makes a drive that only reads, says it is a memory card, and takes every file from uma0:. Tried on a PC, not on a console yet.
+=Encrypted Vita games from uma0:, a new try. In 0.5 the new drive of the plugin never came on: a check of mine kept it off. Now it does. Tried on a PC, not on a console yet.
 =If a game stops, the app offers a second way to read it: no restart needed.
-=it Giochi Vita cifrati da uma0:, nuovo tentativo. Il plugin crea un'unità in sola lettura che si presenta come una memory card e prende ogni file da uma0:. Provato sul PC, non ancora su console.
+=it Giochi Vita cifrati da uma0:, nuovo tentativo. Nella 0.5 la nuova unità del plugin non si accendeva mai: la fermava un mio controllo. Ora si accende. Provato sul PC, non ancora su console.
 =it Se un gioco si ferma, l'app propone un secondo modo di leggerlo: non serve riavviare.
 =Bubbles that are there already are good: they do not have to be made again.
 =If an older plugin is still on, the app says so: restart the Vita first. If it was installed for good, the app replaces it.
@@ -89,7 +89,7 @@ $FF6A3C
 =it Se è ancora acceso un plugin precedente l'app lo dice: prima riavvia la Vita. Se era installato in modo permanente, lo sostituisce lei.
 =it Il plugin è nuovo e lavora nel kernel: al peggio la Vita si blocca o si riavvia (se si blocca, tieni premuto il tasto di accensione). Comincia da un gioco piccolo di cui hai una copia.
 =it Non eliminare le sue bolle dalla LiveArea: cancella anche i salvataggi su ux0:.
-+uma-diver/UMAO.vpk|285669|7EDC1276|ux0:data/uma-diver/
++uma-diver/UMAO.vpk|287751|5E6E3C4C|ux0:data/uma-diver/
 !SPDWUMA01|UMAO.vpk
 ?Restart the Vita, open UMAO!, turn the plugin on
 ?Homebrew still starts from uma0:

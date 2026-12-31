@@ -1,4 +1,4 @@
-# UMAO! 0.5 beta
+# UMAO! 0.5.1 beta
 
 Prima si chiamava UMA Diver: si installa sopra.
 
@@ -6,10 +6,10 @@ Mostra i giochi e le app che sono in uma0: (Vita, homebrew, PSP e PS1), li avvia
 
 **Gli homebrew partono da uma0:.** I giochi Vita cifrati sono il lavoro di questa versione, e sono da provare.
 
-Da sola la Vita non apre un gioco cifrato che sta su uma0: (80010016, cioè C1-2758-2). Con la 0.3 lo montava senza errori e lo chiudeva subito dopo. Questa volta il gioco non riceve uma0:, ma un'unità del plugin (umo0:) che si può solo leggere, si presenta come la memory card e prende ogni file da uma0:. Lo stesso principio fa partire giochi cifrati in app0stream, dove i file arrivano da un PC.
+Da sola la Vita non apre un gioco cifrato che sta su uma0: (80010016, cioè C1-2758-2). Con la 0.3 lo montava senza errori e lo chiudeva subito dopo. Questa volta il gioco non riceve uma0:, ma un'unità del plugin (umo0:) che si può solo leggere e prende ogni file da uma0:. Lo stesso principio fa partire giochi cifrati in app0stream, dove i file arrivano da un PC.
 
-- Primo modo: l'unità del plugin. È quello di partenza
-- Secondo modo: uma0: stesso, che per il solo momento del montaggio si presenta come la memory card
+- Primo modo: tutto dall'unità del plugin. È quello di partenza
+- Secondo modo: eboot.bin dalla bolla su ux0:, il resto dall'unità del plugin
 - Si cambia da START, "Giochi cifrati". Vale dal prossimo avvio del gioco, senza riavviare
 - Se nessuno dei due va: Triangolo, Copia tutto su ux0
 
@@ -44,7 +44,8 @@ SPDW Factory. GPL-3.0
 
 ## Diario
 
-- 0.5 beta, 31/12/2026. Giochi cifrati: il plugin crea un'unità in sola lettura che si presenta come la memory card e legge da uma0:, e c'è un secondo modo di riserva. Nel log quanti file ha letto il gioco e l'ultimo errore. Provata su PC con un finto sistema. Esito: da provare
+- 0.5.1 beta, 31/12/2026. L'unità del plugin si accende anche quando ux0: e uma0: sono dello stesso tipo: nomi e dimensioni dei file letti prima, letture fuori dalla coda del sistema. Il secondo modo ora è eboot.bin da ux0:. Esito: da provare
+- 0.5 beta, 31/12/2026. Giochi cifrati: il plugin crea un'unità in sola lettura che si presenta come la memory card e legge da uma0:, e c'è un secondo modo di riserva. Nel log quanti file ha letto il gioco e l'ultimo errore. Provata su PC con un finto sistema. Esito: non va, ma l'unità non è mai entrata in gioco. PCSB01075 si chiude nello stesso secondo; il log dice ux0 202, uma0 203: per la Vita sono quasi uguali, quindi l'idea di partenza era sbagliata, e un controllo contro i blocchi scartava l'unità proprio per quella somiglianza
 - 0.4.1 beta, 31/12/2026. L'app è in inglese, la lingua si sceglie dal menu START. Esito: da provare
 - 0.4 beta, 31/12/2026. Grafica SPDW, testo più grande, icona nuova, scheda larga con i dati del controllo già pronti. Il plugin è lo stesso. Esito: da provare
 - 0.3.4 beta, 30/12/2026. Controlla il gioco: la copia su uma0:, la bolla e la licenza. Una bolla rovinata si può riscrivere. Il plugin è quello della 0.3.3. Esito: gli homebrew partono da uma0:. I giochi Vita cifrati no: la bolla e la licenza sono giuste, e lo stesso gioco parte quando la sua memoria è montata come ux0:. 31/12: con il plugin spento la Vita rifiuta due giochi diversi allo stesso modo (mount 80010016, cioè C1-2758-2), quindi non dipende dalle copie né dal plugin
