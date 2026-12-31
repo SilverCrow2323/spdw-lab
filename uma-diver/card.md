@@ -1,10 +1,10 @@
-# UMAO! 0.3.4 beta
+# UMAO! 0.4 beta
 
 It was called UMA Diver: it installs over it.
 
 Shows the games and apps that are on uma0: (Vita, homebrew, PSP and PS1), starts them and makes their bubbles in the LiveArea. ux0: stays mounted where it is.
 
-**Homebrew starts from uma0:.** Encrypted Vita games do not yet. 0.3.3 does not restart the Vita any more, but PCSB01075 still gives C1-2758-2: data that are not valid. 0.3.4 checks the game, its bubble and its licence and says what is broken: Triangle, Check the game. Do not use 0.3.2.
+**Homebrew starts from uma0:.** Encrypted Vita games do not yet. The Vita itself refuses to open them there (80010016, that is C1-2758-2), with the plugin off too. The card of each game says so. To play them now: Triangle, Copy it all to ux0.
 
 If the plugin of 0.2 was on, restart the Vita before you try.
 
@@ -37,6 +37,7 @@ SPDW Factory. GPL-3.0
 
 ## Diary
 
+- 0.4 beta, 31/12/2026. The look of SPDW, larger letters, new icon, a wide card with what the check says. The plugin is the same. Result: to be tried
 - 0.3.4 beta, 30/12/2026. Check the game: the copy on uma0:, the bubble and the licence. A broken bubble can be written again. The plugin is that of 0.3.3. Result: homebrew starts from uma0:. Encrypted Vita games do not: bubble and licence are right, and the same game starts when its memory is mounted as ux0:. 31/12: with the plugin off the Vita refuses two different games in the same way (mount 80010016, that is C1-2758-2), so it is neither the copies nor the plugin
 - 0.3.3 beta, 30/12/2026. The hooks on the check of programs are gone. eboot.bin comes from the bubble on ux0:, the files of the game from uma0:. Result: the Vita does not restart any more, but PCSB01075 gives C1-2758-2
 - 0.3.2 beta, 30/12/2026. When the Vita checks where the program of a game comes from, the plugin answers with the bubble on ux0:. The log also has the reading of eboot.bin and the answer of the check. Result: does not work. The Vita restarts when a game is started

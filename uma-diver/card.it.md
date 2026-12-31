@@ -1,10 +1,10 @@
-# UMAO! 0.3.4 beta
+# UMAO! 0.4 beta
 
 Prima si chiamava UMA Diver: si installa sopra.
 
 Mostra i giochi e le app che sono in uma0: (Vita, homebrew, PSP e PS1), li avvia e crea le loro bolle nella LiveArea. ux0: resta montato dov'è.
 
-**Gli homebrew partono da uma0:.** I giochi Vita cifrati non ancora. La 0.3.3 non fa più riavviare la Vita, ma PCSB01075 dà ancora C1-2758-2: dati non validi. La 0.3.4 controlla il gioco, la bolla e la licenza e dice cosa è rovinato: Triangolo, Controlla il gioco. Non usare la 0.3.2.
+**Gli homebrew partono da uma0:.** I giochi Vita cifrati non ancora. La Vita stessa rifiuta di aprirli quando stanno lì (80010016, cioè C1-2758-2), anche con il plugin spento. La scheda di ogni gioco lo dice. Per giocarli adesso: Triangolo, Copia tutto su ux0.
 
 Se avevi già acceso il plugin della 0.2, riavvia la Vita prima di provare.
 
@@ -37,6 +37,7 @@ SPDW Factory. GPL-3.0
 
 ## Diario
 
+- 0.4 beta, 31/12/2026. Grafica SPDW, testo più grande, icona nuova, scheda larga con i dati del controllo già pronti. Il plugin è lo stesso. Esito: da provare
 - 0.3.4 beta, 30/12/2026. Controlla il gioco: la copia su uma0:, la bolla e la licenza. Una bolla rovinata si può riscrivere. Il plugin è quello della 0.3.3. Esito: gli homebrew partono da uma0:. I giochi Vita cifrati no: la bolla e la licenza sono giuste, e lo stesso gioco parte quando la sua memoria è montata come ux0:. 31/12: con il plugin spento la Vita rifiuta due giochi diversi allo stesso modo (mount 80010016, cioè C1-2758-2), quindi non dipende dalle copie né dal plugin
 - 0.3.3 beta, 30/12/2026. Tolti gli agganci al controllo dei programmi. eboot.bin arriva dalla bolla su ux0:, i file del gioco da uma0:. Esito: la Vita non si riavvia più, ma PCSB01075 dà C1-2758-2
 - 0.3.2 beta, 30/12/2026. Quando la Vita controlla da dove arriva il programma del gioco, il plugin risponde con la bolla su ux0:. Nel log anche la lettura di eboot.bin e la risposta del controllo. Esito: non va. La Vita si riavvia quando parte un gioco
