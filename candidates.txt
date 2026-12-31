@@ -1,18 +1,30 @@
-@found-dreamware-app-dreamware|1|v1.6|2026-12-16|||dreamware
-=PS5 Remote Play client for PS Vita  By dreamware-app
-=Found in: GitHub. Source: github.com/dreamware-app/dreamware
-~It has more than one part, or a kernel one. Files: dreamware-dwboot.suprx, dreamware-dwps.skprx, dreamware.vpk: dwps.skprx, dreamware.vpk: dwboot.suprx.
-~it Ha più componenti, o uno del kernel. File: dreamware-dwboot.suprx, dreamware-dwps.skprx, dreamware.vpk: dwps.skprx, dreamware.vpk: dwboot.suprx.
-%https://raw.githubusercontent.com/dreamware-app/dreamware/v1.6/README.md
-@found-marksmytime-bl2perf|1|v0.9.0-beta1|2026-12-30|||bl2perf
-=A plugin that makes Borderlands 2 on the PS Vita run faster  By marksmytime
-=Found in: GitHub. Source: github.com/marksmytime/bl2perf
-~It has more than one part, or a kernel one. Files: bl2perf-0.9.0-beta1.zip: bl2perf.suprx.
-~it Ha più componenti, o uno del kernel. File: bl2perf-0.9.0-beta1.zip: bl2perf.suprx.
-%https://raw.githubusercontent.com/marksmytime/bl2perf/v0.9.0-beta1/README.md
-@found-sinitustempo-vitaframegen|1|PSVITAMODS|2026-12-29|||Vitaframegen-
-=Frame Gen for PS VITA  By Sinitustempo
-=Found in: GitHub. Source: github.com/Sinitustempo/Vitaframegen-
-~It has more than one part, or a kernel one. Files: VITA.FRAMEGEN.zip: VITA FRAMEGEN/QuickMenuInstall/tai/QuickMenuReborn.suprx, VITA.FRAMEGEN.zip: VITA FRAMEGEN/QuickMenuInstall/tai/framegen.suprx, VITA.FRAMEGEN.zip: VITA FRAMEGEN/QuickMenuInstall/QuickMenuReborn/FramegenMenu.suprx.
-~it Ha più componenti, o uno del kernel. File: VITA.FRAMEGEN.zip: VITA FRAMEGEN/QuickMenuInstall/tai/QuickMenuReborn.suprx, VITA.FRAMEGEN.zip: VITA FRAMEGEN/QuickMenuInstall/tai/framegen.suprx, VITA.FRAMEGEN.zip: VITA FRAMEGEN/QuickMenuInstall/QuickMenuReborn/FramegenMenu.suprx.
-%https://raw.githubusercontent.com/Sinitustempo/Vitaframegen-/PSVITAMODS/README.md
+@found-buyukcaglar-vwagent|1|v0.4.1|2026-12-31|||vwagent
+=Remote test agent for the PS Vita: FTP, button and touch injection, screenshots, app launch, unlock and reboot from a PC, so device tests run unattended. Part of VitaWorks.  By Buyukcaglar
+=Found in: GitHub. Source: github.com/Buyukcaglar/vwagent
+~It has more than one part, or a kernel one. Files: vwagent-0.4.1.zip: vwagent-0.4.1/out/vwagent.skprx, vwagent-0.4.1.zip: vwagent-0.4.1/out/vwagent.suprx, vwagent-0.4.1.zip: vwagent-0.4.1/out/vwagent_ldr.skprx, vwagent-0.4.1.zip: vwagent-0.4.1/out/vwagent_ldr_dryrun.skprx. README: *KERNEL vwagent.skprx; *main vwagent.suprx
+~it Ha più componenti, o uno del kernel. File: vwagent-0.4.1.zip: vwagent-0.4.1/out/vwagent.skprx, vwagent-0.4.1.zip: vwagent-0.4.1/out/vwagent.suprx, vwagent-0.4.1.zip: vwagent-0.4.1/out/vwagent_ldr.skprx, vwagent-0.4.1.zip: vwagent-0.4.1/out/vwagent_ldr_dryrun.skprx. README: *KERNEL vwagent.skprx; *main vwagent.suprx
+%https://raw.githubusercontent.com/Buyukcaglar/vwagent/v0.4.1/README.md
+@found-drdecki-magentacharge|1|1.0|2026-12-31|||MagentaCharge
+=A Kernel Plugin that changes the charging color on turned on PS Vita 1000 consoles  By DrDecki
+=Found in: GitHub. Source: github.com/DrDecki/MagentaCharge
+~It has more than one part, or a kernel one. Files: magentacharge.skprx.
+~it Ha più componenti, o uno del kernel. File: magentacharge.skprx.
+%https://raw.githubusercontent.com/DrDecki/MagentaCharge/1.0/README.md
+@found-gavwalsh15-vita-auto|1|v0.2.3|2026-12-31|||Vita_Auto
+=Native Android Auto and Apple CarPlay Application for PS Vita  By Gavwalsh15
+=Found in: GitHub. Source: github.com/Gavwalsh15/Vita_Auto
+~It has more than one part, or a kernel one. Files: vita-auto-v0.2.3-diagnostic.zip: vita-auto-v0.2.3-diagnostic/vita_auto_usb_client.suprx, vita-auto-v0.2.3-diagnostic.zip: vita-auto-v0.2.3-diagnostic/vita_auto_usb.skprx, vita-auto-v0.2.3-quiet.zip: vita-auto-v0.2.3-quiet/vita_auto_usb_client.suprx, vita-auto-v0.2.3-quiet.zip: vita-auto-v0.2.3-quiet/vita_auto_usb.skprx.
+~it Ha più componenti, o uno del kernel. File: vita-auto-v0.2.3-diagnostic.zip: vita-auto-v0.2.3-diagnostic/vita_auto_usb_client.suprx, vita-auto-v0.2.3-diagnostic.zip: vita-auto-v0.2.3-diagnostic/vita_auto_usb.skprx, vita-auto-v0.2.3-quiet.zip: vita-auto-v0.2.3-quiet/vita_auto_usb_client.suprx, vita-auto-v0.2.3-quiet.zip: vita-auto-v0.2.3-quiet/vita_auto_usb.skprx.
+%https://raw.githubusercontent.com/Gavwalsh15/Vita_Auto/v0.2.3/README.md
+@found-retro-trans-kenka-bancho-otome-2nd-rumble|1|v0.8.0|2026-12-31|||Kenka-Bancho-Otome-2nd-Rumble
+=English fan translation and tools for Kenka Bancho Otome 2nd Rumble!! (PlayStation Vita, PCSG01241)  By retro-trans
+=Found in: GitHub. Source: github.com/retro-trans/Kenka-Bancho-Otome-2nd-Rumble
+~It has more than one part, or a kernel one. Files: Kenka-Bancho-Otome-2nd-Rumble-English-v0.8.0-file-patches.zip: tai/kbo2_name.suprx, Kenka-Bancho-Otome-2nd-Rumble-English-v0.8.0-name-plugin.zip: kbo2_name.suprx.
+~it Ha più componenti, o uno del kernel. File: Kenka-Bancho-Otome-2nd-Rumble-English-v0.8.0-file-patches.zip: tai/kbo2_name.suprx, Kenka-Bancho-Otome-2nd-Rumble-English-v0.8.0-name-plugin.zip: kbo2_name.suprx.
+%https://raw.githubusercontent.com/retro-trans/Kenka-Bancho-Otome-2nd-Rumble/v0.8.0/README.md
+@found-wioh-gameid-plus|1|v0.1.0-alpha|2026-12-31|||GameID-Plus
+=No description from its author.  By wioh
+=Found in: GitHub. Source: github.com/wioh/GameID-Plus
+~Found by the search alone: to be looked at before it is tried. Files: gameidplus.suprx. README: *main gameidplus.suprx
+~it Trovato solo con la ricerca: da controllare prima di provarlo. File: gameidplus.suprx. README: *main gameidplus.suprx
+%https://raw.githubusercontent.com/wioh/GameID-Plus/v0.1.0-alpha/README.md
