@@ -28,3 +28,15 @@
 ~Found by the search alone: to be looked at before it is tried. Files: gameidplus.suprx. README: *main gameidplus.suprx
 ~it Trovato solo con la ricerca: da controllare prima di provarlo. File: gameidplus.suprx. README: *main gameidplus.suprx
 %https://raw.githubusercontent.com/wioh/GameID-Plus/v0.1.0-alpha/README.md
+@found-ancientarchaic-librom|1|v1.02|2027-01-01|||libROM
+=Native PlayStation Vita in-game cheat engine, memory workbench, and Sanctuary Companion App.  By AncientArchaic
+=Found in: GitHub. Source: github.com/AncientArchaic/libROM
+~It has more than one part, or a kernel one. Files: libROM_Manager.vpk: plugins/librom.skprx, libROM_Manager.vpk: plugins/librom_ui.suprx, libROM_v1.0.2.zip: libROM_v1.0.2/ur0_tai/librom.skprx, libROM_v1.0.2.zip: libROM_v1.0.2/ur0_tai/librom_ui.suprx. README: *KERNEL librom.skprx; *ALL librom_ui.suprx
+~it Ha più componenti, o uno del kernel. File: libROM_Manager.vpk: plugins/librom.skprx, libROM_Manager.vpk: plugins/librom_ui.suprx, libROM_v1.0.2.zip: libROM_v1.0.2/ur0_tai/librom.skprx, libROM_v1.0.2.zip: libROM_v1.0.2/ur0_tai/librom_ui.suprx. README: *KERNEL librom.skprx; *ALL librom_ui.suprx
+%https://raw.githubusercontent.com/AncientArchaic/libROM/v1.02/README.md
+@found-moyxi-team-psv-customwarning-12slot|1|v1.1.0|2027-01-01|||PSV-CustomWarning-12slot
+=PS Vita boot warning reimagined: 12 time slots, 13 texts, timezone-aware plugin  By Moyxi-Team
+=Found in: GitHub. Source: github.com/Moyxi-Team/PSV-CustomWarning-12slot
+~It has more than one part, or a kernel one. Files: PSV-CustomWarning-12slot-v1.1.0.zip: PSV-CustomWarning-十二时段版/1-插件/custom_warning.suprx.
+~it Ha più componenti, o uno del kernel. File: PSV-CustomWarning-12slot-v1.1.0.zip: PSV-CustomWarning-十二时段版/1-插件/custom_warning.suprx.
+%https://raw.githubusercontent.com/Moyxi-Team/PSV-CustomWarning-12slot/v1.1.0/README.md
