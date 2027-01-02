@@ -40,3 +40,25 @@
 ~It has more than one part, or a kernel one. Files: PSV-CustomWarning-12slot-v1.1.0.zip: PSV-CustomWarning-十二时段版/1-插件/custom_warning.suprx.
 ~it Ha più componenti, o uno del kernel. File: PSV-CustomWarning-12slot-v1.1.0.zip: PSV-CustomWarning-十二时段版/1-插件/custom_warning.suprx.
 %https://raw.githubusercontent.com/Moyxi-Team/PSV-CustomWarning-12slot/v1.1.0/README.md
+@found-rodingley-powermenuplus-vita|1|v1.0.1|2026-12-28|||Power Menu Plus Vita v1.0.1 by rodingley
+=The PS Vita's power-off screen with a Restart button, opening after half a second, built from the Vita's own parts.  By rodingley
+=Found in: Brewology. Source: github.com/rodingley/powermenuplus_vita
++https://github.com/rodingley/powermenuplus_vita/releases/download/v1.0.1/PowerMenuPlus.suprx|22260|35836C10|ur0:tai/
+#main|ur0:tai/PowerMenuPlus.suprx
+?The console starts, and it does what it says
+?It gets on with the plugins already there
+?it La console si avvia e il plugin fa quello che dice
+?it Va d'accordo con i plugin già presenti
+%https://raw.githubusercontent.com/rodingley/powermenuplus_vita/v1.0.1/README.md
+@found-calicokatxoxo-zerom-crayfurniture|1|vita|2027-01-02|||ZeroM-Crayfurniture
+=Remake of Crayfish's minecraft furniture mod for the ps vita using the ZeroM mod loader  By Calicokatxoxo
+=Found in: GitHub. Source: github.com/Calicokatxoxo/ZeroM-Crayfurniture
+~Its README does not say clearly which lines it needs. Files: crayfurniture.suprx.
+~it Il README non dice chiaramente quali righe servono. File: crayfurniture.suprx.
+%https://raw.githubusercontent.com/Calicokatxoxo/ZeroM-Crayfurniture/vita/README.md
+@found-calicokatxoxo-zerom-pocket-furniture|1|v2.1.0|2027-01-02|||ZeroM-Pocket-Furniture
+=A simple furniture mod for minecraft ps vita edition.  By Calicokatxoxo
+=Found in: GitHub. Source: github.com/Calicokatxoxo/ZeroM-Pocket-Furniture
+~Its README does not say clearly which lines it needs. Files: pocket_furniture.suprx.
+~it Il README non dice chiaramente quali righe servono. File: pocket_furniture.suprx.
+%https://raw.githubusercontent.com/Calicokatxoxo/ZeroM-Pocket-Furniture/v2.1.0/README.md
